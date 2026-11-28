@@ -285,6 +285,17 @@ $('installa').addEventListener('click', () => {
   proposta.userChoice.finally(() => { proposta = null; $('installa').hidden = true; });
 });
 window.addEventListener('appinstalled', () => { $('installa').hidden = true; });
-// iOS non offre il pulsante: si mostra la spiegazione, solo se l'app non è già installata
-const ios = /iphone|ipad|ipod/i.test(navigator.userAgent) && !window.navigator.standalone;
-if (ios) $('aiuto-ios').hidden = false;
+// Alcuni browser non mostrano il pulsante (non esiste l'evento di installazione): si spiega come fare a mano.
+// Se l'app è già aperta come app installata, non si mostra nulla.
+const ua = navigator.userAgent;
+const installata = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone;
+function istruzioni() {
+  if (/iphone|ipad|ipod/i.test(ua)) return 'Su iPhone e iPad: tocca «Condividi» e poi «Aggiungi alla schermata Home» per installare l\'app.';
+  if (/firefox|fxios/i.test(ua) && /android/i.test(ua)) return 'In Firefox su Android: apri il menu (⋮) e scegli «Installa» (o «Aggiungi alla schermata Home»).';
+  if (/firefox/i.test(ua)) return 'Firefox sul computer non permette di installare le app web: usa Chrome o Edge (pulsante «Installa l\'app» in alto), oppure aggiungi questa pagina ai segnalibri.';
+  return '';
+}
+const testo = installata ? '' : istruzioni();
+if (testo) { $('aiuto-installa').textContent = testo; $('aiuto-installa').hidden = false; }
+// se invece il browser propone l'installazione, il pulsante basta e il testo si nasconde
+window.addEventListener('beforeinstallprompt', () => { $('aiuto-installa').hidden = true; });
