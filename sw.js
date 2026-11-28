@@ -3,14 +3,14 @@
 // - guscio dell'app (pagina, stile, script, icone, archivio): salvato subito alla prima visita, aggiornato in sottofondo;
 // - archivio delle ricerche: prima la rete (dati freschi), se manca la rete l'ultima copia salvata.
 // Cambiare VERSIONE quando si modificano i file del guscio, per forzare l'aggiornamento.
-const VERSIONE = 'v3';
+const VERSIONE = 'v4';
 const CACHE = 'ricerca-' + VERSIONE;
 const GUSCIO = ['./', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest',
   'icone/icona-192.png', 'icone/icona-512.png', 'icone/icona-maschera-512.png', 'icone/icona.svg',
   'icone/apple-touch-icon.png', 'icone/favicon-32.png', 'data/archivio.json'];
 
 self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(GUSCIO)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(GUSCIO.map((f) => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', (e) => {
@@ -30,7 +30,7 @@ self.addEventListener('fetch', (e) => {
 
   // Apertura della pagina: prima la rete; se manca (o la risposta è un reindirizzamento), la copia salvata.
   if (req.mode === 'navigate') {
-    e.respondWith(fetch(req).then((r) => {
+    e.respondWith(fetch(req, { cache: 'no-cache' }).then((r) => {
       if (r.ok && !r.redirected) { const copia = r.clone(); caches.open(CACHE).then((c) => c.put('index.html', copia)); }
       return r;
     }).catch(() => caches.match('index.html').then((c) => c || NON_DISPONIBILE())));
@@ -47,7 +47,7 @@ self.addEventListener('fetch', (e) => {
 
   // altri file (stile, script, icone): dalla copia salvata, aggiornata in sottofondo
   e.respondWith(caches.match(req).then((inCache) => {
-    const rete = fetch(req).then((r) => {
+    const rete = fetch(req, { cache: 'no-cache' }).then((r) => {
       if (r.ok) { const copia = r.clone(); caches.open(CACHE).then((c) => c.put(req, copia)); }
       return r;
     });
