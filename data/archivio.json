@@ -55,10 +55,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/27794145/"
               },
-              "prova": "Citazione della definizione in un articolo di odontoiatria (Sarode 2016): fonte secondaria. La monografia originale (Everson e Cole 1966) non e reperibile in PubMed. Il requisito di diagnosi confermata è riportato in 799760."
+              "prova": "Citazione della definizione in un articolo di odontoiatria (Sarode 2016): fonte secondaria. La monografia originale (Everson e Cole 1966) non è reperibile in PubMed. Il requisito di diagnosi confermata è riportato in 799760."
             },
             {
-              "testo": "Everson e Cole hanno raccolto 176 casi di regressione spontanea pubblicati nella letteratura medica dal 1900 al 1960, più casi da esperienze personali, escludendo il carcinoma cutaneo a cellule squamose, la leucemia, la malattia di Hodgkin e i casi senza diagnosi confermata o con trattamento significativo.",
+              "testo": "Tumore primario o malattia non metastatica: everson e Cole hanno raccolto 176 casi di regressione spontanea pubblicati nella letteratura medica dal 1900 al 1960, più casi da esperienze personali, escludendo il carcinoma cutaneo a cellule squamose, la leucemia, la malattia di Hodgkin e i casi senza diagnosi confermata o con trattamento significativo.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -66,7 +66,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/799760/"
               },
-              "prova": "Riassunto di W.H. Cole (1976, NCI monograph) sulla raccolta Everson-Cole. Quattro sedi più frequenti: rene 31, neuroblastoma 29, melanoma 19, coriocarcinoma 19. Non si richiedeva che la regressione fosse permanente. Altre citazioni riportano il periodo 1900-1964 (792571): la discrepanza non e risolta. Il conteggio dei casi metastatici non e nell'abstract."
+              "prova": "Riassunto di W.H. Cole (1976, NCI monograph) sulla raccolta Everson-Cole. Quattro sedi più frequenti: rene 31, neuroblastoma 29, melanoma 19, coriocarcinoma 19. Non si richiedeva che la regressione fosse permanente. Altre citazioni riportano il periodo 1900-1964 (792571): la discrepanza non è risolta. Il conteggio dei casi metastatici non è nell'abstract."
             },
             {
               "testo": "Nella raccolta di Everson e Cole non emerge un denominatore comune tra le cause delle regressioni; tra i fattori citati figurano trauma (biopsia, escissione incompleta), trasfusioni, infezioni, variazioni ormonali e farmaci.",
@@ -88,7 +88,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/28844909/"
               },
-              "prova": "Case report con revisione sistematica PRISMA di 13 lesioni pineali. La cifra 1 su 60.000-100.000 compare solo come premessa; la fonte primaria non e nell'abstract e non è stata trovata in PubMed (vedi tentativi)."
+              "prova": "Case report con revisione sistematica PRISMA di 13 lesioni pineali. La cifra 1 su 60.000-100.000 compare solo come premessa; la fonte primaria non è nell'abstract e non è stata trovata in PubMed (vedi il buco sulle stime di frequenza: Chang 2000 propone 1 su 140.000)."
             },
             {
               "testo": "La regressione spontanea completa di metastasi da melanoma maligno ha un'incidenza stimata dello 0,22-0,27%.",
@@ -99,7 +99,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/11824888/"
               },
-              "prova": "Case report con revisione della letteratura (melanoma metastatico parotideo e linfonodi cervicali). La percentuale è dichiarata nell'abstract senza denominatore ne fonte."
+              "prova": "Case report con revisione della letteratura (melanoma metastatico parotideo e linfonodi cervicali). La percentuale è dichiarata nell'abstract senza denominatore né fonte."
             },
             {
               "testo": "La regressione spontanea delle forme metastatiche di melanoma è riportata nello 0,23% dei casi; la regressione del melanoma primario è riportata fino al 50%; la regressione è riportata sei volte più spesso nel melanoma che in altri tumori.",
@@ -110,7 +110,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/28609309/"
               },
-              "prova": "Rassegna (Cervinkova 2017). Le percentuali sono nell'abstract senza denominatore ne fonte primaria. Il dato del 50% sui primari e molto più alto delle altre stime citate: da verificare."
+              "prova": "Rassegna (Cervinkova 2017). Le percentuali sono nell'abstract senza denominatore né fonte primaria. Il dato del 50% sui primari e molto più alto delle altre stime citate: da verificare."
             },
             {
               "testo": "Dal 1866 sono riportati in letteratura 76 casi di regressione di metastasi da melanoma.",
@@ -124,7 +124,7 @@
               "prova": "Rassegna della letteratura (Kalialis 2009). Il conteggio è dichiarato nell'abstract; criteri di inclusione e denominatore non sono nell'abstract."
             },
             {
-              "testo": "La frequenza della regressione spontanea del carcinoma renale e stimata in circa l'1%; la revisione raccoglie 59 case report da PubMed, Embase e Scopus.",
+              "testo": "La frequenza della regressione spontanea del carcinoma renale è stimata in circa l'1%; la revisione raccoglie 59 case report da PubMed, Embase e Scopus.",
               "livello": "ipotesi",
               "fonte": {
                 "tipo": "PMID",
@@ -132,10 +132,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/23788977/"
               },
-              "prova": "Rassegna di case report, non studio di popolazione. Secondo l'abstract la parte maggiore dell'1% deriva dalla regressione di metastasi polmonari. Il denominatore dell'1% non e indicato nell'abstract."
+              "prova": "Rassegna di case report, non studio di popolazione. Secondo l'abstract la parte maggiore dell'1% deriva dalla regressione di metastasi polmonari. Il denominatore dell'1% non è indicato nell'abstract."
             },
             {
-              "testo": "Tumore primario o malattia non metastatica: nei bracci di controllo di 10 studi di fase III sul carcinoma epatocellulare (placebo o sola terapia di supporto) sono stati identificati 16 casi di regressione minore o parziale; il tasso di regressione oggettiva parziale spontanea e 0,406% (IC 95% 0,067-1,043%).",
+              "testo": "Nei bracci di controllo di 10 studi di fase III sul carcinoma epatocellulare (placebo o sola terapia di supporto) sono stati identificati 16 casi di regressione minore o parziale; il tasso di regressione oggettiva parziale spontanea e 0,406% (IC 95% 0,067-1,043%).",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -143,10 +143,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/19279469/"
               },
-              "prova": "Revisione sistematica e meta-analisi bayesiana. Tumore primario epatico, non metastatico: utile come riferimento di frequenza per le risposte spontanee nei trial, non per le metastasi. Il criterio di regressione include risposte minori."
+              "prova": "Revisione sistematica dei bracci di controllo di trial di fase III sul carcinoma epatocellulare: popolazione non limitata alle metastasi, l'abstract non le separa."
             },
             {
-              "testo": "Nella revisione sistematica sul cancro della mammella, la regressione spontanea è documentata da 3 case report, 1 serie di casi e 2 coorti; il rischio relativo di regressione dei tumori rilevati con screening rispetto a quelli non screenati e 1,2 e 1,1; si stima che circa 1 su 10 dei tumori rilevati allo screening possa regredire.",
+              "testo": "Tumore primario o malattia non metastatica: nella revisione sistematica sul cancro della mammella, la regressione spontanea è documentata da 3 case report, 1 serie di casi e 2 coorti; il rischio relativo di regressione dei tumori rilevati con screening rispetto a quelli non screenati è 1,2 e 1,1; si stima che circa 1 su 10 dei tumori rilevati allo screening possa regredire.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -154,7 +154,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/27004723/"
               },
-              "prova": "Revisione sistematica (Segnan 2016) su tumori mammari primari. La stima '1 su 10' è dichiarata nell'abstract come deduzione da due studi; non e una frequenza di popolazione."
+              "prova": "Revisione sistematica (Segnan 2016) su tumori mammari primari. La stima '1 su 10' è dichiarata nell'abstract come deduzione da due studi; non è una frequenza di popolazione."
             },
             {
               "testo": "La regressione spontanea di metastasi da carcinoma renale è descritta come rara ma documentata. Una revisione che applica criteri modificati di Everson e Cole trova 71 casi di regressione spontanea vera di metastasi toraciche (di vari tumori) e indica il carcinoma renale come il tumore più frequente tra quelli che regrediscono.",
@@ -256,18 +256,7 @@
               "prova": "Riletti solo titolo e metadati su PubMed. Nessun abstract in PubMed (campo 'Abstract not available'). Il contenuto clinico non è verificato."
             },
             {
-              "testo": "Una revisione della letteratura (Kalialis et al., 2009) riporta 76 casi di regressione di metastasi da melanoma pubblicati dal 1866.",
-              "livello": "sperimentale",
-              "fonte": {
-                "tipo": "PMID",
-                "id": "19633580",
-                "verificata": true,
-                "url": "https://pubmed.ncbi.nlm.nih.gov/19633580/"
-              },
-              "prova": "Revisione narrativa: conta di casi pubblicati, non uno studio di popolazione. Criteri di inclusione dei casi non descritti nell'abstract; nessuna stima di incidenza nell'abstract."
-            },
-            {
-              "testo": "Nathanson (1976) riporta 33 pazienti con regressione totale del melanoma primario e 40 con regressione di metastasi, di cui 13 considerati dubbi.",
+              "testo": "Nathanson (1976) riporta 33 pazienti con regressione totale del melanoma primario e 40 con regressione di metastasi, di cui 13 in parte dubbi.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -319,7 +308,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/18626313/"
               },
-              "prova": "Case report. Il paziente assumeva integratori e terapie alternative non raccomandabili, che gli autori ipotizzano abbiano potuto rafforzare la difesa immunitaria: il contributo non è separabile. L'abstract riporta una revisione con sette casi di regressione di metastasi cerebrali; la stima di incidenza ~1/400 ."
+              "prova": "Case report. Il paziente assumeva integratori e terapie alternative non raccomandabili, che gli autori ipotizzano abbiano potuto rafforzare la difesa immunitaria: il contributo non è separabile. L'abstract riporta una revisione con sette casi di regressione di metastasi cerebrali; la stima di incidenza di circa 1 su 400 non ha fonte primaria negli abstract letti."
             },
             {
               "testo": "Nel case report di Kalialis (2008) si indica un'incidenza di circa 1 caso ogni 400 pazienti con melanoma metastatico.",
@@ -331,17 +320,6 @@
                 "url": "https://pubmed.ncbi.nlm.nih.gov/18626313/"
               },
               "prova": "Stima dichiarata dagli autori senza fonte primaria nell'abstract; denominatore non specificato; non derivata da una coorte."
-            },
-            {
-              "testo": "King et al. (2001) stimano un'incidenza di regressione completa spontanea di metastasi da melanoma cutaneo pari a 0,22-0,27%.",
-              "livello": "ipotesi",
-              "fonte": {
-                "tipo": "PMID",
-                "id": "11824888",
-                "verificata": true,
-                "url": "https://pubmed.ncbi.nlm.nih.gov/11824888/"
-              },
-              "prova": "Case report con revisione. L'abstract non dichiara la fonte della stima né il denominatore: l'intervallo non è un dato di coorte."
             },
             {
               "testo": "In una casistica di 24 casi di melanoma a primario ignoto (O'Neill et al., 2010), la regressione completa del primario è indicata tra le possibili cause dell'assenza di primario visibile.",
@@ -429,7 +407,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/37041184/"
               },
-              "prova": "Coorte retrospettiva di 20 istituti giapponesi; linfoma intestinale, non nodale. 'Risoltà è definita dagli autori. Sopravvivenza globale a 5 anni 92,9%."
+              "prova": "Coorte retrospettiva di 20 istituti giapponesi; linfoma intestinale, non nodale. «Risolta» è definita dagli autori. Sopravvivenza globale a 5 anni 92,9%."
             },
             {
               "testo": "Tumore primario o malattia non metastatica: tra 23 pazienti con linfoma follicolare duodenale in watch-and-wait (serie di 26, mediana di follow-up 65,5 mesi), 6 (26%, calcolo nostro) hanno avuto regressione completa spontanea, 14 sono rimasti stabili e 3 sono progrediti.",
@@ -441,17 +419,6 @@
                 "url": "https://pubmed.ncbi.nlm.nih.gov/35846028/"
               },
               "prova": "Serie monocentrica retrospettiva con denominatore piccolo (23 casi in watch-and-wait)."
-            },
-            {
-              "testo": "Il carcinoma epatocellulare con regressione spontanea è documentato: nei bracci di controllo di 10 studi di fase III (1978-2007) sono stati identificati 16 casi di regressione, incluse risposte minori e parziali, con tasso di regressione parziale oggettiva spontanea dello 0,406% (IC95% 0,067-1,043%).",
-              "livello": "sperimentale",
-              "fonte": {
-                "tipo": "PMID",
-                "id": "19279469",
-                "verificata": true,
-                "url": "https://pubmed.ncbi.nlm.nih.gov/19279469/"
-              },
-              "prova": "Revisione sistematica con meta-analisi bayesiana a effetti casuali. Il denominatore sono i pazienti dei bracci placebo o miglior terapia di supporto di RCT, non la popolazione generale con HCC. Include anche risposte minori e parziali, non solo regressioni complete. Le metastasi non sono separate nell'abstract."
             },
             {
               "testo": "In una revisione della letteratura in inglese sono riportati 75 pazienti con regressione spontanea di HCC. I meccanismi più frequenti sono stati infiammazione sistemica (25 casi, 33,3%) e ipossia tumorale (21 casi, 28%); in 29 casi (38,7%) il meccanismo è rimasto sconosciuto.",
@@ -531,7 +498,7 @@
               "prova": "Revisione narrativa. Nessun numero di casi nell'abstract (non indicato nell'abstract). Non è uno studio di frequenza."
             },
             {
-              "testo": "Un clinico che ha seguito 12 pazienti con cancro della mammella confermato ha osservato in 25 anni arresto o remissione parziale senza trattamento adeguato. Nella maggior parte dei casi la regressione non è stata equiparabile a una guarigione permanente.",
+              "testo": "Tumore primario o malattia non metastatica: un clinico che ha seguito 12 pazienti con cancro della mammella confermato ha osservato in 25 anni arresto o remissione parziale senza trattamento adeguato. Nella maggior parte dei casi la regressione non è stata equiparabile a una guarigione permanente.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -542,7 +509,7 @@
               "prova": "Osservazione clinica di un singolo centro, monografia NCI del 1976. 12 casi, nessun gruppo di controllo, criteri di regressione non dettagliati nell'abstract."
             },
             {
-              "testo": "Nel carcinoma polmonare sono stati descritti casi di regressione spontanea, incluso un NSCLC ALK-positivo non trattato. Il numero di casi della revisione non è riportato nell'abstract (non indicato nell'abstract). Gli autori notano che tra i fattori documentati figurano la biopsia e la ricostituzione immunitaria.",
+              "testo": "Tumore primario o malattia non metastatica: nel carcinoma polmonare sono stati descritti casi di regressione spontanea, incluso un NSCLC ALK-positivo non trattato. Il numero di casi della revisione non è riportato nell'abstract (non indicato nell'abstract). Gli autori notano che tra i fattori documentati figurano la biopsia è la ricostituzione immunitaria.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -575,7 +542,7 @@
               "prova": "Case report con breve revisione della letteratura. L'abstract non indica la fonte della stima né il denominatore. Il fenomeno è descritto come molto raro."
             },
             {
-              "testo": "Secondo una revisione del 2019, le regressioni documentate con sola radioterapia (effetto abscopal) sono molto rare; l'abstract ne data la rarità rispetto alla combinazione con immunoterapia.",
+              "testo": "Secondo una revisione del 2019, le regressioni documentate con sola radioterapia (effetto abscopale) sono molto rare; l'abstract ne data la rarità rispetto alla combinazione con immunoterapia.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -586,7 +553,7 @@
               "prova": "Revisione narrativa (Clin Oncol 2019). Non fornisce un conteggio di casi nell'abstract. Il titolo ('Fool's Gold or El Dorado?') segnala la discussione sulla validità dei casi."
             },
             {
-              "testo": "La revisione del 2018 (Nature Reviews Cancer) descrive l'effetto abscopal, cioè' la regressione di metastasi non irradiate dopo radioterapia, come raro; la combinazione con immunoterapia viene indicata come mezzo per aumentarne la frequenza.",
+              "testo": "La revisione del 2018 (Nature Reviews Cancer) descrive l'effetto abscopale, cioè la regressione di metastasi non irradiate dopo radioterapia, come raro; la combinazione con immunoterapia viene indicata come mezzo per aumentarne la frequenza.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -594,7 +561,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/29449659/"
               },
-              "prova": "Opinione/revisione (Nat Rev Cancer). L'abstract non riporta percentuali di risposta abscopal né dati di serie di casi."
+              "prova": "Opinione/revisione (Nat Rev Cancer). L'abstract non riporta percentuali di risposta abscopale né dati di serie di casi."
             },
             {
               "testo": "Una revisione di chirurgia nel carcinoma renale metastatico afferma che la chirurgia con lo scopo di indurre regressione spontanea non è giustificabile, data la rarità del fenomeno.",
@@ -608,7 +575,7 @@
               "prova": "Revisione narrativa (World J Urol 2005) su chirurgia del carcinoma renale metastatico. Il giudizio sulla rarità non è accompagnato da un conteggio nell'abstract."
             },
             {
-              "testo": "Con l'uso degli inibitori dei checkpoint il numero di casi di effetto abscopal riportati aumenta; l'effetto sistemico è stato a lungo ritenuto troppo raro e imprevedibile per essere un obiettivo terapeutico.",
+              "testo": "Con l'uso degli inibitori dei checkpoint il numero di casi di effetto abscopale riportati aumenta; l'effetto sistemico è stato a lungo ritenuto troppo raro e imprevedibile per essere un obiettivo terapeutico.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -632,10 +599,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/20580882/"
               },
-              "prova": "Revisione PubMed 1951-2008 con criterio modificato di Everson e Cole. Il denominatore non e nell'abstract; il criterio e applicato dagli autori alla propria ricerca, non verificato da terzi."
+              "prova": "Revisione PubMed 1951-2008 con criterio modificato di Everson e Cole. Il denominatore non è nell'abstract; il criterio è applicato dagli autori alla propria ricerca, non verificato da terzi."
             },
             {
-              "testo": "Dai casi riportati, le sedi con più casi di regressione spontanea sono neuroblastoma, carcinoma renale, melanoma maligno e linfomi/leucemie.",
+              "testo": "Tumore primario o malattia non metastatica: dai casi riportati, le sedi con più casi di regressione spontanea sono neuroblastoma, carcinoma renale, melanoma maligno e linfomi/leucemie.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -646,7 +613,7 @@
               "prova": "Rassegna (Papac 1998, In Vivo). L'abstract afferma che la regressione è riportata in quasi tutti i tipi di tumore, ma non fornisce conteggi per sede."
             },
             {
-              "testo": "Nel carcinoma squamoso della testa e del collo sono stati identificati 8 casi di regressione spontanea in una revisione sistematica e metanalisi di case report; meta erano carcinomi delle corde vocali; il tempo medio alla regressione e 4,3 mesi.",
+              "testo": "Tumore primario o malattia non metastatica: nel carcinoma squamoso della testa e del collo sono stati identificati 8 casi di regressione spontanea in una revisione sistematica e metanalisi di case report; metà erano carcinomi delle corde vocali; il tempo medio alla regressione e 4,3 mesi.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -654,10 +621,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/39582210/"
               },
-              "prova": "Revisione sistematica di case report. Tutti i casi erano stati sottoposti a biopsia chirurgica, e in 3 casi sono riportati possibili episodi febbrili prima della regressione. Il campione e piccolo; gli autori indicano sotto-segnalazione."
+              "prova": "Revisione sistematica di case report. Tutti i casi erano stati sottoposti a biopsia chirurgica, e in 3 casi sono riportati possibili episodi febbrili prima della regressione. Il campione è piccolo; gli autori indicano sotto-segnalazione."
             },
             {
-              "testo": "Tumore primario o malattia non metastatica: nel carcinoma polmonare sono stati identificati 14 casi di regressione spontanea (1988-2018) secondo i criteri di Everson e Cole: 6 con disturbi neurologici (in metà dei quali una sindrome paraneoplastica) e 7 con reazione immunologica; il quattordicesimo caso non e classificato nell'abstract.",
+              "testo": "Tumore primario o malattia non metastatica: nel carcinoma polmonare sono stati identificati 14 casi di regressione spontanea (1988-2018) secondo i criteri di Everson e Cole: 6 con disturbi neurologici (in metà dei quali una sindrome paraneoplastica) e 7 con reazione immunologica; il quattordicesimo caso non è classificato nell'abstract.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -709,7 +676,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/31154349/"
               },
-              "prova": "Caso singolo. La regressione e avvenuta dopo un trattamento chemioterapico, quindi non e una regressione senza terapia in senso stretto. L'abstract dice che i 5 casi precedenti di regressione pancreatica non avevano metastasi epatiche."
+              "prova": "Caso singolo. La regressione è avvenuta dopo un trattamento chemioterapico, quindi non è una regressione senza terapia in senso stretto. L'abstract dice che i 5 casi precedenti di regressione pancreatica non avevano metastasi epatiche."
             },
             {
               "testo": "Carcinoma renale con metastasi polmonari e linfonodi mediastinici regrediti dopo nefrectomia citoriduttiva senza terapia neoadiuvante; la regressione è stata mantenuta per 3 anni.",
@@ -720,10 +687,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/32300531/"
               },
-              "prova": "Caso singolo con analisi immunoistochimica dei pezzi chirurgici. Follow-up di 3 anni dichiarato nell'abstract. Il sottotipo istologico non e nell'abstract."
+              "prova": "Caso singolo con analisi immunoistochimica dei pezzi chirurgici. Follow-up di 3 anni dichiarato nell'abstract. Il sottotipo istologico non è nell'abstract."
             },
             {
-              "testo": "Carcinoma renale a cellule chiare con metastasi polmonari biopsiche: dopo lenta progressione, regressione con risposta parziale durevole (RECIST 1.1) senza terapia sistemica; la regressione e seguita alla sospensione del metotrexato e alla crioablazione di una metastasi ossea.",
+              "testo": "Carcinoma renale a cellule chiare con metastasi polmonari biopsiche: dopo lenta progressione, regressione con risposta parziale durevole (RECIST 1.1) senza terapia sistemica; la regressione è seguita alla sospensione del metotrexato e alla crioablazione di una metastasi ossea.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -731,7 +698,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/42187599/"
               },
-              "prova": "Caso singolo. La sospensione dell'immunosoppressione e la crioablazione locale sono entrambi confondenti; l'abstract propone come ipotesi l'effetto abscopal, non dimostrato."
+              "prova": "Caso singolo. La sospensione dell'immunosoppressione e la crioablazione locale sono entrambi confondenti; l'abstract propone come ipotesi l'effetto abscopale, non dimostrato."
             },
             {
               "testo": "Tre pazienti con carcinoma renale a cellule chiare, sottoposti a nefrectomia senza metastasi note, hanno sviluppato metastasi polmonari e mediastiniche successive che sono regredite con risposta completa durevole; follow-up medio di 115 mesi.",
@@ -753,7 +720,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/17177031/"
               },
-              "prova": "Caso singolo. La radioterapia locale e un trattamento: la regressione non e 'spontanea' in senso stretto, anche se gli autori la chiamano cosi."
+              "prova": "Caso singolo. La radioterapia locale è un trattamento: la regressione non è 'spontanea' in senso stretto, anche se gli autori la chiamano così."
             },
             {
               "testo": "Kallmeyer e Dittrich (1992) descrivono un paziente in emodialisi dopo nefrectomia bilaterale con lesioni pleuriche metastatiche istologicamente confermate, che gli autori descrivono come regredite spontaneamente circa 1,5 anni prima. Non è riportata recidiva al controllo successivo, senza durata precisata.",
@@ -921,7 +888,7 @@
               "prova": "Caso singolo. Le metastasi neonatali erano resistenti alla chemioterapia; la regressione spontanea è riferita dagli autori."
             },
             {
-              "testo": "Miller et al. (2014) riportano il primo caso descritto di regressione completa spontanea di melanoma congiuntivale, senza recidiva a 6 anni.",
+              "testo": "Tumore primario o malattia non metastatica: miller et al. (2014) riportano il primo caso descritto di regressione completa spontanea di melanoma congiuntivale, senza recidiva a 6 anni.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -932,7 +899,7 @@
               "prova": "Caso singolo; diagnosi istologica di melanoma prima della regressione. Il primo caso è dichiarato dagli autori, non verificato in altre fonti."
             },
             {
-              "testo": "Nella coorte olandese di 31 pazienti con neuroblastoma 4S senza amplificazione di MYCN (1972-2012), il tumore primario è regredito completamente nel 69% dei casi dopo 13 mesi (range 6-73). Il 52% ha ricevuto terapia antitumorale e i tassi di regressione sono risultati simili tra trattati e non trattati.",
+              "testo": "Nella coorte olandese di 31 pazienti con neuroblastoma 4S senza amplificazione di MYCN (1972-2012), il tumore primario è regredito completamente nel 69% dei casi dopo una mediana di 13 mesi (range 6-73). Il 52% ha ricevuto terapia antitumorale e i tassi di regressione sono risultati simili tra trattati e non trattati.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -987,7 +954,7 @@
               "prova": "Serie retrospettiva di 6 pazienti. La maggior parte ha ricevuto chemioterapia, quindi non è osservazione pura."
             },
             {
-              "testo": "In una revisione di 21 casi di leucemia linfatica cronica con remissione spontanea (20 da letteratura, 1 istituzionale), 14 (67%) sono passati a linfocitosi B monoclonale e 7 (33%) a fenotipo normale.",
+              "testo": "Tumore primario o malattia non metastatica: in una revisione di 21 casi di leucemia linfatica cronica con remissione spontanea (20 da letteratura, 1 istituzionale), 14 (67%) sono passati a linfocitosi B monoclonale e 7 (33%) a fenotipo normale.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -998,7 +965,7 @@
               "prova": "Casi da letteratura con definizione: assenza di linfoadenopatia e splenomegalia, conta linfocitaria sotto 5x10^9/L per più di 9 mesi senza terapia. Numerosità piccola; la durata della malattia prima della remissione è 13 anni nel gruppo MBL e 3 anni nel gruppo a fenotipo normale."
             },
             {
-              "testo": "Gli autori riportano un caso di leucemia congenita cutanea con remissione spontanea e rivedono 18 casi analoghi in letteratura, quasi tutti mieloidi; sei di questi casi hanno poi recidivato.",
+              "testo": "Tumore primario o malattia non metastatica: gli autori riportano un caso di leucemia congenita cutanea con remissione spontanea e rivedono 18 casi analoghi in letteratura, quasi tutti mieloidi; sei di questi casi hanno poi recidivato.",
               "livello": "ipotesi",
               "fonte": {
                 "tipo": "PMID",
@@ -1009,7 +976,7 @@
               "prova": "Caso singolo più rassegna. Le recidive riguardano i casi della letteratura. Gli autori suggeriscono di ritardare la chemioterapia finché non c'è compromissione vitale."
             },
             {
-              "testo": "Tre neonati con leucemia congenita hanno avuto periodi prolungati di remissione spontanea senza chemioterapia iniziale.",
+              "testo": "Tumore primario o malattia non metastatica: tre neonati con leucemia congenita hanno avuto periodi prolungati di remissione spontanea senza chemioterapia iniziale.",
               "livello": "ipotesi",
               "fonte": {
                 "tipo": "PMID",
@@ -1042,7 +1009,7 @@
               "prova": "Caso singolo con follow-up di 18 anni. L'abstract non chiarisce la durata della remissione."
             },
             {
-              "testo": "Un paziente con linfoma diffuso a grandi cellule B EBV-positivo ha presentato tre regressioni spontanee con recidive ed è morto senza trattamento antitumorale a 5 anni e 10 mesi. La rassegna citata nell'abstract riporta che oltre metà dei casi di regressione è extranodale.",
+              "testo": "Tumore primario o malattia non metastatica: un paziente con linfoma diffuso a grandi cellule B EBV-positivo ha presentato tre regressioni spontanee con recidive ed è morto senza trattamento antitumorale a 5 anni e 10 mesi. La rassegna citata nell'abstract riporta che oltre metà dei casi di regressione è extranodale.",
               "livello": "ipotesi",
               "fonte": {
                 "tipo": "PMID",
@@ -1053,7 +1020,7 @@
               "prova": "Caso singolo con rassegna di letteratura. L'abstract riferisce la letteratura in modo generico, senza numeri assoluti."
             },
             {
-              "testo": "Un NSCLC localmente avanzato è regredito senza alcun trattamento in un paziente che ha rifiutato la terapia potenzialmente curativa. Il paziente è sopravvissuto più di 2 anni con regressione documentata da TC seriate.",
+              "testo": "Tumore primario o malattia non metastatica: un NSCLC localmente avanzato è regredito senza alcun trattamento in un paziente che ha rifiutato la terapia potenzialmente curativa. Il paziente è sopravvissuto più di 2 anni con regressione documentata da TC seriate.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1086,7 +1053,7 @@
               "prova": "Case report singolo. La regressione è osservata senza trattamento, ma non è dimostrato che il tumore regredito e quello nuovo siano collegati."
             },
             {
-              "testo": "Un carcinoma squamoso polmonare T1N0 di 2,0 x 1,4 x 1,5 cm si è ridotto a 1,6 x 0,9 x 0,9 cm in 3 mesi dopo la biopsia, senza altri interventi. La lesione si è stabilizzata nel follow-up di un anno.",
+              "testo": "Tumore primario o malattia non metastatica: un carcinoma squamoso polmonare T1N0 di 2,0 x 1,4 x 1,5 cm si è ridotto a 1,6 x 0,9 x 0,9 cm in 3 mesi dopo la biopsia, senza altri interventi. La lesione si è stabilizzata nel follow-up di un anno.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1097,7 +1064,7 @@
               "prova": "Case report singolo. La biopsia è un evento concomitante, non dimostrato come causa della regressione."
             },
             {
-              "testo": "Un SCLC con retinopatia associata al cancro ha mostrato regressione parziale del tumore primitivo e dei linfonodi senza terapia. Gli autori hanno trovato anticorpi anti-recoverin e attivazione di linfociti T citotossici specifici.",
+              "testo": "Tumore primario o malattia non metastatica: un SCLC con retinopatia associata al cancro ha mostrato regressione parziale del tumore primitivo e dei linfonodi senza terapia. Gli autori hanno trovato anticorpi anti-recoverin e attivazione di linfociti T citotossici specifici.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1119,7 +1086,7 @@
               "prova": "Case report singolo. Secondo l'abstract la normalizzazione dei marcatori immunologici sierici precede la regressione; il nesso causale non è dimostrato e gli autori parlano di possibile recupero della funzione immunitaria."
             },
             {
-              "testo": "In una serie di 4 pazienti con carcinoma renale metastatico e lunga sopravvivenza, 2 hanno mostrato regressione spontanea di metastasi polmonari: uno dopo sola nefrectomia e uno dopo ormonoterapia e nefrectomia.",
+              "testo": "In una serie di 4 pazienti con carcinoma renale metastatico e lunga sopravvivenza, 2 hanno mostrato regressione spontanea di metastasi polmonari: uno dopo sola nefrectomia è uno dopo ormonoterapia e nefrectomia.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1163,17 +1130,6 @@
               "prova": "Case report singolo. La chemioterapia precedente rende la regressione non pura. La durata di 6 anni è riportata dall'abstract."
             },
             {
-              "testo": "Un carcinoma renale a cellule chiare con metastasi polmonari è rimasto in risposta parziale durevole secondo RECIST 1.1 senza terapia sistemica, dopo crioablazione di una metastasi ossea sintomatica e sospensione del methotrexate; nel follow-up esteso non è emersa progressione.",
-              "livello": "sperimentale",
-              "fonte": {
-                "tipo": "PMID",
-                "id": "42187599",
-                "verificata": true,
-                "url": "https://pubmed.ncbi.nlm.nih.gov/42187599/"
-              },
-              "prova": "Case report singolo. La crioablazione locale e la sospensione del methotrexate sono eventi concomitanti; gli autori propongono un'immunità ripristinata o un effetto abscopal, ma il meccanismo resta ipotetico."
-            },
-            {
               "testo": "In un paziente con carcinoma prostatico metastatico resistente alla castrazione, si è osservata regressione biochimica e radiologica dopo episodi multipli di sepsi.",
               "livello": "sperimentale",
               "fonte": {
@@ -1196,7 +1152,7 @@
               "prova": "Case report singolo. Il paziente aveva avuto terapia ormonale, radioterapia e castrazione chirurgica prima della regressione: è un confondente rilevante."
             },
             {
-              "testo": "Revisione sistematica di 24 casi pubblicati in 15 report di effetto abscopal con radioterapia più' immunoterapia: dose totale mediana 18-58 Gy; tempo alla risposta abscopal da meno di un mese a 12 mesi.",
+              "testo": "Revisione sistematica di 24 casi pubblicati in 15 report di effetto abscopale con radioterapia più immunoterapia: dose totale mediana 18-58 Gy; tempo alla risposta abscopale da meno di un mese a 12 mesi.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1204,10 +1160,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/31057997/"
               },
-              "prova": "Revisione di casi pubblicati (Cureus 2019). Nessun denominatore di pazienti trattati; la definizione di effetto abscopal varia tra i report; l'abstract non riporta la frequenza con e senza immunoterapia."
+              "prova": "Revisione di casi pubblicati (Cureus 2019). Nessun denominatore di pazienti trattati; la definizione di effetto abscopale varia tra i report; l'abstract non riporta la frequenza con e senza immunoterapia."
             },
             {
-              "testo": "Revisione narrativa di 21 pazienti con melanoma metastatico (19 case report) che hanno presentato effetto abscopal dopo radioterapia dopo progressione su terapia sistemica; la frequenza segnalata risulta maggiore con le immunoterapie moderne.",
+              "testo": "Revisione narrativa di 21 pazienti con melanoma metastatico (19 case report) che hanno presentato effetto abscopale dopo radioterapia dopo progressione su terapia sistemica; la frequenza segnalata risulta maggiore con le immunoterapie moderne.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1218,7 +1174,7 @@
               "prova": "Revisione narrativa di casi selezionati (Cureus 2024). Pazienti selezionati per la pubblicazione; nessun denominatore; l'aumento di frequenza è riportato come osservazione, senza un confronto formale."
             },
             {
-              "testo": "Tre casi propri di carcinoma polmonare non a piccole cellule con effetto abscopal dopo immunoterapia e radioterapia, insieme a una breve revisione dei casi pubblicati.",
+              "testo": "Tre casi propri di carcinoma polmonare non a piccole cellule con effetto abscopale dopo immunoterapia e radioterapia, insieme a una breve revisione dei casi pubblicati.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1229,7 +1185,7 @@
               "prova": "Tre case report e revisione (Immunotherapy 2019). Campione minimo; l'abstract non riporta frequenze."
             },
             {
-              "testo": "In 25 anni di pratica specialistica senologica, l'autore ha osservato 12 pazienti con carcinoma mammario con arresto temporaneo o remissione parziale in assenza di trattamento adeguato; nella maggior parte dei casi la regressione non ha coinciso con guarigione permanente.",
+              "testo": "Tumore primario o malattia non metastatica: in 25 anni di pratica specialistica senologica, l'autore ha osservato 12 pazienti con carcinoma mammario con arresto temporaneo o remissione parziale in assenza di trattamento adeguato; nella maggior parte dei casi la regressione non ha coinciso con guarigione permanente.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1295,7 +1251,7 @@
               "prova": "Caso singolo (Clin J Gastroenterol 2025). Mostra che la regressione del primario non esclude la metastasi linfonodale; nessuna quantificazione di frequenza."
             },
             {
-              "testo": "Carcinoma polmonare non a piccole cellule di stadio IIIA con regressione di tumore primario e linfonodi mediastinici dopo biopsia mediastinoscopica; nessuna recidiva riportata al follow-up.",
+              "testo": "Tumore primario o malattia non metastatica: carcinoma polmonare non a piccole cellule di stadio IIIA con regressione di tumore primario e linfonodi mediastinici dopo biopsia mediastinoscopica; nessuna recidiva riportata al follow-up.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1319,10 +1275,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/7954239/"
               },
-              "prova": "Due casi con diagnosi confermata e follow-up radiologico (cui gli autori danno valore). Dopo amputazione, le metastasi polmonari sono comparse nonostante chemioterapia adiuvante; gli autori escludono un effetto diretto della chemioterapia sulla regressione. Il giudizio sui casi precedenti e degli autori, non un conteggio."
+              "prova": "Due casi con diagnosi confermata e follow-up radiologico (cui gli autori danno valore). Dopo amputazione, le metastasi polmonari sono comparse nonostante chemioterapia adiuvante; gli autori escludono un effetto diretto della chemioterapia sulla regressione. Il giudizio sui casi precedenti è degli autori, non un conteggio."
             },
             {
-              "testo": "Carcinoma renale con metastasi polmonari regredite dopo embolizzazione preoperatoria del primario e nefrectomia; una metastasi cerebrale e comparsa 14 mesi dopo l'intervento e ha richiesto craniotomia; paziente libera da malattia a 21 mesi.",
+              "testo": "Carcinoma renale con metastasi polmonari regredite dopo embolizzazione preoperatoria del primario e nefrectomia; una metastasi cerebrale è comparsa 14 mesi dopo l'intervento e ha richiesto craniotomia; paziente libera da malattia a 21 mesi.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1330,7 +1286,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/452221/"
               },
-              "prova": "Caso singolo. L'embolizzazione e un intervento, quindi un confondente. La regressione non è stata seguita oltre i 21 mesi."
+              "prova": "Caso singolo. L'embolizzazione è un intervento, quindi un confondente. La regressione non è stata seguita oltre i 21 mesi."
             },
             {
               "testo": "Carcinoma renale con metastasi polmonari e del cuoio capelluto regredite completamente dopo nefrectomia; successivamente comparsa una metastasi cerebrale senza recidiva radiologica del primario o del polmone.",
@@ -1399,7 +1355,7 @@
               "prova": "Revisione storica; criteri esatti di cura e durata del follow-up non dettagliati nell'abstract."
             },
             {
-              "testo": "In una revisione sistematica di 4348 pazienti con melanoma a primario ignoto, la regressione del tumore nei siti metastatici e il basso carico linfonodale si associano a esito più' favorevole.",
+              "testo": "In una revisione sistematica di 4348 pazienti con melanoma a primario ignoto, la regressione del tumore nei siti metastatici e il basso carico linfonodale si associano a esito più favorevole.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1553,7 +1509,7 @@
               "prova": "L'esito è il tempo fino al trattamento, non la regressione spontanea: il dato non isola la quota di pazienti che regredisce."
             },
             {
-              "testo": "In tre coorti controllate di carcinoma mammario non trattato (diagnosi 1978-2006) la sopravvivenza globale a 5 anni era 19-43%. Il rischio relativo di regressione per casi rilevati allo screening rispetto a quelli non screenati era 1,2 e 1,1 in due coorti; gli autori stimano che circa 1 su 10 casi rilevati allo screening possa regredire.",
+              "testo": "Tumore primario o malattia non metastatica: in tre coorti controllate di carcinoma mammario non trattato (diagnosi 1978-2006) la sopravvivenza globale a 5 anni era 19-43%. Il rischio relativo di regressione per casi rilevati allo screening rispetto a quelli non screenati era 1,2 e 1,1 in due coorti; gli autori stimano che circa 1 su 10 casi rilevati allo screening possa regredire.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1564,7 +1520,7 @@
               "prova": "Revisione sistematica di 8 coorti e 12 serie di casi (3593 carcinomi non trattati), con regressione stimata solo su 2 coorti. La stima di 1 su 10 deriva da due studi; i numeri di regressione non sono separati nell'abstract."
             },
             {
-              "testo": "Nel carcinoma epatocellulare di una serie retrospettiva, uno dei 5 casi di regressione ha avuto recidiva con decesso nel follow-up di 12-21 mesi.",
+              "testo": "Tumore primario o malattia non metastatica: nel carcinoma epatocellulare di una serie retrospettiva, uno dei 5 casi di regressione ha avuto recidiva con decesso nel follow-up di 12-21 mesi.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1594,10 +1550,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/33250744/"
               },
-              "prova": "Serie di 3 casi con follow-up medio di 115 mesi. Il dato e la durata del follow-up, non la durata della regressione, e non stima la probabilita di ricaduta. La nefrectomia non era citoriduttiva: il tumore primario era non metastatico."
+              "prova": "Serie di 3 casi con follow-up medio di 115 mesi. Il dato è la durata del follow-up, non la durata della regressione, e non stima la probabilità di ricaduta. La nefrectomia non era citoriduttiva: il tumore primario era non metastatico."
             },
             {
-              "testo": "Nello studio di fase 3 randomizzato sunitinib contro placebo (con best supportive care) in tumori neuroendocrini pancreatici avanzati, la risposta obiettiva è 9,3% con sunitinib e 0% con placebo; la PFS mediana è 11,4 contro 5,5 mesi.",
+              "testo": "Tumore primario o malattia non metastatica: nello studio di fase 3 randomizzato sunitinib contro placebo (con best supportive care) in tumori neuroendocrini pancreatici avanzati, la risposta obiettiva è 9,3% con sunitinib e 0% con placebo; la PFS mediana è 11,4 contro 5,5 mesi.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1624,7 +1580,7 @@
           "titolo": "Spiegazioni alternative e qualità della documentazione",
           "voci": [
             {
-              "testo": "Nei casi di regressione del carcinoma pancreatico è possibile una diagnosi errata: pancreatite autoimmune, insulinoma e tumori benigni sono indicati come confondenti; la descrizione variabile dei casi rende il fenomeno soggetto a errore.",
+              "testo": "Tumore primario o malattia non metastatica: nei casi di regressione del carcinoma pancreatico è possibile una diagnosi errata: pancreatite autoimmune, insulinoma e tumori benigni sono indicati come confondenti; la descrizione variabile dei casi rende il fenomeno soggetto a errore.",
               "livello": "ipotesi",
               "fonte": {
                 "tipo": "PMID",
@@ -1632,7 +1588,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/22736913/"
               },
-              "prova": "Rassegna dei casi (Herreros-Villanueva 2012). Il numero dei casi non e nell'abstract. Gli autori indicano il rischio di misdiagnosi come spiegazione alternativa, non come conclusione."
+              "prova": "Rassegna dei casi (Herreros-Villanueva 2012). Il numero dei casi non è nell'abstract. Gli autori indicano il rischio di misdiagnosi come spiegazione alternativa, non come conclusione."
             },
             {
               "testo": "Per il carcinoma renale la revisione indica come spiegazioni candidate sia la misdiagnosi sia le reazioni immunologiche, e sottolinea che una diagnostica affidabile e la segnalazione di tutti i casi sono essenziali.",
@@ -1646,7 +1602,7 @@
               "prova": "Rassegna di 59 case report (Janiszewska 2013). Gli autori stessi non risolvono il dilemma tra misdiagnosi e immunità."
             },
             {
-              "testo": "Tumore primario o malattia non metastatica: nelle 13 lesioni pineali con regressione descritte, in tutti i casi era stato eseguito un qualche trattamento prima della regressione (per esempio steroidi o trattamento dell'idrocefalo); nessuna delle sei ipotesi meccanicistiche e risultata dimostrata.",
+              "testo": "Tumore primario o malattia non metastatica: nelle 13 lesioni pineali con regressione descritte, in tutti i casi era stato eseguito un qualche trattamento prima della regressione (per esempio steroidi o trattamento dell'idrocefalo); nessuna delle sei ipotesi meccanicistiche è risultata dimostrata.",
               "livello": "ipotesi",
               "fonte": {
                 "tipo": "PMID",
@@ -1665,7 +1621,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/31295590/"
               },
-              "prova": "Lesioni intracraniche non metastatiche, con quattro ipotesi che gli autori non dimostrano. Il dato e rilevante per la lettura dei casi di regressione dopo intervento."
+              "prova": "Lesioni intracraniche non metastatiche, con quattro ipotesi che gli autori non dimostrano. Il dato è rilevante per la lettura dei casi di regressione dopo intervento."
             },
             {
               "testo": "Dei 176 casi di Everson e Cole, 71 (40%) erano associati a un qualche trauma operatorio; l'autore sostiene che la stimolazione immunitaria sia il fattore più importante.",
@@ -1676,10 +1632,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/6166811/"
               },
-              "prova": "Rilettura di Cole 1981 (J Surg Oncol). Il denominatore (176 casi di Everson e Cole) e nell'abstract; la definizione di trauma operatorio non e specificata. La tesi immunologica e dell'autore, non dimostrata."
+              "prova": "Rilettura di Cole 1981 (J Surg Oncol). Il denominatore (176 casi di Everson e Cole) è nell'abstract; la definizione di trauma operatorio non è specificata. La tesi immunologica è dell'autore, non dimostrata."
             },
             {
-              "testo": "Tumore primario o malattia non metastatica: nei 13 casi di regressione della vescica riportati da Everson e Cole, la regressione e avvenuta in 10 dopo trapianto degli ureteri fuori dalla vescica (diversione urinaria).",
+              "testo": "Tumore primario o malattia non metastatica: nei 13 casi di regressione della vescica riportati da Everson e Cole, la regressione è avvenuta in 10 dopo trapianto degli ureteri fuori dalla vescica (diversione urinaria).",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1687,7 +1643,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/792571/"
               },
-              "prova": "Tumore primario della vescica, non metastatico. La diversione urinaria e un intervento chirurgico: confondente. L'autore la indica come il dato 'più significativo' della raccolta."
+              "prova": "Tumore primario della vescica, non metastatico. La diversione urinaria è un intervento chirurgico: confondente. L'autore la indica come il dato 'più significativo' della raccolta."
             },
             {
               "testo": "Tre casi di carcinoma renale primario regrediti dopo biopsia percutanea guidata da immagini; la regressione spontanea del RCC metastatico è descritta come rara ma ben documentata.",
@@ -1701,7 +1657,7 @@
               "prova": "Serie di 3 casi con revisione. L'abstract riporta la biopsia percutanea guidata da immagini come evento precedente la regressione, senza attribuire un nesso causale."
             },
             {
-              "testo": "Carcinoma pancreatico regredito dopo un infarto miocardico che aveva ritardato l'intervento programmato; il meccanismo è descritto come poco compreso e possibilmente multifattoriale.",
+              "testo": "Tumore primario o malattia non metastatica: carcinoma pancreatico regredito dopo un infarto miocardico che aveva ritardato l'intervento programmato; il meccanismo è descritto come poco compreso e possibilmente multifattoriale.",
               "livello": "ipotesi",
               "fonte": {
                 "tipo": "PMID",
@@ -1709,10 +1665,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/29216532/"
               },
-              "prova": "Caso singolo con revisione dei casi pancreatici. L'infarto e un evento clinico con possibile effetto sulla malattia, non un trattamento."
+              "prova": "Caso singolo con revisione dei casi pancreatici. L'infarto è un evento clinico con possibile effetto sulla malattia, non un trattamento."
             },
             {
-              "testo": "I meccanismi proposti per la regressione spontanea includono immunità, fattori di crescita e citochine, differenziazione, ormoni, eliminazione di cancerogeni, necrosi, apoptosi ed epigenetica; il supporto clinico e di laboratorio e variabile.",
+              "testo": "I meccanismi proposti per la regressione spontanea includono immunità, fattori di crescita e citochine, differenziazione, ormoni, eliminazione di cancerogeni, necrosi, apoptosi ed epigenetica; il supporto clinico e di laboratorio è variabile.",
               "livello": "ipotesi",
               "fonte": {
                 "tipo": "PMID",
@@ -1734,7 +1690,7 @@
               "prova": "Revisione narrativa. Nell'abstract non è quantificata la quota di casi attribuibile a errore diagnostico."
             },
             {
-              "testo": "Tumore primario o malattia non metastatica: freih-Fraih e colleghi (2022) descrivono una lesione renale interpretata istologicamente come pielonefrite xantogranulomatosa, seguita da un linfonodo para-aortico cresciuto fino a 4 cm con citologia di carcinoma renale a cellule chiare. Gli autori dichiarano che molti casi riportati di regressione di carcinoma renale primario sono stati contestati.",
+              "testo": "Tumore primario o malattia non metastatica: Freih-Fraih e colleghi (2022) descrivono una lesione renale interpretata istologicamente come pielonefrite xantogranulomatosa, seguita da un linfonodo para-aortico cresciuto fino a 4 cm con citologia di carcinoma renale a cellule chiare. Gli autori dichiarano che molti casi riportati di regressione di carcinoma renale primario sono stati contestati.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1764,7 +1720,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/42187599/"
               },
-              "prova": "Caso singolo con due interventi concomitanti, che rendono impossibile attribuire la regressione a uno solo. Gli autori propongono ripristino immunitario e effetto abscopal."
+              "prova": "Caso singolo con due interventi concomitanti, che rendono impossibile attribuire la regressione a uno solo. Gli autori propongono ripristino immunitario e effetto abscopale."
             },
             {
               "testo": "Buchler e colleghi (2021) descrivono due pazienti con carcinoma renale metastatico in cui la regressione è comparsa 3 e 4 mesi dopo un'infezione da SARS-CoV-2, dopo un ritardo del trattamento. Gli autori ipotizzano un ruolo dell'immunità innata.",
@@ -1844,7 +1800,7 @@
               "prova": "Revisione narrativa. Il titolo riporta 'metastatic regression'. La conclusione è dell'autore e non deriva da un confronto controllato."
             },
             {
-              "testo": "Emanuel et al. (2008) notano che l'associazione tra regressione completa del primario e malattia metastatica si basa su evidenze 'largamente aneddotiche', cioè' case report e piccole serie.",
+              "testo": "Emanuel et al. (2008) notano che l'associazione tra regressione completa del primario e malattia metastatica si basa su evidenze 'largamente aneddotiche', cioè case report e piccole serie.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1899,17 +1855,6 @@
               "prova": "Ipotesi di case report; i casi simili non sono quantificati e non sono stati trovati dati di confronto con e senza biopsia."
             },
             {
-              "testo": "Behnia et al. (2018) ipotizzano che la biopsia possa aver contribuito, attraverso una modulazione immunitaria, alla regressione di una metastasi polmonare di melanoma; il meccanismo non è noto.",
-              "livello": "ipotesi",
-              "fonte": {
-                "tipo": "PMID",
-                "id": "29988770",
-                "verificata": true,
-                "url": "https://pubmed.ncbi.nlm.nih.gov/29988770/"
-              },
-              "prova": "Un solo caso radiologico con PET-TC; l'ipotesi non è verificabile da un caso."
-            },
-            {
               "testo": "Nel case report di Kalialis (2008) gli autori suggeriscono che integratori e terapie alternative abbiano potuto contribuire alla regressione.",
               "livello": "ipotesi",
               "fonte": {
@@ -1918,7 +1863,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/18626313/"
               },
-              "prova": "Singolo caso con esposizione a più' agenti non separabili; nessuna prova che abbiano contribuito. Gli stessi autori dichiarano che non sono raccomandabili."
+              "prova": "Singolo caso con esposizione a più agenti non separabili; nessuna prova che abbiano contribuito. Gli stessi autori dichiarano che non sono raccomandabili."
             },
             {
               "testo": "Nelle fasi I e II dei trial di farmaci, le risposte oggettive in melanoma e carcinoma renale non predicono l'approvazione regolatoria; l'abstract ricorda che in questi tumori si osservano regressioni spontanee, ragione per cui le risposte sono state esaminate.",
@@ -1987,7 +1932,7 @@
               "prova": "Rassegna; i meccanismi sono discussi come ipotesi. L'abstract non riporta proporzioni."
             },
             {
-              "testo": "In un carcinoma mammario, la citologia con ago sottile era maligna ma l'istologia non ha mostrato cellule tumorali. Gli autori parlano di remissione spontanea, ma riconoscono che errore di campionamento o sovradiagnosi citologica sono spiegazioni alternative.",
+              "testo": "Tumore primario o malattia non metastatica: in un carcinoma mammario, la citologia con ago sottile era maligna ma l'istologia non ha mostrato cellule tumorali. Gli autori parlano di remissione spontanea, ma riconoscono che errore di campionamento o sovradiagnosi citologica sono spiegazioni alternative.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -2031,7 +1976,7 @@
               "prova": "Metaanalisi (Radiology 2020) di trial clinici, analisi post hoc di trial e studi prospettici. L'abstract descrive quattro categorie di definizione (RECIST 1.1 in due varianti, RECIST 1.0, irRC), non uniformi tra studi. Limite: eterogeneità tra studi."
             },
             {
-              "testo": "Nel linfoma trattato con inibitori dei checkpoint l'incidenza pooled di pseudoprogressione è 10% (IC 95% 6-17%); tra i pazienti con risposta indeterminata secondo LYRIC la quota è 19%.",
+              "testo": "Tumore primario o malattia non metastatica: nel linfoma trattato con inibitori dei checkpoint l'incidenza pooled di pseudoprogressione è 10% (IC 95% 6-17%); tra i pazienti con risposta indeterminata secondo LYRIC la quota è 19%.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -2064,7 +2009,7 @@
               "prova": "Analisi aggregata IPD di 40 casi (J Thorac Dis 2025), confronto tra prosecuzione e sospensione non randomizzato. La differenza di sopravvivenza è confondibile dalla selezione dei pazienti; gli autori concludono che la prosecuzione migliora gli esiti, ma l'abstract qualifica come ipotesi generatrice solo il quadro diagnostico-terapeutico proposto."
             },
             {
-              "testo": "Revisione di 5 segnalazioni con 7 pazienti con pseudoprogressione sintomatica in NSCLC trattato con immunoterapia, cui si aggiunge un caso proprio con risposta quasi completa dopo una sola dose; gli autori ritengono che iRECIST possa non distinguere alcuni casi dalla progressione vera.",
+              "testo": "Tumore primario o malattia non metastatica: revisione di 5 segnalazioni con 7 pazienti con pseudoprogressione sintomatica in NSCLC trattato con immunoterapia, cui si aggiunge un caso proprio con risposta quasi completa dopo una sola dose; gli autori ritengono che iRECIST possa non distinguere alcuni casi dalla progressione vera.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -2072,7 +2017,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/30367809/"
               },
-              "prova": "Revisione con 7 pazienti totali più' un caso proprio (Radiol Oncol 2018). Campione minimo; l'abstract non riporta criteri di inclusione."
+              "prova": "Revisione con 7 pazienti totali più un caso proprio (Radiol Oncol 2018). Campione minimo; l'abstract non riporta criteri di inclusione."
             },
             {
               "testo": "Tumore primario o malattia non metastatica: lesione renale primaria di 3 cm che all'istologia mostrava fibro-infiammazione e necrosi senza cellule neoplastiche, interpretata come pielonefrite xantogranulomatosa; un anno dopo un linfonodo para-aortico è cresciuto a 4 cm ed è risultato carcinoma renale a cellule chiare. Gli autori considerano il caso una regressione spontanea completa di carcinoma renale primario.",
@@ -2097,7 +2042,7 @@
               "prova": "Caso singolo (Pathol Int 2004). Chemioterapia successiva e diagnosi retrospettiva (sequenziamento CDR3 che collega la lesione mammaria al tumore cerebrale): la regressione non è attribuibile solo a un meccanismo spontaneo."
             },
             {
-              "testo": "Una lesione mammaria ha regredito completamente prima della biopsia; la diagnosi finale è stata fasciite nodulare con FISH positivo per riarrangiamento di USP6, cioè' una lesione benigna.",
+              "testo": "Una lesione mammaria ha regredito completamente prima della biopsia; la diagnosi finale è stata fasciite nodulare con FISH positivo per riarrangiamento di USP6, cioè una lesione benigna.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -2105,7 +2050,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/26698206/"
               },
-              "prova": "Caso singolo (BMJ Case Rep 2015). Non è un tumore maligno: esempio di risoluzione spontanea che può' essere scambiata per regressione oncologica e di citologia non diagnostica da sola."
+              "prova": "Caso singolo (BMJ Case Rep 2015). Non è un tumore maligno: esempio di risoluzione spontanea che può essere scambiata per regressione oncologica e di citologia non diagnostica da sola."
             },
             {
               "testo": "Gli autori riportano una correlazione positiva tra regressioni spontanee di tumori e infezioni febbrili, e la collegano a una stimolazione dell'immunità innata; l'abstract non fornisce numeri.",
@@ -2152,7 +2097,7 @@
               "prova": "Revisione narrativa (Anticancer Drugs 2016). Il BCG per il carcinoma vescicale superficiale è un uso diverso dalla regressione spontanea: la revisione non separa le due cose nell'abstract."
             },
             {
-              "testo": "In cellule tumorali diverse, la radiazione induce l'esonucleasi Trex1 sopra dosi di 12-18 Gy; secondo lo studio preclinico, l'effetto abscopal con inibitori dei checkpoint richiede linfociti T CD8+ attivati tramite interferone-beta.",
+              "testo": "In cellule tumorali diverse, la radiazione induce l'esonucleasi Trex1 sopra dosi di 12-18 Gy; secondo lo studio preclinico, l'effetto abscopale con inibitori dei checkpoint richiede linfociti T CD8+ attivati tramite interferone-beta.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -2160,7 +2105,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/28598415/"
               },
-              "prova": "Studio preclinico (Nat Commun 2017). L'abstract descrive l'induzione di Trex1 in cellule tumorali e un effetto abscopal sistemico, senza specificare il modello animale; nessun dato clinico umano. Da citare solo come meccanismo ipotizzato dagli autori."
+              "prova": "Studio preclinico (Nat Commun 2017). L'abstract descrive l'induzione di Trex1 in cellule tumorali e un effetto abscopale sistemico, senza specificare il modello animale; nessun dato clinico umano. Da citare solo come meccanismo ipotizzato dagli autori."
             }
           ]
         },
@@ -2168,7 +2113,7 @@
           "titolo": "Limiti, assenze di prova e affermazioni negative",
           "voci": [
             {
-              "testo": "Le revisioni (Everson e Cole, Boyd, Challis) non permettono resoconti univoci dei meccanismi; quasi meta degli autori dei casi raccolti non propone una causa.",
+              "testo": "Le revisioni (Everson e Cole, Boyd, Challis) non permettono resoconti univoci dei meccanismi; quasi metà degli autori dei casi raccolti non propone una causa.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -2176,7 +2121,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/2206563/"
               },
-              "prova": "Revisione dei casi 1900-1987 (Challis e Stam 1990). Nessun totale di casi nell'abstract. Il dato sulla meta degli autori e un'osservazione di rassegna."
+              "prova": "Revisione dei casi 1900-1987 (Challis e Stam 1990). Nessun totale di casi nell'abstract. Il dato sulla metà degli autori e un'osservazione di rassegna."
             },
             {
               "testo": "Gli autori sollevano il dubbio che i casi di regressione spontanea del tumore toracico non rappresentino una vera regressione, e applicano un criterio modificato di Everson e Cole per separarli.",
@@ -2190,7 +2135,7 @@
               "prova": "Il criterio modificato non è riportato per intero nell'abstract. La stessa revisione applica i criteri alla letteratura e non ne verifica la diagnosi caso per caso."
             },
             {
-              "testo": "La regressione spontanea del carcinoma squamoso della testa e del collo e probabilmente sotto-riportata.",
+              "testo": "La regressione spontanea del carcinoma squamoso della testa e del collo è probabilmente sotto-riportata.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -2198,7 +2143,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/39582210/"
               },
-              "prova": "Revisione sistematica di 8 casi (Lau 2024). L'affermazione di sotto-segnalazione non e quantificata nell'abstract."
+              "prova": "Revisione sistematica di 8 casi (Lau 2024). L'affermazione di sotto-segnalazione non è quantificata nell'abstract."
             },
             {
               "testo": "I meccanismi della regressione spontanea non sono ancora completamente chiariti; infezioni, biopsia e alterazioni del microambiente tumorale sono indicati come fattori ricorrenti nei casi documentati.",
@@ -2231,7 +2176,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/8326579/"
               },
-              "prova": "Dichiarazione presente nell'abstract: 4 di 91 pazienti (4,4%) con regressione di tutte le metastasi dopo nefrectomia citoriduttiva, selezionati prima dell'intervento per l'idoneità a IL-2 ad alte dosi. Il limite riguarda la stima di frequenza; l'abstract cita 'meno dell'1%' come dato di letteratura e"
+              "prova": "Dichiarazione presente nell'abstract: 4 di 91 pazienti (4,4%) con regressione di tutte le metastasi dopo nefrectomia citoriduttiva, selezionati prima dell'intervento per l'idoneità a IL-2 ad alte dosi. Il limite riguarda la stima di frequenza; l'abstract cita 'meno dell'1%' come dato di letteratura."
             },
             {
               "testo": "Tre pazienti stadio IV hanno presentato regressione emorragica di metastasi cutanee durante vaccinazione terapeutica in trial clinici.",
@@ -2278,7 +2223,7 @@
               "prova": "Modello animale, non clinico: non è evidenza per l'uomo. Serve solo a descrivere la risposta immunitaria dell'ospite."
             },
             {
-              "testo": "Tumore primario o malattia non metastatica: tra 26 lattanti sotto i 3 mesi con tumori epatici, 7 emangioendoteliomi infantili non resecati sono regrediti spontaneamente in 6 mesi-3 anni. Il testo disponibile dell'abstract è incompleto nel record: la regressione degli epatoblastomi non è verificabile da esso.",
+              "testo": "Lesione benigna, non tumore maligno: tra 26 lattanti sotto i 3 mesi con tumori epatici, 7 emangioendoteliomi infantili non resecati sono regrediti spontaneamente in 6 mesi-3 anni. Il testo disponibile dell'abstract è incompleto nel record: la regressione degli epatoblastomi non è verificabile da esso.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -2300,7 +2245,7 @@
               "prova": "Il denominatore sono i pazienti dei bracci di controllo di RCT con follow-up protocollato, non la popolazione generale con HCC. L'abstract non dice se il tasso valga o non valga per le metastasi: il dato non le separa, quindi non si può affermare che ne sia escluso. Include anche risposte minori e parziali."
             },
             {
-              "testo": "Per la regressione spontanea di carcinoma pancreatico metastatico, con infiammazione ricorrente indicata dal titolo, il record PubMed non contiene abstract: il contenuto clinico del caso, inclusa la sede delle metastasi, non e verificabile da questa fonte.",
+              "testo": "Per la regressione spontanea di carcinoma pancreatico metastatico, con infiammazione ricorrente indicata dal titolo, il record PubMed non contiene abstract: il contenuto clinico del caso, inclusa la sede delle metastasi, non è verificabile da questa fonte.",
               "livello": "ipotesi",
               "fonte": {
                 "tipo": "PMID",
@@ -2311,7 +2256,7 @@
               "prova": "Solo titolo e metadati; il record non contiene abstract ([Abstract not available]). Il titolo riporta regressione spontanea di carcinoma pancreatico metastatico con infiammazione ricorrente, senza indicare la sede delle metastasi."
             },
             {
-              "testo": "Una revisione del 2022 propone che l'effetto abscopal indotto da radiazioni possa essere portato al 100% a livello molecolare e genetico; la percentuale è una proposta teorica senza dati clinici nell'abstract.",
+              "testo": "Una revisione del 2022 propone che l'effetto abscopale indotto da radiazioni possa essere portato al 100% a livello molecolare e genetico; la percentuale è una proposta teorica senza dati clinici nell'abstract.",
               "livello": "ipotesi",
               "fonte": {
                 "tipo": "PMID",
@@ -2319,10 +2264,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/35906199/"
               },
-              "prova": "Revisione (Signal Transduct Target Ther 2022) che riconosce la rarità dell'effetto abscopal. La stima del 100% non è supportata da dati nell'abstract."
+              "prova": "Revisione (Signal Transduct Target Ther 2022) che riconosce la rarità dell'effetto abscopale. La stima del 100% non è supportata da dati nell'abstract."
             },
             {
-              "testo": "La revisione sull'effetto abscopal del 2021 descrive il fenomeno come raro in pratica clinica e poco compreso; l'abstract non riporta una frequenza numerica.",
+              "testo": "La revisione sull'effetto abscopale del 2021 descrive il fenomeno come raro in pratica clinica e poco compreso; l'abstract non riporta una frequenza numerica.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -2333,7 +2278,7 @@
               "prova": "Revisione di casi dal 1969 al 2019 (Radiat Oncol J 2021). Nonostante il titolo, non è stata trovata nell'abstract una frequenza con e senza immunoterapia: non indicato nell'abstract."
             },
             {
-              "testo": "La revisione sulla terapia batterica dei tumori riporta che i risultati più' promettenti derivano da modelli animali di cancro, mentre la regressione associata a infezioni è descritta in forma storica.",
+              "testo": "La revisione sulla terapia batterica dei tumori riporta che i risultati più promettenti derivano da modelli animali di cancro, mentre la regressione associata a infezioni è descritta in forma storica.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -2342,16 +2287,6 @@
                 "url": "https://pubmed.ncbi.nlm.nih.gov/29472896/"
               },
               "prova": "Prospettiva (Front Microbiol 2018). Limite: dati di modelli murini, non umani; l'abstract non fornisce frequenze di regressione spontanea."
-            },
-            {
-              "testo": "Nelle ricerche PubMed per mRCC non trattato o sottoposto a nefrectomia citoriduttiva non è stata trovata una coorte prospettica non selezionata con denominatore e follow-up dichiarati. Esiste una serie prospettica di sorveglianza di 73 pazienti con mRCC (Oliver 1988, PMID 3267368; Oliver 1989, PMID 2702395), selezionata da un centro di riferimento è pubblicata in due versioni.",
-              "livello": "ipotesi",
-              "fonte": {
-                "tipo": "altro",
-                "id": "fonte non reperita",
-                "verificata": false
-              },
-              "prova": "Affermazione negativa: dice ciò che è stato cercato e dove, non che l'evidenza non esista. Ricontrollata con ricerche indipendenti (esito: parzialmente smentita)."
             },
             {
               "testo": "Nelle ricerche PubMed non è stato trovato uno studio prospettico di coorte non selezionato con denominatore noto sulla regressione spontanea di metastasi di tumore solido non trattate, a parte i bracci di controllo degli RCT sull'HCC. Sono state trovate una coorte retrospettiva di neuroblastoma 4S (31 pazienti, regressioni in trattati e non trattati) e un trial prospettico con osservazione senza trattamento di lattanti 4S (esito di sopravvivenza, senza tassi di regressione nell'abstract).",
@@ -2402,26 +2337,6 @@
                 "verificata": false
               },
               "prova": "Affermazione negativa: dice ciò che è stato cercato e dove, non che l'evidenza non esista. Ricontrollata con ricerche indipendenti (esito: negativa confermata)."
-            },
-            {
-              "testo": "Nelle ricerche per autore Oliver e termini di regressione spontanea compaiono anche 2702395 e 2602721, oltre a 3267368 e 7999400. Il lavoro 2702395 riporta 73 pazienti in sorveglianza di mRCC con regressioni spontanee non spiegate.",
-              "livello": "ipotesi",
-              "fonte": {
-                "tipo": "altro",
-                "id": "fonte non reperita",
-                "verificata": false
-              },
-              "prova": "Affermazione negativa: dice ciò che è stato cercato e dove, non che l'evidenza non esista. Ricontrollata con ricerche indipendenti (esito: parzialmente smentita)."
-            },
-            {
-              "testo": "Nelle ricerche con 'active surveillance' e 'untreated' non sono stati trovati record. Con il termine 'surveillance' compaiono serie di sorveglianza di mRCC non trattato (Oliver 1988, PMID 3267368; Oliver 1989, PMID 2702395), con regressioni spontanee non spiegate in 5 pazienti su 73.",
-              "livello": "ipotesi",
-              "fonte": {
-                "tipo": "altro",
-                "id": "fonte non reperita",
-                "verificata": false
-              },
-              "prova": "Affermazione negativa: dice ciò che è stato cercato e dove, non che l'evidenza non esista. Ricontrollata con ricerche indipendenti (esito: parzialmente smentita)."
             },
             {
               "testo": "Nelle ricerche PubMed su regressione e osservazione del neuroblastoma 4S e nei registri ClinicalTrials.gov non è stata reperita una percentuale di neuroblastomi 4S/MS osservati senza terapia nei trial COG o SIOPEN. Esistono trial con braccio di osservazione (ad esempio NCT00002803 e NCT01728155) di cui non sono stati reperiti i risultati pubblicati: il dato potrebbe esistere in pubblicazioni non indicizzate.",
@@ -2477,9 +2392,10 @@
               "testo": "Nelle ricerche PubMed non è stata trovata una serie di effetto abscopale dopo sola radioterapia con denominatore completo. Una serie clinica di radioterapia a minibeam (2026, 36 pazienti, per la maggior parte trattati con sola radioterapia) riporta effetti abscopali documentati nell'11% senza cambio della terapia sistemica; il denominatore non è chiarito nell'abstract.",
               "livello": "ipotesi",
               "fonte": {
-                "tipo": "altro",
-                "id": "fonte non reperita",
-                "verificata": false
+                "tipo": "PMID",
+                "id": "42600704",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/42600704/"
               },
               "prova": "Affermazione negativa: dice ciò che è stato cercato e dove, non che l'evidenza non esista. Ricontrollata con ricerche indipendenti (esito: parzialmente smentita)."
             },
@@ -2507,7 +2423,7 @@
             "verificata": true,
             "url": "https://pubmed.ncbi.nlm.nih.gov/799760/"
           },
-          "ragione": "Raccolta riportata in 799760 e 6166811 (riletti). La monografia originale non e in PubMed."
+          "ragione": "Raccolta riportata in 799760 e 6166811 (riletti). La monografia originale non è in PubMed."
         },
         {
           "cosa": "Pubblicazione preliminare Cole e Everson 1956",
@@ -2518,7 +2434,7 @@
             "verificata": true,
             "url": "https://pubmed.ncbi.nlm.nih.gov/13363274/"
           },
-          "ragione": "Trovata, ma l'abstract non e disponibile: solo metadati letti."
+          "ragione": "Trovata, ma l'abstract non è disponibile: solo metadati letti."
         },
         {
           "cosa": "Challis e Stam 1990, revisione 1900-1987",
@@ -2573,7 +2489,7 @@
             "verificata": true,
             "url": "https://pubmed.ncbi.nlm.nih.gov/17146588/"
           },
-          "ragione": "Trovata e riletta; l'abstract non fornisce numero dei casi ne frequenza."
+          "ragione": "Trovata e riletta; l'abstract non fornisce numero dei casi né frequenza."
         },
         {
           "cosa": "Revisione in polacco della regressione spontanea 1988-2006",
@@ -2661,7 +2577,7 @@
             "verificata": true,
             "url": "https://pubmed.ncbi.nlm.nih.gov/799762/"
           },
-          "ragione": "Dati su 33 melanomi primari con regressione totale e su 40 regressioni metastatiche (13 dubbie); circa il 40% delle regressioni (primarie e metastatiche) sembrava una « spontaneous cure », cioè senza recidiva durante il follow-up o fino alla morte per altra causa."
+          "ragione": "Dati su 33 melanomi primari con regressione totale e su 40 regressioni metastatiche (13 in parte dubbi); circa il 40% delle regressioni (primarie e metastatiche) sembrava una « spontaneous cure », cioè senza recidiva durante il follow-up o fino alla morte per altra causa."
         },
         {
           "cosa": "Valore delle risposte nei trial di fase I-II come predittore di approvazione (Goffin 2005)",
@@ -2866,8 +2782,8 @@
         {
           "domanda": "Quanti dei casi raccolti da Everson e Cole (176) erano metastatici e con diagnosi confermata, e esiste una raccolta sistematica dopo il 2010 con criteri uniformi per tutte le sedi metastatiche? (Riformulata: l'esistenza dei casi non è in discussione; manca il conteggio per sede e criterio.)",
           "verdetto": "PARZIALMENTE FATTO",
-          "verifica": "La raccolta di Everson e Cole conta 176 casi e i criteri (diagnosi confermata, assenza di trattamento significativo) sono confermati da Cole 1976 (PMID 799760), Weinstock 1984 (PMID 6527666) e Cole 1981 (PMID 6166811). Gli articoli originali di Everson e Cole del 1956 (PMID 13363274, Annals of Surgery) e del 1959 (PMID 13640936, JAMA) sono indicizzati; il volume del 1966 no, e non è chiaro quale testo contenga i criteri formali. Il numero dei casi metastatici non compare in nessun abstract letto. Per sede, con criteri simili: Kumar 2010 (PMID 20580882, 71 casi toracici metastatici), Zhang 2020 (PMID 32509094, 14 casi polmonari), Lokich 1997 (PMID 9256902, oltre 60 casi renali), Kalialis 2009 (PMID 19633580, 76 casi di melanoma dal 1866) e Nathanson 1976 (PMID 799762, 40 regressioni di metastasi di melanoma, 13 dubbie). Vernon 2018 (PMID 29719818) osserva che parte dei 176 casi non era regressione vera. Le raccolte dopo il 2010 sono parziali: PMID 29741702 (solo tumori germinali misti, regressione 4,5%) e PMID 41389289 (melanoma a sede ignota). «Challis e Hanna 2006» e «Papac 2011» non risultano in PubMed (esistono Challis e Stam 1990, PMID 2206563, e Papac 1998, PMID 9891219); l'abstract di Challis e Stam non dice che applichi i criteri di Everson e Cole.",
-          "disegno": "Revisione sistematica dei casi pubblicati dal 2010, con criteri prespecificati (istologia prima e dopo, nessun trattamento sistemico o locale significativo nei 6 mesi precedenti, follow-up minimo di 12 mesi), valutata da due revisori indipendenti, con conteggio per sede e tipo di tumore.",
+          "verifica": "La raccolta di Everson e Cole conta 176 casi e i criteri (diagnosi confermata, assenza di trattamento significativo) sono confermati da Cole 1976 (PMID 799760), Weinstock 1984 (PMID 6527666) e Cole 1981 (PMID 6166811). Gli articoli originali di Everson e Cole del 1956 (PMID 13363274, Annals of Surgery) e del 1959 (PMID 13640936, JAMA) sono indicizzati; il volume del 1966 no, e non è chiaro quale testo contenga i criteri formali. Il numero dei casi metastatici non compare in nessun abstract letto. Per sede, con criteri simili: Kumar 2010 (PMID 20580882, 71 casi toracici metastatici), Zhang 2020 (PMID 32509094, 14 casi polmonari), Lokich 1997 (PMID 9256902, oltre 60 casi renali), Kalialis 2009 (PMID 19633580, 76 casi di melanoma dal 1866) e Nathanson 1976 (PMID 799762, 40 regressioni di metastasi di melanoma, 13 in parte dubbi). Vernon 2018 (PMID 29719818) osserva che parte dei 176 casi non era regressione vera. Le raccolte dopo il 2010 sono parziali: PMID 29741702 (solo tumori germinali misti, regressione 4,5%) e PMID 41389289 (melanoma a sede ignota). «Challis e Hanna 2006» e «Papac 2011» non risultano in PubMed (esistono Challis e Stam 1990, PMID 2206563, e Papac 1998, PMID 9891219); l'abstract di Challis e Stam non dice che applichi i criteri di Everson e Cole.",
+          "disegno": "Revisione sistematica dei casi pubblicati dal 2010, con criteri prespecificati (istologia prima e dopo, nessun trattamento sistemico o locale significativo nei 6 mesi precedenti, follow-up minimo di 12 mesi), valutata da due revisori indipendenti, con conteggio per sede e tipo di tumore. Una revisione di casi pubblicati non può falsificare la frequenza: per questo serve anche un registro prospettico multicentrico di pazienti metastatici non trattati, con il numero dei pazienti seguiti come denominatore.",
           "falsificazione": "Sul numero dei casi non c'è nulla da falsificare (già documentati). L'ipotesi che la regressione spontanea di metastasi non sia rara sarebbe respinta se, in una coorte prospettica con denominatore e criteri uniformi, il limite superiore dell'IC 95% della proporzione per sede fosse sotto l'1%.",
           "fonti": [
             {
@@ -2887,12 +2803,6 @@
               "id": "6166811",
               "verificata": true,
               "url": "https://pubmed.ncbi.nlm.nih.gov/6166811/"
-            },
-            {
-              "tipo": "PMID",
-              "id": "792571",
-              "verificata": true,
-              "url": "https://pubmed.ncbi.nlm.nih.gov/792571/"
             },
             {
               "tipo": "PMID",
@@ -2926,33 +2836,9 @@
             },
             {
               "tipo": "PMID",
-              "id": "17146588",
-              "verificata": true,
-              "url": "https://pubmed.ncbi.nlm.nih.gov/17146588/"
-            },
-            {
-              "tipo": "PMID",
               "id": "9891219",
               "verificata": true,
               "url": "https://pubmed.ncbi.nlm.nih.gov/9891219/"
-            },
-            {
-              "tipo": "PMID",
-              "id": "9134002",
-              "verificata": true,
-              "url": "https://pubmed.ncbi.nlm.nih.gov/9134002/"
-            },
-            {
-              "tipo": "PMID",
-              "id": "22470233",
-              "verificata": true,
-              "url": "https://pubmed.ncbi.nlm.nih.gov/22470233/"
-            },
-            {
-              "tipo": "PMID",
-              "id": "34242964",
-              "verificata": true,
-              "url": "https://pubmed.ncbi.nlm.nih.gov/34242964/"
             },
             {
               "tipo": "PMID",
@@ -2995,9 +2881,9 @@
         {
           "domanda": "Da dove vengono le stime di frequenza (1 su 12.000, 1 su 60.000-100.000, 0,22-0,27%, 1 su 400) e sono confrontabili? (Riformulata: hanno denominatori diversi, quindi non sono la stessa misura.)",
           "verdetto": "PARZIALMENTE FATTO",
-          "verifica": "1 su 12.000 (Giappone): fonte primaria in giapponese (PMID 24231700), ricavata dai casi segnalati nel 2006-2011 rispetto ai nuovi casi di cancro di un anno, non da un denominatore osservato. 1 su 60.000-100.000: Chang 2000 (PMID 11789163) la cita come stima precedente e propone 1 su 140.000; la fonte originale non è nell'abstract (la cifra compare anche in PMID 28844909 e 28488173): fonte non reperita. Melanoma: 0,22-0,27% (King 2001, PMID 11824888), 0,23% (PMID 28609309 e 29970290) e 1 su 400 (Kalialis 2008, PMID 18626313) si citano a vicenda, senza fonte primaria con denominatore negli abstract; la raccolta NCI del 1976 (PMID 799762) è un candidato, i cui valori non sono stati consultati. Una fonte primaria non reperita non smentisce una stima: la rende non verificata.",
+          "verifica": "1 su 12.000 (Giappone): fonte primaria in giapponese (PMID 24231700), ricavata dai casi giapponesi segnalati (63 casi del 2011 esaminati in dettaglio) rispetto ai nuovi casi di cancro di un anno, non da un denominatore osservato. 1 su 60.000-100.000: Chang 2000 (PMID 11789163) la cita come stima precedente e propone 1 su 140.000; la fonte originale non è nell'abstract (la cifra compare anche in PMID 28844909 e 28488173): fonte non reperita. Melanoma: 0,22-0,27% (King 2001, PMID 11824888), 0,23% (PMID 28609309 e 29970290) e 1 su 400 (Kalialis 2008, PMID 18626313) si citano a vicenda, senza fonte primaria con denominatore negli abstract; la raccolta NCI del 1976 (PMID 799762) è un candidato: l'abstract non dà una frequenza e il testo completo non è stato consultato. Una fonte primaria non reperita non smentisce una stima: la rende non verificata.",
           "disegno": "Risalire, per ogni stima, alla catena delle citazioni fino alla fonte primaria; ricalcolare le frequenze con lo stesso denominatore (pazienti con tumore metastatico, in un anno) usando registri di popolazione.",
-          "falsificazione": "Una stima sarebbe riconosciuta circolare se la catena delle citazioni terminasse in una fonte senza denominatore; sarebbe sostenuta da dati indipendenti se almeno due serie con denominatore dichiarato, non legate da citazioni reciproche, dessero intervalli di confidenza sovrapposti.",
+          "falsificazione": "Una stima sarebbe riconosciuta non fondata se la catena delle citazioni terminasse in una fonte senza denominatore; sarebbe sostenuta da dati indipendenti se almeno due serie con denominatore dichiarato, non legate da citazioni reciproche, dessero intervalli di confidenza sovrapposti.",
           "fonti": [
             {
               "tipo": "PMID",
@@ -3034,12 +2920,6 @@
               "id": "18626313",
               "verificata": true,
               "url": "https://pubmed.ncbi.nlm.nih.gov/18626313/"
-            },
-            {
-              "tipo": "PMID",
-              "id": "19633580",
-              "verificata": true,
-              "url": "https://pubmed.ncbi.nlm.nih.gov/19633580/"
             },
             {
               "tipo": "PMID",
@@ -3106,12 +2986,6 @@
             },
             {
               "tipo": "PMID",
-              "id": "10908496",
-              "verificata": true,
-              "url": "https://pubmed.ncbi.nlm.nih.gov/10908496/"
-            },
-            {
-              "tipo": "PMID",
               "id": "41606119",
               "verificata": true,
               "url": "https://pubmed.ncbi.nlm.nih.gov/41606119/"
@@ -3121,7 +2995,7 @@
         {
           "domanda": "Nel neuroblastoma stadio 4S/MS lasciato senza alcuna terapia esistono serie prospettiche con la percentuale di regressione completa a tempi fissi, e quanto della regressione osservata con lo screening neonatale è sovradiagnosi? (Riformulata: «regressione reale» e «sovradiagnosi» non sono alternative: una regressione rilevata dallo screening è già sovradiagnosi se il tumore non sarebbe diventato clinico.)",
           "verdetto": "PARZIALMENTE FATTO",
-          "verifica": "Nessuna serie prospettica con la percentuale di regressione completa a tempi fissi nel 4S non trattato è stata trovata (negli abstract). Coorte olandese (Tas 2020, PMID 31736229): retrospettiva, 31 pazienti, regressione completa del primario nel 69% con una mediana di 13 mesi (intervallo 6-73), con tassi simili tra trattati (52%) e non trattati; riguarda il tumore primario. Revisione sistematica (PMID 32932540): 37 studi, 1105 pazienti, mortalità 8,5% tra 201 osservati senza terapia. Registro italiano (PMID 33459514): 268 pazienti, progressione in 57 (circa il 21%). Esistono serie prospettiche dei gruppi cooperativi, senza la percentuale di regressione nell'abstract: Children's Cancer Group (PMID 10653863, 80 lattanti 4S, terapia di supporto in 44) e INES99.2 (PMID 22146831). Osservazione prospettica di neuroblastoma localizzato non 4S (PMID 18349403): regressione in 44 dei 93 osservati. Screening: Nishi 2003 (PMID 15053313) stima circa il 40% di regressioni tra i veri positivi (rianalisi indiretta); Katanoda 2009 (PMID 19652443) non trova aumento di mortalità dopo la sospensione dello screening; Welch 2010 (PMID 20413742) segnala sovradiagnosi.",
+          "verifica": "Nessuna serie prospettica con la percentuale di regressione completa a tempi fissi nel 4S non trattato è stata trovata (negli abstract). Coorte olandese (Tas 2020, PMID 31736229): retrospettiva, 31 pazienti, regressione completa del primario nel 69% con una mediana di 13 mesi (intervallo 6-73), con tassi simili tra trattati e non trattati (il 52% ha ricevuto terapia); riguarda il tumore primario. Revisione sistematica (PMID 32932540): 37 studi, 1105 pazienti, mortalità 8,5% tra 201 osservati senza terapia. Registro italiano (PMID 33459514): 268 pazienti, progressione in 57 (circa il 21%). Esistono serie prospettiche dei gruppi cooperativi, senza la percentuale di regressione nell'abstract: Children's Cancer Group (PMID 10653863, 80 lattanti 4S, terapia di supporto in 44) e INES99.2 (PMID 22146831). Osservazione prospettica di neuroblastoma localizzato non 4S (PMID 18349403): regressione in 44 dei 93 osservati. Screening: Nishi 2003 (PMID 15053313) stima circa il 40% di regressioni tra i veri positivi (rianalisi indiretta); Katanoda 2009 (PMID 19652443) non trova aumento di mortalità dopo la sospensione dello screening; Welch 2010 (PMID 20413742) segnala sovradiagnosi. Bracci di osservazione registrati, senza risultati reperiti: NCT00002803 (COG, 44 iscritti) e NCT01728155 (LINES).",
           "disegno": "Coorte prospettica di 4S/MS in sola osservazione (registri COG, SIOPEN, GPOH), con regressione completa e parziale valutata a 6, 12 e 24 mesi; per lo screening, confronto con una popolazione non sottoposta a screening e rapporto tra incidenza e mortalità.",
           "falsificazione": "Una regressione completa «frequente» (definita come almeno il 50%) sarebbe respinta se, in almeno 30 pazienti 4S non trattati seguiti 12 mesi, il limite superiore dell'IC 95% fosse sotto il 50%. La sovradiagnosi sarebbe respinta se l'incidenza non aumentasse con lo screening rispetto alla popolazione non sottoposta.",
           "fonti": [
@@ -3156,52 +3030,10 @@
               "url": "https://pubmed.ncbi.nlm.nih.gov/20413742/"
             },
             {
-              "tipo": "PMID",
-              "id": "22964741",
-              "verificata": true,
-              "url": "https://pubmed.ncbi.nlm.nih.gov/22964741/"
-            },
-            {
-              "tipo": "PMID",
-              "id": "1530115",
-              "verificata": true,
-              "url": "https://pubmed.ncbi.nlm.nih.gov/1530115/"
-            },
-            {
-              "tipo": "PMID",
-              "id": "34158298",
-              "verificata": true,
-              "url": "https://pubmed.ncbi.nlm.nih.gov/34158298/"
-            },
-            {
-              "tipo": "PMID",
-              "id": "9088758",
-              "verificata": true,
-              "url": "https://pubmed.ncbi.nlm.nih.gov/9088758/"
-            },
-            {
-              "tipo": "PMID",
-              "id": "9575117",
-              "verificata": true,
-              "url": "https://pubmed.ncbi.nlm.nih.gov/9575117/"
-            },
-            {
-              "tipo": "PMID",
-              "id": "35139733",
-              "verificata": true,
-              "url": "https://pubmed.ncbi.nlm.nih.gov/35139733/"
-            },
-            {
               "tipo": "NCT",
               "id": "NCT00002803",
               "verificata": true,
               "url": "https://clinicaltrials.gov/study/NCT00002803"
-            },
-            {
-              "tipo": "NCT",
-              "id": "NCT00410631",
-              "verificata": true,
-              "url": "https://clinicaltrials.gov/study/NCT00410631"
             },
             {
               "tipo": "PMID",
@@ -3226,6 +3058,12 @@
               "id": "31736229",
               "verificata": true,
               "url": "https://pubmed.ncbi.nlm.nih.gov/31736229/"
+            },
+            {
+              "tipo": "NCT",
+              "id": "NCT01728155",
+              "verificata": true,
+              "url": "https://clinicaltrials.gov/study/NCT01728155"
             }
           ]
         },
@@ -3268,12 +3106,6 @@
             },
             {
               "tipo": "PMID",
-              "id": "8330066",
-              "verificata": true,
-              "url": "https://pubmed.ncbi.nlm.nih.gov/8330066/"
-            },
-            {
-              "tipo": "PMID",
               "id": "36394882",
               "verificata": true,
               "url": "https://pubmed.ncbi.nlm.nih.gov/36394882/"
@@ -3303,7 +3135,7 @@
           "verdetto": "PARZIALMENTE FATTO",
           "verifica": "Le raccolte di casi (PMID 31057997: 24 casi in 15 report; PMID 39618779: 21 casi di melanoma; PMID 29449659) non hanno denominatore. Con denominatore: PMID 41043856 (retrospettivo, 47 pazienti su 3773 screenati, riduzione di almeno il 30% nel 19,1%); PMID 32036004 (153 pazienti da 3 trial di fase 1/2, tutti con immunoterapia, analisi post hoc sulla conta dei linfociti); PMID 33096027 (pool randomizzato di 148 pazienti: 19,7% con pembrolizumab da solo contro 41,7% con pembrolizumab più radioterapia, OR 2,96; non ha un braccio di sola radioterapia); PMID 41003851 (radioterapia più immunoterapia, metastasi polmonari: 9,3% (7 pazienti su 72, come riportato nell'abstract; 7/72 fa 9,7%: incongruenza della fonte)); PMID 36199973 (revisione: 35% e 52% in due serie di inibitori dei checkpoint su melanoma con metastasi cerebrali). Sola radioterapia: PMID 42600704 (minibeam, 36 pazienti, 85% con sola radioterapia) riporta effetto abscopale nell'11% senza cambio della terapia sistemica, con denominatore non chiaro. Una serie prospettica di sola radioterapia senza immunoterapia, con denominatore chiaro, non è stata trovata.",
           "disegno": "Studio prospettico di pazienti con metastasi multiple trattati con radioterapia di una sola lesione senza terapia sistemica nuova, con definizione prespecificata di risposta fuori campo (riduzione di almeno il 30% di una lesione non irradiata a 8-12 settimane) e confronto con un gruppo non irradiato.",
-          "falsificazione": "Una frequenza di risposta fuori campo di almeno il 5% dopo sola radioterapia sarebbe respinta se, in almeno 100 pazienti irradiati senza immunoterapia, il limite superiore esatto dell'IC 95% fosse sotto il 5% (0 su 100: circa 3,6%), con un gruppo non irradiato che stimi la regressione spontanea di fondo: l'effetto abscopale è la differenza tra i due gruppi.",
+          "falsificazione": "L'effetto abscopale dopo sola radioterapia sarebbe respinto se il limite superiore dell'IC 95% della differenza di risposta fuori campo tra irradiati e non irradiati (almeno 100 pazienti per gruppo) fosse sotto i 5 punti percentuali.",
           "fonti": [
             {
               "tipo": "PMID",
@@ -3343,18 +3175,6 @@
             },
             {
               "tipo": "PMID",
-              "id": "31294749",
-              "verificata": true,
-              "url": "https://pubmed.ncbi.nlm.nih.gov/31294749/"
-            },
-            {
-              "tipo": "PMID",
-              "id": "42489075",
-              "verificata": true,
-              "url": "https://pubmed.ncbi.nlm.nih.gov/42489075/"
-            },
-            {
-              "tipo": "PMID",
               "id": "41003851",
               "verificata": true,
               "url": "https://pubmed.ncbi.nlm.nih.gov/41003851/"
@@ -3376,31 +3196,45 @@
         {
           "domanda": "La validità delle raccolte di regressione spontanea è stata verificata in modo indipendente, e il registro dell'Institute of Noetic Sciences (Radin; O'Regan e Hirshberg) è valido e con quali criteri? (Riformulata: sono due domande, validità delle raccolte e registro IONS.)",
           "verdetto": "PARZIALMENTE FATTO",
-          "verifica": "Registro IONS: nessun record PubMed per Radin o per «Noetic Sciences»; esiste un editoriale di Radin (PMID 34489198) senza abstract; la bibliografia non è leggibile (sito non raggiungibile); la ricerca per O'Regan non è stata eseguita. Validità delle raccolte: verifiche parziali indicizzate con criteri di Everson e Cole: Cole 1976 (PMID 799760, diagnosi confermata e assenza di trattamento come prerequisiti), Kumar 2010 (PMID 20580882), Zhang 2020 (PMID 32509094), Challis e Stam 1990 (PMID 2206563); Vernon 2018 (PMID 29719818) afferma che parte dei 176 casi non era regressione vera.",
+          "verifica": "Registro IONS: nessun record PubMed per Radin o per «Noetic Sciences»; esiste un editoriale di Radin (PMID 34489198) senza abstract; la bibliografia non è leggibile (sito non raggiungibile); la ricerca per O'Regan non è stata eseguita. Validità delle raccolte: verifiche parziali indicizzate con criteri di Everson e Cole: Cole 1976 (PMID 799760, diagnosi confermata e assenza di trattamento come prerequisiti), Kumar 2010 (PMID 20580882), Zhang 2020 (PMID 32509094); Challis e Stam 1990 (PMID 2206563) è una rassegna dei casi 1900-1987 che non dichiara nell'abstract di applicare i criteri di Everson e Cole; Vernon 2018 (PMID 29719818) afferma che parte dei 176 casi non era regressione vera.",
           "disegno": "Rivalutazione di un campione di almeno 30 casi pubblicati da due patologi indipendenti, ciechi alla sede e alla pubblicazione: la neoplasia era confermata prima della regressione e non c'erano trattamenti rilevanti?",
           "falsificazione": "La validità sarebbe respinta se oltre il 30% dei casi del campione (con limite inferiore dell'IC 95% sopra il 20%) non risultasse neoplasia confermata prima della regressione; è l'intervallo che decide, non la sola stima su 30 casi.",
           "fonti": [
-            {
-              "tipo": "URL",
-              "id": "https://noetic.org/research/spontaneous-remission-bibliography-project/",
-              "verificata": false,
-              "url": "https://noetic.org/research/spontaneous-remission-bibliography-project/"
-            },
-            {
-              "tipo": "ISBN",
-              "id": "978-0-943951-17-1",
-              "verificata": false
-            },
-            {
-              "tipo": "PubMed (ricerca per autore/titolo, non lettura di fonte)",
-              "id": "Radin; Noetic Sciences; O'Regan; Hirshberg",
-              "verificata": false
-            },
             {
               "tipo": "PMID",
               "id": "34489198",
               "verificata": false,
               "url": "https://pubmed.ncbi.nlm.nih.gov/34489198/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "799760",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/799760/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "20580882",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/20580882/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "32509094",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/32509094/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "2206563",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/2206563/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "29719818",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/29719818/"
             }
           ]
         },
@@ -3422,18 +3256,6 @@
               "id": "11824888",
               "verificata": true,
               "url": "https://pubmed.ncbi.nlm.nih.gov/11824888/"
-            },
-            {
-              "tipo": "PMID",
-              "id": "1153228",
-              "verificata": true,
-              "url": "https://pubmed.ncbi.nlm.nih.gov/1153228/"
-            },
-            {
-              "tipo": "PMID",
-              "id": "30553298",
-              "verificata": true,
-              "url": "https://pubmed.ncbi.nlm.nih.gov/30553298/"
             },
             {
               "tipo": "NCT",
@@ -3485,7 +3307,7 @@
           ]
         }
       ],
-      "note": "Procedura: 5 passi della scheda con 6 agenti di intelligenza artificiale in parallelo (un gruppo di tumori o di temi per agente), 8 domande residue verificate a gruppi da 4 agenti, tre giri di verifica. Giro 1: ogni gruppo ha riletto le proprie fonti su PubMed. Giro 2: 7 agenti indipendenti hanno riletto titolo e abstract di 260 elementi con fonte e confrontato numeri, numero di casi, tipo di studio e direzione: 220 risultavano corretti, 40 sono stati riscritti (per lo più perché il testo andava oltre l'abstract: un caso presentato come frequenza, una stima di rassegna come misura, un trattamento precedente omesso) e nessuno è stato tolto; il numero finale di voci e tentativi è diverso perché sono stati poi tolti gli elementi senza identificativo e le voci non pertinenti. Giro 3: controllo indipendente delle affermazioni negative (34; nella sezione dei limiti compaiono quelle riformulate o confermate; esiti: 20 confermate nei limiti delle ricerche, 10 parzialmente smentite, 2 smentite, 2 non verificabili) e rilettura delle fonti degli 8 buchi, compresi i record del registro letti come record completi; le correzioni sono state applicate (per esempio: gli articoli originali di Everson e Cole del 1956 e 1959 sono indicizzati in PubMed; per il carcinoma renale esiste un dato di risposta nel braccio placebo; esistono serie prospettiche di neuroblastoma 4S senza la percentuale di regressione nell'abstract). La scheda finale ha 222 voci e 33 tentativi; nella sezione dei limiti compaiono 32 affermazioni negative, perché alcune delle 34 controllate sono state unite, ritirate o assorbite nelle voci e nei buchi.\nLimiti: verifica sugli abstract, non sui testi completi; solo PubMed e ClinicalTrials.gov; le ricerche negative non sono esaustive e in alcuni casi non sono stati consultati tutti i record. Quasi tutti i dati sono case report o serie di pochi casi: il fenomeno è documentato, la frequenza no. Molte stime si citano a vicenda senza fonte primaria con denominatore. Non reperite o non rilette: la monografia di Everson e Cole del 1966, la rassegna «Challis e Hanna 2006» e «Papac 2011» (non risultano in PubMed), la fonte primaria delle stime 1 su 60.000-100.000, 1 su 400 e 0,22-0,27%, il registro dell'Institute of Noetic Sciences, il testo completo dei lavori senza abstract. Il livello «consolidato» non è usato: per la regressione spontanea metastatica le misure con denominatore sono parziali o selezionate. Non è una consulenza medica."
+      "note": "Procedura: 5 passi della scheda con 6 agenti di intelligenza artificiale in parallelo (un gruppo di tumori o di temi per agente), 8 domande residue verificate a gruppi da 4 agenti, tre giri di verifica. Giro 1: ogni gruppo ha riletto le proprie fonti su PubMed. Giro 2: 7 agenti indipendenti hanno riletto titolo e abstract di 260 elementi con fonte e confrontato numeri, numero di casi, tipo di studio e direzione: 220 risultavano corretti, 40 sono stati riscritti (per lo più perché il testo andava oltre l'abstract: un caso presentato come frequenza, una stima di rassegna come misura, un trattamento precedente omesso) e nessuno è stato tolto; il numero finale di voci e tentativi è diverso perché sono stati poi tolti gli elementi senza identificativo e le voci non pertinenti. Giro 3: controllo indipendente delle affermazioni negative (34; nella sezione dei limiti compaiono quelle riformulate o confermate; esiti: 20 confermate nei limiti delle ricerche, 10 parzialmente smentite, 2 smentite, 2 non verificabili) e rilettura delle fonti degli 8 buchi, compresi i record del registro letti come record completi; le correzioni sono state applicate (per esempio: gli articoli originali di Everson e Cole del 1956 e 1959 sono indicizzati in PubMed; per il carcinoma renale esiste un dato di risposta nel braccio placebo; esistono serie prospettiche di neuroblastoma 4S senza la percentuale di regressione nell'abstract). La scheda finale ha 214 voci e 33 tentativi; nella sezione dei limiti compaiono 12 voci di affermazione negativa esplicita: le altre delle 34 controllate sono state unite, ritirate o assorbite nelle voci e nei buchi.\nLimiti: verifica sugli abstract, non sui testi completi; solo PubMed e ClinicalTrials.gov; le ricerche negative non sono esaustive e in alcuni casi non sono stati consultati tutti i record. Quasi tutti i dati sono case report o serie di pochi casi: il fenomeno è documentato, la frequenza no. Molte stime si citano a vicenda senza fonte primaria con denominatore. Non reperite o non rilette: la monografia di Everson e Cole del 1966, la rassegna «Challis e Hanna 2006» e «Papac 2011» (non risultano in PubMed), la fonte primaria delle stime 1 su 60.000-100.000, 1 su 400 e 0,22-0,27%, il registro dell'Institute of Noetic Sciences, il testo completo dei lavori senza abstract. Il livello «consolidato» non è usato: per la regressione spontanea metastatica le misure con denominatore sono parziali o selezionate. Non è una consulenza medica."
     },
     {
       "id": "alimentazione-diete-longevita-salute",
