@@ -341,10 +341,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/11824888/"
               },
-              "prova": "Case report con revisione. L'abstract non dichiara la fonte della stima ne' il denominatore: l'intervallo non e' un dato di coorte."
+              "prova": "Case report con revisione. L'abstract non dichiara la fonte della stima ne' il denominatore: l'intervallo non è un dato di coorte."
             },
             {
-              "testo": "In una casistica di 24 casi di melanoma a primario ignoto (O'Neill et al., 2010), la regressione completa del primario e' indicata tra le possibili cause dell'assenza di primario visibile.",
+              "testo": "In una casistica di 24 casi di melanoma a primario ignoto (O'Neill et al., 2010), la regressione completa del primario è indicata tra le possibili cause dell'assenza di primario visibile.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -352,7 +352,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/20335085/"
               },
-              "prova": "Serie retrospettiva di 24 casi. Il ruolo della regressione e' citato come possibile causa, non quantificato nell'abstract."
+              "prova": "Serie retrospettiva di 24 casi. Il ruolo della regressione è citato come possibile causa, non quantificato nell'abstract."
             },
             {
               "testo": "Friedrich et al. (1999): su 135 pazienti con melanoma, 7 non avevano primario noto; in 2 di questi 7 l'anamnesi indicava la regressione di un primario cutaneo.",
@@ -561,7 +561,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/24231700/"
               },
-              "prova": "Analisi di casi segnalati su PubMed e Ichushi (articolo in giapponese con abstract in inglese). La stima di incidenza e' un rapporto tra casi segnalati e pazienti incidenti stimati, non un denominatore osservato. Limiti: bias di segnalazione e di pubblicazione; nessun criterio uniforme di regressione spontanea nell'abstract."
+              "prova": "Analisi di casi segnalati su PubMed e Ichushi (articolo in giapponese con abstract in inglese). La stima di incidenza è un rapporto tra casi segnalati e pazienti incidenti stimati, non un denominatore osservato. Limiti: bias di segnalazione e di pubblicazione; nessun criterio uniforme di regressione spontanea nell'abstract."
             },
             {
               "testo": "Un case report su melanoma cutaneo metastatico (parotide e linfonodi cervicali) riporta una stima di incidenza dello 0,22-0,27% per la regressione completa spontanea del melanoma metastatico.",
@@ -572,7 +572,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/11824888/"
               },
-              "prova": "Case report con breve revisione della letteratura. L'abstract non indica la fonte della stima ne' il denominatore. Il fenomeno e' descritto come molto raro."
+              "prova": "Case report con breve revisione della letteratura. L'abstract non indica la fonte della stima ne' il denominatore. Il fenomeno è descritto come molto raro."
             },
             {
               "testo": "Secondo una revisione del 2019, le regressioni documentate con sola radioterapia (effetto abscopal) sono molto rare; l'abstract ne data la rarita' rispetto alla combinazione con immunoterapia.",
@@ -597,7 +597,7 @@
               "prova": "Opinione/revisione (Nat Rev Cancer). L'abstract non riporta percentuali di risposta abscopal ne' dati di serie di casi."
             },
             {
-              "testo": "Una revisione di chirurgia nel carcinoma renale metastatico afferma che la chirurgia con lo scopo di indurre regressione spontanea non e' giustificabile, data la rarita' del fenomeno.",
+              "testo": "Una revisione di chirurgia nel carcinoma renale metastatico afferma che la chirurgia con lo scopo di indurre regressione spontanea non è giustificabile, data la rarita' del fenomeno.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -605,10 +605,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/15988593/"
               },
-              "prova": "Revisione narrativa (World J Urol 2005) su chirurgia del carcinoma renale metastatico. Il giudizio sulla rarita' non e' accompagnato da un conteggio nell'abstract."
+              "prova": "Revisione narrativa (World J Urol 2005) su chirurgia del carcinoma renale metastatico. Il giudizio sulla rarita' non è accompagnato da un conteggio nell'abstract."
             },
             {
-              "testo": "Con l'uso degli inibitori dei checkpoint il numero di casi di effetto abscopal riportati aumenta; l'effetto sistemico e' stato a lungo ritenuto troppo raro e imprevedibile per essere un obiettivo terapeutico.",
+              "testo": "Con l'uso degli inibitori dei checkpoint il numero di casi di effetto abscopal riportati aumenta; l'effetto sistemico è stato a lungo ritenuto troppo raro e imprevedibile per essere un obiettivo terapeutico.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -616,7 +616,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/34681719/"
               },
-              "prova": "Revisione narrativa (Int J Mol Sci 2021) di dati preclinici e clinici. L'abstract non fornisce numeri di casi ne' frequenze; l'aumento e' qualitativo."
+              "prova": "Revisione narrativa (Int J Mol Sci 2021) di dati preclinici e clinici. L'abstract non fornisce numeri di casi ne' frequenze; l'aumento è qualitativo."
             }
           ]
         },
@@ -874,7 +874,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/1540876/"
               },
-              "prova": "Serie di 7 casi (5 uomini, 2 donne, 33-68 anni); la regressione del primario e' confermata istologicamente. Nessuna quantificazione di incidenza e follow-up non riportato nell'abstract."
+              "prova": "Serie di 7 casi (5 uomini, 2 donne, 33-68 anni); la regressione del primario è confermata istologicamente. Nessuna quantificazione di incidenza e follow-up non riportato nell'abstract."
             },
             {
               "testo": "Shai et al. (1994) descrivono un melanoma metastatico con regressione spontanea completa del primario e metastasi in un linfonodo inguinale.",
@@ -910,7 +910,7 @@
               "prova": "Caso singolo con follow-up di 1 anno, breve. L'abstract non specifica se la regressione sia stata confermata istologicamente sulle metastasi."
             },
             {
-              "testo": "Sroujieh (1988) descrive un melanoma dell'intestino tenue da primario occulto con regressione del primario e delle metastasi intestinali; il paziente e' vivo senza malattia a 8 anni.",
+              "testo": "Sroujieh (1988) descrive un melanoma dell'intestino tenue da primario occulto con regressione del primario e delle metastasi intestinali; il paziente è vivo senza malattia a 8 anni.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -918,10 +918,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/3409191/"
               },
-              "prova": "Caso singolo. Il paziente ha avuto biopsia e resezione palliativa incompleta, ma nessuna chemioterapia, radioterapia o immunoterapia sistemica: la regressione non e' attribuibile a terapia sistemica."
+              "prova": "Caso singolo. Il paziente ha avuto biopsia e resezione palliativa incompleta, ma nessuna chemioterapia, radioterapia o immunoterapia sistemica: la regressione non è attribuibile a terapia sistemica."
             },
             {
-              "testo": "Valenzano Menada et al. (2010) descrivono metastasi neonatali trasplacentari da melanoma materno, regredite spontaneamente; il neonato e' in remissione completa a 24 mesi.",
+              "testo": "Valenzano Menada et al. (2010) descrivono metastasi neonatali trasplacentari da melanoma materno, regredite spontaneamente; il neonato è in remissione completa a 24 mesi.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -929,7 +929,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/20948450/"
               },
-              "prova": "Caso singolo. Le metastasi neonatali erano resistenti alla chemioterapia; la regressione spontanea e' riferita dagli autori."
+              "prova": "Caso singolo. Le metastasi neonatali erano resistenti alla chemioterapia; la regressione spontanea è riferita dagli autori."
             },
             {
               "testo": "Miller et al. (2014) riportano il primo caso descritto di regressione completa spontanea di melanoma congiuntivale, senza recidiva a 6 anni.",
@@ -940,7 +940,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/24295209/"
               },
-              "prova": "Caso singolo; diagnosi istologica di melanoma prima della regressione. Il primo caso e' dichiarato dagli autori, non verificato in altre fonti."
+              "prova": "Caso singolo; diagnosi istologica di melanoma prima della regressione. Il primo caso è dichiarato dagli autori, non verificato in altre fonti."
             },
             {
               "testo": "Nella coorte olandese di 31 pazienti con neuroblastoma 4S senza amplificazione di MYCN (1972-2012), il tumore primario è regredito completamente nel 69% dei casi dopo 13 mesi (range 6-73). Il 52% ha ricevuto terapia antitumorale e i tassi di regressione sono risultati simili tra trattati e non trattati.",
@@ -1270,7 +1270,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/39618779/"
               },
-              "prova": "Revisione narrativa di casi selezionati (Cureus 2024). Pazienti selezionati per la pubblicazione; nessun denominatore; l'aumento di frequenza e' riportato come osservazione, senza un confronto formale."
+              "prova": "Revisione narrativa di casi selezionati (Cureus 2024). Pazienti selezionati per la pubblicazione; nessun denominatore; l'aumento di frequenza è riportato come osservazione, senza un confronto formale."
             },
             {
               "testo": "Tre casi propri di carcinoma polmonare non a piccole cellule con effetto abscopal dopo immunoterapia e radioterapia, insieme a una breve revisione dei casi pubblicati.",
@@ -1295,7 +1295,7 @@
               "prova": "Serie osservazionale di un singolo clinico (NCI Monogr 1976), senza criteri di verifica istologica o di imaging riportati nell'abstract; definizione di 'trattamento adeguato' non specificata."
             },
             {
-              "testo": "Metastasi coroideale da carcinoma renale che ha regredito prima di qualsiasi trattamento, in un uomo di 82 anni nel quale un carcinoma renale metastatico non diagnosticato e' emerso durante la valutazione sistemica.",
+              "testo": "Metastasi coroideale da carcinoma renale che ha regredito prima di qualsiasi trattamento, in un uomo di 82 anni nel quale un carcinoma renale metastatico non diagnosticato è emerso durante la valutazione sistemica.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1303,10 +1303,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/37886109/"
               },
-              "prova": "Caso singolo (Am J Ophthalmol Case Rep 2023). Non e' possibile escludere che il decorso sia stato influenzato da eventi non documentati."
+              "prova": "Caso singolo (Am J Ophthalmol Case Rep 2023). Non è possibile escludere che il decorso sia stato influenzato da eventi non documentati."
             },
             {
-              "testo": "Regressione di una metastasi surrenalica da carcinoma renale a cellule chiare dopo sospensione del sunitinib: la lesione e' passata da 5,7 cm a 3,4 cm dopo 16 mesi dalla sospensione e a 1,8 cm nei follow-up successivi; paziente vivo a 44 mesi. Gli autori la definiscono il quarto caso del genere.",
+              "testo": "Regressione di una metastasi surrenalica da carcinoma renale a cellule chiare dopo sospensione del sunitinib: la lesione è passata da 5,7 cm a 3,4 cm dopo 16 mesi dalla sospensione e a 1,8 cm nei follow-up successivi; paziente vivo a 44 mesi. Gli autori la definiscono il quarto caso del genere.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1314,10 +1314,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/30428867/"
               },
-              "prova": "Caso singolo con revisione (BMC Urol 2018). La regressione segue la sospensione di un farmaco antiangiogenico: non e' spontanea in senso stretto. Il conteggio dei casi precedenti e' indicato dagli autori."
+              "prova": "Caso singolo con revisione (BMC Urol 2018). La regressione segue la sospensione di un farmaco antiangiogenico: non è spontanea in senso stretto. Il conteggio dei casi precedenti è indicato dagli autori."
             },
             {
-              "testo": "Carcinoma ovarico epiteliale ricorrente di stadio IV con lunga sopravvivenza libera da malattia dopo sola radioterapia palliativa locale; un linfonodo sopraclavicolare e' risultato quasi completamente necrotico e un linfonodo para-aortico e' regredito spontaneamente.",
+              "testo": "Carcinoma ovarico epiteliale ricorrente di stadio IV con lunga sopravvivenza libera da malattia dopo sola radioterapia palliativa locale; un linfonodo sopraclavicolare è risultato quasi completamente necrotico e un linfonodo para-aortico è regredito spontaneamente.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1325,7 +1325,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/17177031/"
               },
-              "prova": "Caso singolo (Arch Gynecol Obstet 2007). La radioterapia locale e' un co-fattore possibile e non escluso dall'abstract; la regressione del linfonodo para-aortico non ha conferma istologica riportata nell'abstract."
+              "prova": "Caso singolo (Arch Gynecol Obstet 2007). La radioterapia locale è un co-fattore possibile e non escluso dall'abstract; la regressione del linfonodo para-aortico non ha conferma istologica riportata nell'abstract."
             },
             {
               "testo": "Carcinoma mammario con metastasi linfonodale ascellare in cui sono regrediti sia il tumore primario sia il linfonodo: l'analisi immunoistochimica mostra infiltrato di linfociti T CD3+ e necrosi tumorale.",
@@ -1347,7 +1347,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/19331187/"
               },
-              "prova": "Caso singolo (Anticancer Res 2009). L'affermazione sulla novita' e' dell'autore e non e' stata verificata su una revisione sistematica."
+              "prova": "Caso singolo (Anticancer Res 2009). L'affermazione sulla novita' è dell'autore e non è stata verificata su una revisione sistematica."
             },
             {
               "testo": "Carcinoma del colon ascendente con regressione completa istologica del tumore primario, ma con metastasi linfonodale regionale persistente (MSI-high, infiltrato CD8+ nel primario e nel linfonodo).",
@@ -1369,7 +1369,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/31154349/"
               },
-              "prova": "Caso singolo (BMJ Case Rep 2019). La regressione segue una risposta iniziale alla chemioterapia: non e' spontanea in senso puro. Gli autori propongono autoimmunita' e ipossia come ipotesi, non dimostrate."
+              "prova": "Caso singolo (BMJ Case Rep 2019). La regressione segue una risposta iniziale alla chemioterapia: non è spontanea in senso puro. Gli autori propongono autoimmunita' e ipossia come ipotesi, non dimostrate."
             },
             {
               "testo": "Carcinoma polmonare non a piccole cellule di stadio IIIA con regressione di tumore primario e linfonodi mediastinici dopo biopsia mediastinoscopica; nessuna recidiva riportata al follow-up.",
@@ -1380,7 +1380,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/26377170/"
               },
-              "prova": "Caso singolo (J Med Case Rep 2015). La durata del follow-up non e' quantificata nell'abstract. Gli autori attribuiscono la regressione a una risposta immunitaria come ipotesi."
+              "prova": "Caso singolo (J Med Case Rep 2015). La durata del follow-up non è quantificata nell'abstract. Gli autori attribuiscono la regressione a una risposta immunitaria come ipotesi."
             }
           ]
         },
@@ -1476,7 +1476,7 @@
               "prova": "Riletto solo titolo e metadati. Abstract non disponibile in PubMed. Numero di pazienti e tipo di studio non verificati."
             },
             {
-              "testo": "Circa il 40% dei pazienti con regressione spontanea riportati da Nathanson (1976) e' definito 'spontaneous cure': nessuna recidiva durante il follow-up o fino a morte per altra causa.",
+              "testo": "Circa il 40% dei pazienti con regressione spontanea riportati da Nathanson (1976) è definito 'spontaneous cure': nessuna recidiva durante il follow-up o fino a morte per altra causa.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1506,7 +1506,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/1794178/"
               },
-              "prova": "Singolo caso; la resezione linfonodale e' stata eseguita, quindi non si tratta di regressione spontanea pura. Un caso non dimostra un'associazione tra vitiligine e prognosi."
+              "prova": "Singolo caso; la resezione linfonodale è stata eseguita, quindi non si tratta di regressione spontanea pura. Un caso non dimostra un'associazione tra vitiligine e prognosi."
             },
             {
               "testo": "In 49 pazienti con melanoma metastatico in terapia di mantenimento con IL-2 e GM-CSF, la comparsa di vitiligine (21 pazienti) si associa a sopravvivenza mediana di 18,2 mesi contro 8,5 (P=0,027).",
@@ -1517,7 +1517,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/16946711/"
               },
-              "prova": "Coorte di una singola istituzione con immunoterapia attiva; non e' regressione spontanea. La vitiligine e' comparsa durante il trattamento: possibile bias di tempo-garanzia non discusso nell'abstract."
+              "prova": "Coorte di una singola istituzione con immunoterapia attiva; non è regressione spontanea. La vitiligine è comparsa durante il trattamento: possibile bias di tempo-garanzia non discusso nell'abstract."
             },
             {
               "testo": "In 67 pazienti con melanoma metastatico trattati con pembrolizumab, la vitiligine (17 pazienti, 25%) si associa a risposta oggettiva: 12 su 17 (71%) contro 14 su 50 (28%), P=0,002.",
@@ -1528,10 +1528,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/26501224/"
               },
-              "prova": "Studio prospettico osservazionale di fase 1. La vitiligine e' un evento avverso immuno-correlato indotto dal farmaco, non una regressione spontanea; analisi a landmark usata per ridurre il bias."
+              "prova": "Studio prospettico osservazionale di fase 1. La vitiligine è un evento avverso immuno-correlato indotto dal farmaco, non una regressione spontanea; analisi a landmark usata per ridurre il bias."
             },
             {
-              "testo": "In 148 pazienti con vitiligine-like indotta da checkpoint inhibitor (15 centri), a 3 anni la sopravvivenza libera da progressione e' 52% e la sopravvivenza globale 82%; la risposta globale e' 73%, con 26% di risposte complete.",
+              "testo": "In 148 pazienti con vitiligine-like indotta da checkpoint inhibitor (15 centri), a 3 anni la sopravvivenza libera da progressione è 52% e la sopravvivenza globale 82%; la risposta globale è 73%, con 26% di risposte complete.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1542,7 +1542,7 @@
               "prova": "Coorte osservazionale multicentrica senza gruppo di confronto senza vitiligine. Il dato descrive la sopravvivenza dopo vitiligine, non una frequenza di regressione spontanea."
             },
             {
-              "testo": "Nella meta-analisi di Teulings et al. (2015) su 137 studi di immunoterapia (5737 pazienti) l'incidenza cumulativa di vitiligine e' 3,4%; nei 27 studi con dati individuali, la vitiligine si associa a sopravvivenza globale migliore (HR 0,25; IC 95% 0,10-0,61).",
+              "testo": "Nella meta-analisi di Teulings et al. (2015) su 137 studi di immunoterapia (5737 pazienti) l'incidenza cumulativa di vitiligine è 3,4%; nei 27 studi con dati individuali, la vitiligine si associa a sopravvivenza globale migliore (HR 0,25; IC 95% 0,10-0,61).",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1685,7 +1685,7 @@
               "prova": "Serie di 3 casi  con follow-up medio di 115 mesi. Il dato e la durata del follow-up, non la durata della regressione, e non stima la probabilita di ricaduta. La nefrectomia non era citoriduttiva: il tumore primario era non metastatico."
             },
             {
-              "testo": "Nello studio di fase 3 randomizzato sunitinib contro placebo (con best supportive care) in tumori neuroendocrini pancreatici avanzati, la risposta obiettiva e' 9,3% con sunitinib e 0% con placebo; la PFS mediana e' 11,4 contro 5,5 mesi.",
+              "testo": "Nello studio di fase 3 randomizzato sunitinib contro placebo (con best supportive care) in tumori neuroendocrini pancreatici avanzati, la risposta obiettiva è 9,3% con sunitinib e 0% con placebo; la PFS mediana è 11,4 contro 5,5 mesi.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1693,7 +1693,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/21306237/"
               },
-              "prova": "RCT di fase 3 in doppio cieco, 171 pazienti randomizzati 1:1 (NEJM 2011). Il braccio placebo non ha avuto risposte obiettive, ma e' un solo tumore e un solo farmaco: non sostituisce i dati sui bracci di osservazione nei tumori metastatici in generale."
+              "prova": "RCT di fase 3 in doppio cieco, 171 pazienti randomizzati 1:1 (NEJM 2011). Il braccio placebo non ha avuto risposte obiettive, ma è un solo tumore e un solo farmaco: non sostituisce i dati sui bracci di osservazione nei tumori metastatici in generale."
             },
             {
               "testo": "Coley avrebbe iniettato batteri vivi e poi uccisi in oltre mille pazienti nell'arco di oltre 40 anni; le sue tossine non hanno avuto un successo clinico diffuso, anche per dubbi sulla riproducibilita'.",
@@ -1973,7 +1973,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/34120749/"
               },
-              "prova": "Studio retrospettivo multicentrico. Misura la regressione istologica del primario, non la regressione spontanea di metastasi. Confondenti non trattati nell'abstract; il risultato e' discordante con la revisione di Cartron et al. (2020)."
+              "prova": "Studio retrospettivo multicentrico. Misura la regressione istologica del primario, non la regressione spontanea di metastasi. Confondenti non trattati nell'abstract; il risultato è discordante con la revisione di Cartron et al. (2020)."
             },
             {
               "testo": "La revisione di Cartron et al. (2020) non trova un'associazione chiara tra regressione istologica e rischio di SLN positivo, metastasi o mortalita'; i criteri di refertazione della regressione variano molto tra gli studi.",
@@ -1987,7 +1987,7 @@
               "prova": "Revisione narrativa, non quantitativa; conclude che la regressione non deve cambiare staging o gestione. Discordante con i dati di Subramanian et al. (2021)."
             },
             {
-              "testo": "La regressione istologica si riscontra nel 10-35% dei melanomi cutanei primari; la sua utilita' prognostica e' stata messa in discussione (Ribero et al., 2016).",
+              "testo": "La regressione istologica si riscontra nel 10-35% dei melanomi cutanei primari; la sua utilita' prognostica è stata messa in discussione (Ribero et al., 2016).",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1995,10 +1995,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/27401335/"
               },
-              "prova": "Revisione narrativa. La regressione istologica del primario non equivale alla regressione spontanea di metastasi, e non e' dimostrata come marcatore di regressione spontanea."
+              "prova": "Revisione narrativa. La regressione istologica del primario non equivale alla regressione spontanea di metastasi, e non è dimostrata come marcatore di regressione spontanea."
             },
             {
-              "testo": "Hurwitz (1991) ipotizza che uno stimolo meccanico non specifico (biopsia o escissione incompleta) possa innescare la regressione di metastasi; il meccanismo non e' dimostrato in laboratorio.",
+              "testo": "Hurwitz (1991) ipotizza che uno stimolo meccanico non specifico (biopsia o escissione incompleta) possa innescare la regressione di metastasi; il meccanismo non è dimostrato in laboratorio.",
               "livello": "ipotesi",
               "fonte": {
                 "tipo": "PMID",
@@ -2163,7 +2163,7 @@
               "prova": "Metaanalisi (Radiology 2020) di trial clinici, analisi post hoc di trial e studi prospettici. L'abstract descrive quattro categorie di definizione (RECIST 1.1 in due varianti, RECIST 1.0, irRC), non uniformi tra studi. Limite: eterogeneita' tra studi."
             },
             {
-              "testo": "Nel linfoma trattato con inibitori dei checkpoint l'incidenza pooled di pseudoprogressione e' 10% (IC 95% 6-17%); tra i pazienti con risposta indeterminata secondo LYRIC la quota e' 19%.",
+              "testo": "Nel linfoma trattato con inibitori dei checkpoint l'incidenza pooled di pseudoprogressione è 10% (IC 95% 6-17%); tra i pazienti con risposta indeterminata secondo LYRIC la quota è 19%.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -2174,7 +2174,7 @@
               "prova": "Metaanalisi di 8 studi, con 7-243 pazienti per studio (J Clin Med 2021). Nessun bias di pubblicazione secondo il test di Begg (p = 0,14) riportato nell'abstract. Numero di studi piccolo."
             },
             {
-              "testo": "Nelle pseudoprogressioni confermate in tumori solidi con inibitori dei checkpoint, il 41,8% dei pazienti ottiene poi una risposta parziale e il 6,4% una risposta completa senza cambio terapia; l'aumento medio del carico tumorale e' 33,0% e le nuove lesioni compaiono nel 35,3%.",
+              "testo": "Nelle pseudoprogressioni confermate in tumori solidi con inibitori dei checkpoint, il 41,8% dei pazienti ottiene poi una risposta parziale e il 6,4% una risposta completa senza cambio terapia; l'aumento medio del carico tumorale è 33,0% e le nuove lesioni compaiono nel 35,3%.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -2193,7 +2193,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/41229822/"
               },
-              "prova": "Analisi aggregata IPD di 40 casi (J Thorac Dis 2025), confronto tra prosecuzione e sospensione non randomizzato. La differenza di sopravvivenza e' confondibile dalla selezione dei pazienti; gli autori concludono che la prosecuzione migliora gli esiti, ma l'abstract qualifica come ipotesi generatrice solo il quadro diagnostico-terapeutico proposto."
+              "prova": "Analisi aggregata IPD di 40 casi (J Thorac Dis 2025), confronto tra prosecuzione e sospensione non randomizzato. La differenza di sopravvivenza è confondibile dalla selezione dei pazienti; gli autori concludono che la prosecuzione migliora gli esiti, ma l'abstract qualifica come ipotesi generatrice solo il quadro diagnostico-terapeutico proposto."
             },
             {
               "testo": "Revisione di 5 segnalazioni con 7 pazienti con pseudoprogressione sintomatica in NSCLC trattato con immunoterapia, cui si aggiunge un caso proprio con risposta quasi completa dopo una sola dose; gli autori ritengono che iRECIST possa non distinguere alcuni casi dalla progressione vera.",
@@ -2207,7 +2207,7 @@
               "prova": "Revisione con 7 pazienti totali piu' un caso proprio (Radiol Oncol 2018). Campione minimo; l'abstract non riporta criteri di inclusione."
             },
             {
-              "testo": "Lesione renale primaria di 3 cm che all'istologia mostrava fibro-infiammazione e necrosi senza cellule neoplastiche, interpretata come pielonefrite xantogranulomatosa; un anno dopo un linfonodo para-aortico e' cresciuto a 4 cm ed e' risultato carcinoma renale a cellule chiare. Gli autori considerano il caso una regressione spontanea completa di carcinoma renale primario.",
+              "testo": "Lesione renale primaria di 3 cm che all'istologia mostrava fibro-infiammazione e necrosi senza cellule neoplastiche, interpretata come pielonefrite xantogranulomatosa; un anno dopo un linfonodo para-aortico è cresciuto a 4 cm ed è risultato carcinoma renale a cellule chiare. Gli autori considerano il caso una regressione spontanea completa di carcinoma renale primario.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -2215,10 +2215,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/36075667/"
               },
-              "prova": "Caso singolo con revisione (Rev Esp Patol 2022). Gli autori lo presentano come vera regressione spontanea; il caso e' anche un esempio di possibile falsa regressione per interpretazione istologica iniziale non tumorale, e l'abstract riconosce che molti casi di regressione del carcinoma renale primario sono stati messi in dubbio."
+              "prova": "Caso singolo con revisione (Rev Esp Patol 2022). Gli autori lo presentano come vera regressione spontanea; il caso è anche un esempio di possibile falsa regressione per interpretazione istologica iniziale non tumorale, e l'abstract riconosce che molti casi di regressione del carcinoma renale primario sono stati messi in dubbio."
             },
             {
-              "testo": "Linfoma diffuso a grandi cellule B con metastasi mammarie: la regressione e' avvenuta dopo aspirato citologico, mentre la lesione non era stata provata istologicamente prima della chemioterapia successiva; la paziente non ha avuto recidive mammarie per 7 anni.",
+              "testo": "Linfoma diffuso a grandi cellule B con metastasi mammarie: la regressione è avvenuta dopo aspirato citologico, mentre la lesione non era stata provata istologicamente prima della chemioterapia successiva; la paziente non ha avuto recidive mammarie per 7 anni.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -2226,10 +2226,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/15189510/"
               },
-              "prova": "Caso singolo (Pathol Int 2004). Chemioterapia successiva e diagnosi retrospettiva (sequenziamento CDR3 che collega la lesione mammaria al tumore cerebrale): la regressione non e' attribuibile solo a un meccanismo spontaneo."
+              "prova": "Caso singolo (Pathol Int 2004). Chemioterapia successiva e diagnosi retrospettiva (sequenziamento CDR3 che collega la lesione mammaria al tumore cerebrale): la regressione non è attribuibile solo a un meccanismo spontaneo."
             },
             {
-              "testo": "Una lesione mammaria ha regredito completamente prima della biopsia; la diagnosi finale e' stata fasciite nodulare con FISH positivo per riarrangiamento di USP6, cioe' una lesione benigna.",
+              "testo": "Una lesione mammaria ha regredito completamente prima della biopsia; la diagnosi finale è stata fasciite nodulare con FISH positivo per riarrangiamento di USP6, cioe' una lesione benigna.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -2237,7 +2237,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/26698206/"
               },
-              "prova": "Caso singolo (BMJ Case Rep 2015). Non e' un tumore maligno: esempio di risoluzione spontanea che puo' essere scambiata per regressione oncologica e di citologia non diagnostica da sola."
+              "prova": "Caso singolo (BMJ Case Rep 2015). Non è un tumore maligno: esempio di risoluzione spontanea che puo' essere scambiata per regressione oncologica e di citologia non diagnostica da sola."
             },
             {
               "testo": "Gli autori riportano una correlazione positiva tra regressioni spontanee di tumori e infezioni febbrili, e la collegano a una stimolazione dell'immunita' innata; l'abstract non fornisce numeri.",
@@ -2281,7 +2281,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/26813865/"
               },
-              "prova": "Revisione narrativa (Anticancer Drugs 2016). Il BCG per il carcinoma vescicale superficiale e' un uso diverso dalla regressione spontanea: la revisione non separa le due cose nell'abstract."
+              "prova": "Revisione narrativa (Anticancer Drugs 2016). Il BCG per il carcinoma vescicale superficiale è un uso diverso dalla regressione spontanea: la revisione non separa le due cose nell'abstract."
             },
             {
               "testo": "In cellule tumorali diverse, la radiazione induce l'esonucleasi Trex1 sopra dosi di 12-18 Gy; secondo lo studio preclinico, l'effetto abscopal con inibitori dei checkpoint richiede linfociti T CD8+ attivati tramite interferone-beta.",
@@ -2374,7 +2374,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/19707165/"
               },
-              "prova": "Tre casi in trial di vaccino: la regressione e' confondente rispetto al trattamento; nessun dato di frequenza."
+              "prova": "Tre casi in trial di vaccino: la regressione è confondente rispetto al trattamento; nessun dato di frequenza."
             },
             {
               "testo": "Il PMID 11824888 è un case report con revisione (King et al., 2001), che riporta un'incidenza stimata di regressione completa spontanea di melanoma metastatico cutaneo di 0,22%-0,27%. Il risultato di una ricerca PubMed (numero di record e assenza di studi prospettici) non è verificabile dal singolo record.",
@@ -2454,7 +2454,7 @@
               "prova": "Solo titolo e metadati; il record non contiene abstract ([Abstract not available]). Il titolo riporta regressione spontanea di carcinoma pancreatico metastatico con infiammazione ricorrente, senza indicare la sede delle metastasi."
             },
             {
-              "testo": "Una revisione del 2022 propone che l'effetto abscopal indotto da radiazioni possa essere portato al 100% a livello molecolare e genetico; la percentuale e' una proposta teorica senza dati clinici nell'abstract.",
+              "testo": "Una revisione del 2022 propone che l'effetto abscopal indotto da radiazioni possa essere portato al 100% a livello molecolare e genetico; la percentuale è una proposta teorica senza dati clinici nell'abstract.",
               "livello": "ipotesi",
               "fonte": {
                 "tipo": "PMID",
@@ -2462,7 +2462,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/35906199/"
               },
-              "prova": "Revisione (Signal Transduct Target Ther 2022) che riconosce la rarita' dell'effetto abscopal. La stima del 100% non e' supportata da dati nell'abstract."
+              "prova": "Revisione (Signal Transduct Target Ther 2022) che riconosce la rarita' dell'effetto abscopal. La stima del 100% non è supportata da dati nell'abstract."
             },
             {
               "testo": "La revisione sull'effetto abscopal del 2021 descrive il fenomeno come raro in pratica clinica e poco compreso; l'abstract non riporta una frequenza numerica.",
@@ -2473,10 +2473,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/34986545/"
               },
-              "prova": "Revisione di casi dal 1969 al 2019 (Radiat Oncol J 2021). Nonostante il titolo, non e' stata trovata nell'abstract una frequenza con e senza immunoterapia: non indicato nell'abstract."
+              "prova": "Revisione di casi dal 1969 al 2019 (Radiat Oncol J 2021). Nonostante il titolo, non è stata trovata nell'abstract una frequenza con e senza immunoterapia: non indicato nell'abstract."
             },
             {
-              "testo": "La revisione sulla terapia batterica dei tumori riporta che i risultati piu' promettenti derivano da modelli animali di cancro, mentre la regressione associata a infezioni e' descritta in forma storica.",
+              "testo": "La revisione sulla terapia batterica dei tumori riporta che i risultati piu' promettenti derivano da modelli animali di cancro, mentre la regressione associata a infezioni è descritta in forma storica.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -2607,7 +2607,7 @@
               "prova": "Affermazione negativa: dice ciò che è stato cercato e dove, non che l'evidenza non esista. Ricontrollata con ricerche indipendenti (esito: negativa confermata)."
             },
             {
-              "testo": "Nelle ricerche PubMed su regressione e osservazione del neuroblastoma 4S e nei registri ClinicalTrials.gov non e' stata reperita una percentuale di neuroblastomi 4S/MS osservati senza terapia nei trial COG o SIOPEN. Esistono trial con braccio di osservazione (ad esempio NCT00002803 e NCT01728155) di cui non sono stati reperiti i risultati pubblicati: il dato potrebbe esistere in pubblicazioni non indicizzate.",
+              "testo": "Nelle ricerche PubMed su regressione e osservazione del neuroblastoma 4S e nei registri ClinicalTrials.gov non è stata reperita una percentuale di neuroblastomi 4S/MS osservati senza terapia nei trial COG o SIOPEN. Esistono trial con braccio di osservazione (ad esempio NCT00002803 e NCT01728155) di cui non sono stati reperiti i risultati pubblicati: il dato potrebbe esistere in pubblicazioni non indicizzate.",
               "livello": "ipotesi",
               "fonte": {
                 "tipo": "altro",
@@ -2617,7 +2617,7 @@
               "prova": "Affermazione negativa: dice ciò che è stato cercato e dove, non che l'evidenza non esista. Ricontrollata con ricerche indipendenti (esito: negativa confermata)."
             },
             {
-              "testo": "Nelle ricerche PubMed (Radin con remissione spontanea, Noetic, Hirshberg, registro di remissioni spontanee) non e' stato trovato un articolo che descriva il registro di casi 'Spontaneous Remission' dell'Institute of Noetic Sciences. La fonte primaria non e' stata reperita e il database non risulta indicizzato in PubMed.",
+              "testo": "Nelle ricerche PubMed (Radin con remissione spontanea, Noetic, Hirshberg, registro di remissioni spontanee) non è stato trovato un articolo che descriva il registro di casi 'Spontaneous Remission' dell'Institute of Noetic Sciences. La fonte primaria non è stata reperita e il database non risulta indicizzato in PubMed.",
               "livello": "ipotesi",
               "fonte": {
                 "tipo": "altro",
@@ -2627,7 +2627,7 @@
               "prova": "Affermazione negativa: dice ciò che è stato cercato e dove, non che l'evidenza non esista. Ricontrollata con ricerche indipendenti (esito: negativa confermata)."
             },
             {
-              "testo": "Nelle ricerche PubMed su storia naturale e regressione spontanea del melanoma metastatico non trattato non e' stata trovata una stima del tasso di regressione spontanea. Sono reperibili solo case report di regressione spontanea di metastasi cutanee o in transito.",
+              "testo": "Nelle ricerche PubMed su storia naturale e regressione spontanea del melanoma metastatico non trattato non è stata trovata una stima del tasso di regressione spontanea. Sono reperibili solo case report di regressione spontanea di metastasi cutanee o in transito.",
               "livello": "ipotesi",
               "fonte": {
                 "tipo": "altro",
@@ -2647,7 +2647,7 @@
               "prova": "Affermazione negativa: dice ciò che è stato cercato e dove, non che l'evidenza non esista. Ricontrollata con ricerche indipendenti (esito: parzialmente smentita)."
             },
             {
-              "testo": "Nelle ricerche PubMed non e' stata trovata una sintesi dei tassi di risposta nei bracci placebo o di osservazione specifica per tumori metastatici. Esiste una metanalisi dei bracci placebo o best supportive care nell'epatocarcinoma (regressione parziale spontanea 0.4%), non limitata alle metastasi.",
+              "testo": "Nelle ricerche PubMed non è stata trovata una sintesi dei tassi di risposta nei bracci placebo o di osservazione specifica per tumori metastatici. Esiste una metanalisi dei bracci placebo o best supportive care nell'epatocarcinoma (regressione parziale spontanea 0.4%), non limitata alle metastasi.",
               "livello": "ipotesi",
               "fonte": {
                 "tipo": "altro",
@@ -2657,7 +2657,7 @@
               "prova": "Affermazione negativa: dice ciò che è stato cercato e dove, non che l'evidenza non esista. Ricontrollata con ricerche indipendenti (esito: parzialmente smentita)."
             },
             {
-              "testo": "Nelle ricerche PubMed su bias di pubblicazione e regressione spontanea non e' stato trovato uno studio che valuti se i casi pubblicati di regressione siano distorti. Nelle ricerche fatte non risulta valutata.",
+              "testo": "Nelle ricerche PubMed su bias di pubblicazione e regressione spontanea non è stato trovato uno studio che valuti se i casi pubblicati di regressione siano distorti. Nelle ricerche fatte non risulta valutata.",
               "livello": "ipotesi",
               "fonte": {
                 "tipo": "altro",
@@ -2677,7 +2677,7 @@
               "prova": "Affermazione negativa: dice ciò che è stato cercato e dove, non che l'evidenza non esista. Ricontrollata con ricerche indipendenti (esito: parzialmente smentita)."
             },
             {
-              "testo": "Nelle ricerche PubMed su incidenza e autopsia della regressione spontanea di metastasi non e' stato trovato uno studio prospettico con denominatore di pazienti non trattati. Esistono stime retrospettive basate su casi riportati, con denominatore di pazienti oncologici in generale.",
+              "testo": "Nelle ricerche PubMed su incidenza e autopsia della regressione spontanea di metastasi non è stato trovato uno studio prospettico con denominatore di pazienti non trattati. Esistono stime retrospettive basate su casi riportati, con denominatore di pazienti oncologici in generale.",
               "livello": "ipotesi",
               "fonte": {
                 "tipo": "altro",
@@ -2687,7 +2687,7 @@
               "prova": "Affermazione negativa: dice ciò che è stato cercato e dove, non che l'evidenza non esista. Ricontrollata con ricerche indipendenti (esito: negativa confermata)."
             },
             {
-              "testo": "Nelle ricerche PubMed non e' stata trovata una raccolta sistematica successiva al 2010 che applichi i criteri di Everson e Cole a tutte le sedi metastatiche. Sono reperibili raccolte limitate a singole sedi (toracica; epatica e polmonare).",
+              "testo": "Nelle ricerche PubMed non è stata trovata una raccolta sistematica successiva al 2010 che applichi i criteri di Everson e Cole a tutte le sedi metastatiche. Sono reperibili raccolte limitate a singole sedi (toracica; epatica e polmonare).",
               "livello": "ipotesi",
               "fonte": {
                 "tipo": "altro",
@@ -2707,7 +2707,7 @@
               "prova": "Affermazione negativa: dice ciò che è stato cercato e dove, non che l'evidenza non esista. Ricontrollata con ricerche indipendenti (esito: parzialmente smentita)."
             },
             {
-              "testo": "Nelle ricerche PubMed non e' stata trovata una serie prospettica di neuroblastoma 4S/MS lasciato senza terapia con percentuale di regressione completa a tempi fissi. E' reperibile una coorte retrospettiva di 31 pazienti 4S con regressione completa del tumore primario nel 69% dopo una mediana di 13 mesi, con tassi simili tra pazienti trattati e non trattati.",
+              "testo": "Nelle ricerche PubMed non è stata trovata una serie prospettica di neuroblastoma 4S/MS lasciato senza terapia con percentuale di regressione completa a tempi fissi. È reperibile una coorte retrospettiva di 31 pazienti 4S con regressione completa del tumore primario nel 69% dopo una mediana di 13 mesi, con tassi simili tra pazienti trattati e non trattati.",
               "livello": "ipotesi",
               "fonte": {
                 "tipo": "altro",
@@ -2727,7 +2727,7 @@
               "prova": "Affermazione negativa: dice ciò che è stato cercato e dove, non che l'evidenza non esista. Ricontrollata con ricerche indipendenti (esito: negativa confermata)."
             },
             {
-              "testo": "Il registro dell'Institute of Noetic Sciences (Radin, O'Regan e Hirshberg) non e' stato trovato indicizzato in PubMed. Le ricerche PubMed con l'istituto, con Radin e con Hirshberg non hanno restituito il registro.",
+              "testo": "Il registro dell'Institute of Noetic Sciences (Radin, O'Regan e Hirshberg) non è stato trovato indicizzato in PubMed. Le ricerche PubMed con l'istituto, con Radin e con Hirshberg non hanno restituito il registro.",
               "livello": "ipotesi",
               "fonte": {
                 "tipo": "altro",
@@ -2737,7 +2737,7 @@
               "prova": "Affermazione negativa: dice ciò che è stato cercato e dove, non che l'evidenza non esista. Ricontrollata con ricerche indipendenti (esito: negativa confermata)."
             },
             {
-              "testo": "Nelle ricerche PubMed non e' stata trovata una serie di effetto abscopale dopo sola radioterapia con denominatore completo. Una serie clinica di radioterapia a minibeam (2026, 36 pazienti, per la maggior parte trattati con sola radioterapia) riporta effetti abscopali documentati nell'11% senza cambio della terapia sistemica; il denominatore non e' chiarito nell'abstract.",
+              "testo": "Nelle ricerche PubMed non è stata trovata una serie di effetto abscopale dopo sola radioterapia con denominatore completo. Una serie clinica di radioterapia a minibeam (2026, 36 pazienti, per la maggior parte trattati con sola radioterapia) riporta effetti abscopali documentati nell'11% senza cambio della terapia sistemica; il denominatore non è chiarito nell'abstract.",
               "livello": "ipotesi",
               "fonte": {
                 "tipo": "altro",
@@ -2979,7 +2979,7 @@
             "verificata": true,
             "url": "https://pubmed.ncbi.nlm.nih.gov/26501224/"
           },
-          "ragione": "Associazione forte in studio prospettico di fase 1, con analisi landmark; non e' regressione spontanea"
+          "ragione": "Associazione forte in studio prospettico di fase 1, con analisi landmark; non è regressione spontanea"
         },
         {
           "cosa": "Regressione di metastasi attribuita a biopsia (Hurwitz 1991)",
