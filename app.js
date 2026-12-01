@@ -58,12 +58,81 @@ function fonte(f) {
   return b;
 }
 
-function voce(v, q) {
+// ---- Preferiti (salvati solo in questo browser, con localStorage) ----
+// Un preferito è uno studio (una fonte con identificativo), con l'affermazione e la ricerca da cui viene.
+const CHIAVE_PREF = 'ricerca-preferiti-v1';
+let PREF = [];
+let PREF_OK = true;
+function leggiPref() {
+  try {
+    const j = JSON.parse(localStorage.getItem(CHIAVE_PREF) || '[]');
+    PREF = Array.isArray(j) ? j.filter((p) => p && typeof p.chiave === 'string' && typeof p.id === 'string') : [];
+  } catch (e) { PREF = []; PREF_OK = false; }
+}
+function scriviPref() {
+  try { localStorage.setItem(CHIAVE_PREF, JSON.stringify(PREF)); PREF_OK = true; } catch (e) { PREF_OK = false; }
+  return PREF_OK;
+}
+function chiavePref(f) { return String((f && f.tipo) || '').toLowerCase() + ':' + String((f && f.id) || '').trim(); }
+function inPref(f) { const k = chiavePref(f); return PREF.some((p) => p.chiave === k); }
+function haId(f) { return statoFonte(f) !== 'ass'; }
+function qualchePref(fonti) { return (fonti || []).some((f) => haId(f) && inPref(f)); }
+
+let tempoAvviso = null;
+function avviso(testo) {
+  const t = $('avviso'); t.textContent = testo; t.hidden = false;
+  clearTimeout(tempoAvviso); tempoAvviso = setTimeout(() => { t.hidden = true; }, 3500);
+}
+
+function aggiornaConteggioPref() {
+  const c = document.querySelector('#nav a.pref');
+  if (c) c.textContent = '★ Preferiti (' + PREF.length + ')';
+}
+function aggiornaStelle() {
+  document.querySelectorAll('.stella').forEach((b) => {
+    const on = PREF.some((p) => p.chiave === b.dataset.k);
+    b.setAttribute('aria-pressed', String(on)); b.textContent = on ? '★' : '☆';
+    b.title = on ? 'Rimuovi dai preferiti' : 'Salva tra i preferiti';
+  });
+}
+
+function togliPref(k) { PREF = PREF.filter((p) => p.chiave !== k); }
+function cambiaPref(f, ctx) {
+  const k = chiavePref(f);
+  if (PREF.some((p) => p.chiave === k)) togliPref(k);
+  else {
+    PREF.unshift({
+      chiave: k, tipo: f.tipo || '', id: String(f.id), url: linkSicuro(f.url) || '',
+      ricerca: SCHEDA ? SCHEDA.id : '', argomento: SCHEDA ? SCHEDA.argomento : '',
+      sezione: String(ctx.sezione || '').slice(0, 200), testo: String(ctx.testo || '').slice(0, 700),
+      prova: String(ctx.prova || '').slice(0, 500), data: new Date().toISOString(),
+    });
+  }
+  if (!scriviPref()) avviso('Impossibile salvare nel browser (archiviazione bloccata o piena): il preferito vale solo finché la pagina resta aperta.');
+  aggiornaStelle(); aggiornaConteggioPref();
+}
+
+// Pulsante ★ accanto alla fonte: solo se la fonte ha un identificativo.
+function stella(f, ctx) {
+  if (!haId(f)) return document.createDocumentFragment();
+  const b = el('button', 'stella'); b.type = 'button'; b.dataset.k = chiavePref(f);
+  const on = inPref(f);
+  b.textContent = on ? '★' : '☆'; b.setAttribute('aria-pressed', String(on));
+  b.title = on ? 'Rimuovi dai preferiti' : 'Salva tra i preferiti';
+  b.setAttribute('aria-label', 'Preferito: ' + (f.tipo ? f.tipo + ' ' : '') + f.id);
+  b.addEventListener('click', () => {
+    cambiaPref(f, ctx);
+    if (SCHEDA && location.hash.startsWith('#r/') && FILTRI.pre && FILTRI.pre.size) corpo();
+  });
+  return b;
+}
+
+function voce(v, q, sezione) {
   const d = el('div', 'voce');
   d.append(el('span'));
   d.firstChild.append(hl(v.testo, q));
   if (v.livello) d.append(el('span', 'badge liv', v.livello));
-  d.append(fonte(v.fonte));
+  d.append(fonte(v.fonte), stella(v.fonte, { testo: v.testo, prova: v.prova, sezione }));
   if (v.prova) { const p = el('p', 'prova', 'Prova: '); p.append(hl(v.prova, q)); d.append(p); }
   return d;
 }
@@ -77,6 +146,7 @@ const GRUPPI = [
     ...(r.sezioni || []).flatMap((s) => s.voci || []).map((v) => v.fonte),
     ...(r.tentativi || []).map((t) => t.fonte),
     ...(r.buchi || []).flatMap((x) => x.fonti || [])].map((f) => STATO_NOME[statoFonte(f)]) },
+  { id: 'pre', etichetta: 'Preferiti', valori: () => ['★ solo salvati'] },
 ];
 let FILTRI = {};
 let SCHEDA = null;
@@ -91,6 +161,10 @@ function passaFonti(fonti) {
   if (!sel || !sel.size) return true;
   return (fonti || []).some((f) => sel.has(STATO_NOME[statoFonte(f)]));
 }
+function passaPref(fonti) {
+  const sel = FILTRI.pre;
+  return !sel || !sel.size || qualchePref(fonti);
+}
 function contiene(o, q) { return !q || testi(o, []).join('\n').toLowerCase().includes(q); }
 
 // Ricostruisce solo i risultati: la casella di ricerca e i filtri restano dove sono.
@@ -102,17 +176,17 @@ function corpo() {
     const els = [];
     for (const v of s.voci || []) {
       tot++;
-      if (passa('liv', v.livello) && passaFonti([v.fonte]) && contiene(v, q)) { els.push(voce(v, q)); mostrati++; }
+      if (passa('liv', v.livello) && passaFonti([v.fonte]) && passaPref([v.fonte]) && contiene(v, q)) { els.push(voce(v, q, s.titolo)); mostrati++; }
     }
     if (els.length) { box.append(el('h3', null, s.titolo)); els.forEach((e) => box.append(e)); }
   }
   const ten = [];
   for (const t of r.tentativi || []) {
     tot++;
-    if (!(passa('esi', t.esito) && passaFonti([t.fonte]) && contiene(t, q))) continue;
+    if (!(passa('esi', t.esito) && passaFonti([t.fonte]) && passaPref([t.fonte]) && contiene(t, q))) continue;
     mostrati++;
     const d = el('div', 'voce'), st = el('strong'); st.append(hl(t.cosa + ' ', q));
-    d.append(st, el('span', 'badge liv', t.esito || ''), fonte(t.fonte));
+    d.append(st, el('span', 'badge liv', t.esito || ''), fonte(t.fonte), stella(t.fonte, { testo: t.cosa, prova: t.ragione, sezione: 'Storia dei tentativi' }));
     if (t.ragione) { const p = el('p', 'prova'); p.append(hl(t.ragione, q)); d.append(p); }
     ten.push(d);
   }
@@ -120,14 +194,14 @@ function corpo() {
   const bu = [];
   for (const b of r.buchi || []) {
     tot++;
-    if (!(passa('ver', b.verdetto) && passaFonti(b.fonti) && contiene(b, q))) continue;
+    if (!(passa('ver', b.verdetto) && passaFonti(b.fonti) && passaPref(b.fonti) && contiene(b, q))) continue;
     mostrati++;
     const d = el('div', 'buco'), st = el('strong'); st.append(hl(b.domanda + ' ', q));
     d.append(st, el('span', 'badge liv', b.verdetto));
     for (const [et, k] of [['Esiste già: ', 'verifica'], ['Disegno: ', 'disegno'], ['Falsificazione: ', 'falsificazione']]) {
       const p = el('p', 'prova', et); p.append(hl(b[k], q)); d.append(p);
     }
-    for (const f of b.fonti || []) d.append(fonte(f));
+    for (const f of b.fonti || []) d.append(fonte(f), stella(f, { testo: b.domanda, prova: b.verifica, sezione: 'Buchi residui' }));
     bu.push(d);
   }
   if (bu.length) { box.append(el('h3', null, 'Buchi residui')); bu.forEach((e) => box.append(e)); }
@@ -148,7 +222,7 @@ function barraFiltri(r) {
     if (!nomi.length) continue;
     const riga = el('div', 'gruppo'); riga.append(el('span', 'et', g.etichetta + ':'));
     for (const n of nomi) {
-      const c = el('button', 'chip', n + ' (' + conta[n] + ')');
+      const c = el('button', 'chip', g.id === 'pre' ? n : n + ' (' + conta[n] + ')');
       c.type = 'button'; c.setAttribute('aria-pressed', 'false');
       c.addEventListener('click', () => {
         const sel = FILTRI[g.id] || (FILTRI[g.id] = new Set());
@@ -225,7 +299,9 @@ function passaggi(r, q) {
 function menu(att) {
   const n = $('nav'); n.replaceChildren();
   const tutte = el('a', null, 'Tutte le ricerche'); tutte.href = '#';
-  n.append(tutte);
+  const pf = el('a', 'pref', '★ Preferiti (' + PREF.length + ')'); pf.href = '#preferiti';
+  if (att === '#preferiti') pf.classList.add('att');
+  n.append(tutte, pf);
   for (const c of DATI.indice.categorie) {
     const det = el('details'); det.open = true;
     const nc = DATI.ricerche.filter((r) => r.categoria === c.nome).length;
@@ -239,11 +315,61 @@ function menu(att) {
   }
 }
 
+// ---- Elenco dei preferiti ----
+function preferiti(q) {
+  const m = $('main'); m.replaceChildren();
+  m.append(el('h2', null, '★ Preferiti'));
+  m.append(el('p', 'meta', 'Gli studi che hai salvato restano solo in questo browser (su questo dispositivo). Se cancelli i dati del sito o usi una finestra privata, vengono persi.'));
+  if (!PREF_OK) m.append(el('p', 'vuoto', 'Questo browser non permette di salvare i preferiti: quelli aggiunti valgono solo finché la pagina resta aperta.'));
+  const lista = PREF.filter((p) => !q || [p.testo, p.prova, p.argomento, p.id, p.tipo, p.sezione].join('\n').toLowerCase().includes(q));
+  const barra = el('div', 'azioni');
+  barra.append(el('span', 'conta', lista.length + ' di ' + PREF.length + ' preferiti' + (q ? ' per «' + q + '»' : '')));
+  if (PREF.length) {
+    const sv = el('button', 'chip azzera', 'Svuota i preferiti'); sv.type = 'button';
+    sv.addEventListener('click', () => {
+      if (!confirm('Rimuovere tutti i ' + PREF.length + ' preferiti da questo browser?')) return;
+      PREF = []; scriviPref(); aggiornaConteggioPref(); vai();
+    });
+    barra.append(sv);
+  }
+  m.append(barra);
+  if (!PREF.length) { m.append(el('p', 'vuoto', 'Nessun preferito. Apri una ricerca e tocca ☆ accanto alla fonte di uno studio per salvarlo qui.')); return; }
+  if (!lista.length) { m.append(el('p', 'vuoto', 'Nessun preferito corrisponde alla ricerca.')); return; }
+  const gruppi = new Map();
+  for (const p of lista) { const k = p.ricerca || p.argomento || '—'; if (!gruppi.has(k)) gruppi.set(k, []); gruppi.get(k).push(p); }
+  for (const [, ps] of gruppi) {
+    m.append(el('h3', null, ps[0].argomento || 'Ricerca'));
+    for (const p of ps) {
+      const d = el('div', 'voce');
+      const f = { tipo: p.tipo, id: p.id, url: p.url, verificata: true };
+      const sp = el('span'); sp.append(hl(p.testo, q)); d.append(sp);
+      const b = el(linkSicuro(p.url) ? 'a' : 'span', 'badge ok');
+      b.textContent = (p.tipo ? p.tipo + ' ' : '') + p.id + (linkSicuro(p.url) ? ' ↗' : '');
+      if (linkSicuro(p.url)) { b.href = p.url; b.target = '_blank'; b.rel = 'noopener noreferrer'; b.title = 'Apri la fonte in una nuova scheda: ' + p.url; }
+      d.append(b);
+      if (p.sezione) d.append(el('span', 'badge liv', p.sezione));
+      if (p.prova) { const pr = el('p', 'prova', 'Prova: '); pr.append(hl(p.prova, q)); d.append(pr); }
+      const az = el('p', 'prova');
+      if (DATI.ricerche.some((r) => r.id === p.ricerca)) {
+        const ap = el('a', null, 'Apri nella ricerca'); ap.href = '#r/' + encodeURIComponent(p.ricerca);
+        ap.addEventListener('click', () => { $('cerca').value = p.id; });
+        az.append(ap, ' · ');
+      }
+      const rm = el('button', 'chip', '★ Rimuovi'); rm.type = 'button'; rm.setAttribute('aria-label', 'Rimuovi dai preferiti: ' + p.id);
+      rm.addEventListener('click', () => { togliPref(p.chiave); scriviPref(); aggiornaConteggioPref(); vai(); });
+      az.append(rm);
+      if (p.data) az.append(' · salvato il ' + new Date(p.data).toLocaleDateString('it-IT'));
+      d.append(az); m.append(d);
+    }
+  }
+}
+
 function vai() {
   // si divide l'hash grezzo e si decodifica ogni pezzo: un '/' nel nome resta nel nome
   const parti = location.hash.slice(1).split('/').map(dec), q = $('cerca').value.trim().toLowerCase();
   menu(location.hash);
-  $('cerca').placeholder = parti[0] === 'r' ? 'Cerca dentro questa ricerca…' : 'Cerca negli argomenti e nei testi…';
+  $('cerca').placeholder = parti[0] === 'r' ? 'Cerca dentro questa ricerca…' : parti[0] === 'preferiti' ? 'Cerca nei preferiti…' : 'Cerca negli argomenti e nei testi…';
+  if (parti[0] === 'preferiti') return preferiti(q);
   if (parti[0] === 'r') {
     const r = DATI.ricerche.find((x) => x.id === parti[1]);
     return r ? scheda(r) : elenco([], 'Ricerca non trovata');
@@ -262,6 +388,8 @@ function vai() {
 
 // 'no-cache' obbliga il browser a rivalidare l'archivio a ogni apertura: senza, le nuove schede
 // possono comparire con ritardo (GitHub Pages lo fa conservare in cache per circa 10 minuti).
+leggiPref();
+window.addEventListener('storage', (e) => { if (e.key === CHIAVE_PREF) { leggiPref(); aggiornaConteggioPref(); aggiornaStelle(); if (location.hash === '#preferiti') vai(); } });
 fetch('data/archivio.json', { cache: 'no-cache' })
   .then((r) => r.json())
   .then((d) => { DATI = d; vai(); })
