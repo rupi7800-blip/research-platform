@@ -41,26 +41,26 @@
       "affermazione_iniziale": {
         "testo": "Esistono metodi consolidati per indurre l'effetto placebo (suggestione verbale, condizionamento classico, apprendimento osservativo, placebo open-label, manipolazione dello stile del clinico), che lo inducono e lo modulano in modo affidabile e riproducibile.",
         "esito": "parziale",
-        "motivo": "I meccanismi sono reali ma gli effetti sono piccoli, quasi solo su esiti soggettivi, spesso in sani con dolore sperimentale e con molti risultati nulli o non replicati. Dettagli errati o non verificati nel testo: il condizionamento farmaco-inerte persistente nel dolore clinico non è documentato, l'osservazione non è provata per insonnia e nausea e sul prurito è risultata nulla, lo studio con gli attori è uno solo (n=122, p=0,040). «Affidabile e riproducibile» è smentita."
+        "motivo": "I meccanismi sono reali ma gli effetti sono medi in laboratorio e piccoli nella clinica, quasi solo su esiti soggettivi, spesso in sani con dolore sperimentale e con molti risultati nulli o non replicati. Dettagli errati o non verificati nel testo: il condizionamento farmaco-inerte persistente nel dolore clinico non è documentato, l'osservazione non è provata per insonnia e nausea e sul prurito è risultata nulla, lo studio con gli attori è uno solo (n=122, p=0,040). «Affidabile e riproducibile» è smentita."
       },
-      "sommario": "Il testo descrive tre meccanismi (suggestione, condizionamento, osservazione), il placebo dichiarato e lo stile del clinico come metodi «consolidati» che inducono l'effetto placebo «in modo affidabile e riproducibile». I meccanismi esistono e sono documentati, ma gli effetti sono piccoli, si misurano quasi solo su esiti riferiti dal paziente (non su esiti oggettivi) e spesso in volontari sani con dolore sperimentale. Alcune affermazioni non reggono come scritte: il condizionamento farmaco-inerte non è documentato come effetto persistente nel dolore clinico; l'osservazione su prurito è risultata nulla e su insonnia e nausea umana non ci sono studi; lo studio con gli attori è uno solo, non replicato, con effetto concentrato in sottogruppi definiti dopo l'esito. «Affidabile e riproducibile» è smentita in forma generale.",
+      "sommario": "Il testo descrive tre meccanismi (suggestione, condizionamento, osservazione), il placebo dichiarato e lo stile del clinico come metodi «consolidati» che inducono l'effetto placebo «in modo affidabile e riproducibile». I meccanismi esistono e sono documentati, ma gli effetti sono medi in laboratorio e piccoli nei confronti clinici con nessun trattamento, si misurano quasi solo su esiti riferiti dal paziente (non su esiti oggettivi) e spesso in volontari sani con dolore sperimentale. Alcune affermazioni non reggono come scritte: il condizionamento farmaco-inerte non è documentato come effetto persistente nel dolore clinico; l'osservazione su prurito è risultata nulla e su insonnia e nausea umana non ci sono studi; lo studio con gli attori è uno solo, non replicato, con effetto concentrato in sottogruppi definiti dopo l'esito. «Affidabile e riproducibile» è smentita in forma generale.",
       "sezioni": [
         {
           "titolo": "Le affermazioni del testo, una per una",
           "voci": [
             {
-              "testo": "Suggestione verbale: dire che un trattamento inerte avrà un effetto produce un effetto, ma piccolo e soprattutto sul dolore riferito dal paziente. Verdetto: parzialmente confermata.",
-              "livello": "documentato",
+              "testo": "Suggestione verbale: produce un effetto sul dolore riferito dal paziente, medio-grande nel dolore sperimentale e acuto e piccolo nel dolore cronico; il confronto non isola la suggestione, perché il controllo è nessun trattamento e non una suggestione neutra. Verdetto: parzialmente confermata.",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "26945235",
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/26945235/"
               },
-              "prova": "Meta-analisi di Peerdeman 2016: effetto complessivo g=0,61 e verbale g=0,75, ma piccolo nel dolore cronico. Altre fonti nelle sezioni: PMID 20091554, 11372012."
+              "prova": "Meta-analisi di Peerdeman 2016: effetto complessivo g=0,61 e verbale g=0,75, piccolo nel dolore cronico. Altre fonti: PMID 20091554, 11372012."
             },
             {
-              "testo": "Condizionamento classico: la sostituzione di un analgesico vero con un inerte mantiene la risposta analgesica. Verdetto: parzialmente confermata (documentato in sessione singola o su pochi giorni, non come effetto persistente nel dolore clinico).",
+              "testo": "Condizionamento classico: la sostituzione di un analgesico vero con un inerte mantiene la risposta analgesica. Verdetto: parzialmente confermata (documentato in esperimenti sul dolore sperimentale; per il dolore clinico un solo RCT crociato piccolo; nessun RCT con follow-up e controllo che mostri analgesia persistente).",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -68,10 +68,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/9870976/"
               },
-              "prova": "Amanzio e Benedetti 1999: esperimenti in sessione singola con ketorolac o morfina nel dolore sperimentale. Per il dolore clinico esiste un RCT crociato piccolo con sostituzione della morfina con placebo (PMID 15773875, n=10, effetti qualitativi); nessun RCT con follow-up e gruppo di controllo che mostri analgesia persistente."
+              "prova": "Amanzio e Benedetti 1999 (PMID 9870976): ketorolac o morfina nel dolore sperimentale; la durata non è nell'abstract. Persistenza di 4-7 giorni solo in sani (PMID 16701952). Dolore cronico: PMID 15773875 (n=10, effetti qualitativi, studio più sull'astinenza)."
             },
             {
-              "testo": "Condizionamento implicito: l'analgesia condizionata può comparire senza piena consapevolezza. Verdetto: parzialmente confermata (due studi dello stesso gruppo, sessione singola, senza replica indipendente diretta).",
+              "testo": "Condizionamento implicito: l'analgesia condizionata può comparire con condizionamento nascosto, senza suggestione verbale; la consapevolezza non è misurata negli abstract. Verdetto: parzialmente confermata (due studi dello stesso gruppo, sessione singola, senza replica indipendente diretta; Benedetti 2003, PMID 12764120, mostra che sul dolore le aspettative verbali modificano il condizionamento, a differenza degli ormoni).",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -79,22 +79,22 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/28750001/"
               },
-              "prova": "Studio n=42; l'altro è PMID 29016984, n=90."
+              "prova": "Studio n=42 (PMID 28750001); l'altro è PMID 29016984, n=90."
             },
             {
-              "testo": "Apprendimento osservativo: vedere un altro trarre beneficio basta a indurre l'effetto placebo. Verdetto: parzialmente confermata (meta-analisi positiva sul dolore sperimentale in sani, ma RCT nulli; su prurito l'osservazione è risultata nulla, su insonnia e nausea umana non ci sono studi).",
-              "livello": "documentato",
+              "testo": "Apprendimento osservativo: vedere un altro trarre beneficio basta a indurre l'effetto placebo. Verdetto: parzialmente confermata (meta-analisi positiva sul dolore sperimentale in sani; repliche indipendenti positive; un RCT nullo sul dolore; l'osservazione non aggiunge nulla al placebo dichiarato; su prurito un solo RCT di nocebo con osservazione senza effetto; per insonnia e nausea umana nessuno studio trovato, ricerca non esaustiva).",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "37326688",
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/37326688/"
               },
-              "prova": "Meta-analisi 2023: 17 studi, n=764, SMD 0,44 sul dolore. Prurito: PMID 33320279 (n=58, osservazione senza effetto). Nulli: PMID 40796074, 38227574."
+              "prova": "Meta-analisi 2023 (PMID 37326688): 17 studi, n=764, SMD 0,44 sul dolore. Repliche: 27362552, 34633464. Nullo: 40796074. In 38227574 l'effetto compare in tutti i bracci e l'osservazione non aggiunge nulla. Prurito: 33320279 (n=58)."
             },
             {
               "testo": "Placebo open-label: funziona anche senza inganno. Verdetto: parzialmente confermata (effetti su esiti soggettivi con prove di qualità bassa; non separato da attenzione e rituale).",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "21203519",
@@ -115,15 +115,15 @@
               "prova": "Czerniak 2016: 122 sani, cold pressor, crema placebo, stile B contro A F=4,30, p=0,040, eta2=0,035; interazione con i responder p=0,024, circa +60% nei responder."
             },
             {
-              "testo": "Le tecniche inducono e modulano la risposta placebo «in modo affidabile e riproducibile». Verdetto: smentita in questa forma generale: gli effetti sono piccoli, si vedono quasi solo su esiti soggettivi, variano molto da persona a persona e non sono prevedibili.",
-              "livello": "documentato",
+              "testo": "Le tecniche inducono e modulano la risposta placebo «in modo affidabile e riproducibile». Verdetto: smentita in questa forma generale: gli effetti sono medi in laboratorio e piccoli nei confronti clinici con nessun trattamento, quasi assenti sugli esiti oggettivi, poco prevedibili (stabilità moderata nello stesso paradigma, nessuna coerenza tra paradigmi). Nota: i trial di Hróbjartsson misurano il placebo clinico, non le tecniche di induzione deliberate.",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "11372012",
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/11372012/"
               },
-              "prova": "Hróbjartsson e Gøtzsche 2001: su 130 trial, esiti binari RR 0,95 (non significativo), continui SMD -0,28, soggettivi -0,36, oggettivi non significativi. Altre fonti: 20091554, 30073258, 23935833."
+              "prova": "Hróbjartsson e Gøtzsche 2001 (PMID 11372012): su 130 trial, esiti binari RR 0,95 (non significativo), continui SMD -0,28, soggettivi -0,36, oggettivi non significativi. Stabilità tra sessioni R2=0,55 (PMID 19692178); nessuna associazione tra pillola placebo e condizionamento (PMID 23935833). Altre fonti: 20091554, 30073258."
             }
           ]
         },
@@ -132,7 +132,7 @@
           "voci": [
             {
               "testo": "meta-analisi: pazienti in popolazioni cliniche (dolore sperimentale, acuto procedurale, cronico); 27 studi quantitativi su 30 inclusi; n non riportato; confronto con nessun trattamento o trattamento di controllo; interventi di suggestione verbale, condizionamento (sempre associato a suggestione), immaginazione; esito: dolore (sollievo); misura soggettiva (scale di dolore). Risultato: g di Hedges complessivo 0.61 (I2=73%); suggestione verbale g=0.75 (k=18); condizionamento g=0.65 (k=3); immaginazione g=0.27 (k=6); effetti medio-grandi su dolore sperimentale e acuto procedurale, piccoli sul dolore cronico. Numero di partecipanti non nell'abstract. (2016). Limite: controlli misti (nessun trattamento o trattamento di controllo, non suggestione neutra); eterogeneità alta; esiti soggettivi; effetto ridotto nel cronico",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "26945235",
@@ -143,7 +143,7 @@
             },
             {
               "testo": "meta-analisi: partecipanti negli studi di neuroimaging con placebo (presumibilmente sani; non esplicito nell'abstract); n 409; meta-analisi di dati individuali di 16 studi entro-soggetto; confronto suggestione verbale da sola vs suggestione combinata con condizionamento; esito: attività cerebrale durante il dolore e analgesia (misura oggettiva di neuroimaging) e pattern NPS. Risultato: non nell'abstract (nessun valore numerico di differenza). Il condizionamento aggiunto alla suggestione produce maggiore analgesia, mediata da aumento di vmPFC e caudato dorsale (2026). Limite: meccanismi neurali; l'analgesia misurata con esito soggettivo resta non quantificata nell'abstract; pubblicazione del 2026, non replicata",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "42469238",
@@ -154,7 +154,7 @@
             },
             {
               "testo": "meta-analisi: pazienti con varie condizioni (IBS, depressione, rinite allergica, lombalgia, ADHD); n 260; open-label placebo vs nessun trattamento (5 RCT); esito: esiti clinici soggettivi nelle diverse condizioni. Risultato: SMD 0.88 (IC 95% 0.62-1.14), p<0.00001, I2=1% (2017). Limite: solo 5 trial; rischio di bias moderato; assenza di blinding; messaggi positivi inclusi insieme al placebo aperto; gli autori stessi avvertono di cautela",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "28452193",
@@ -165,7 +165,7 @@
             },
             {
               "testo": "meta-analisi: pazienti con dolore muscoloscheletrico cronico (lombalgia 5 studi, ginocchio 2); n 703; OLP (solo o add-on) vs trattamento usuale o nessun trattamento, 7 RCT; esito: dolore (SMD) e funzione fisica autoriferita (SMD); test di funzione fisica oggettivi. Risultato: dolore SMD 0.46 (IC 95% 0.28-0.63); funzione autoriferita SMD 0.40 (0.19-0.60); test oggettivi di funzione nessun effetto (moderata evidenza) (2025). Limite: tutti gli studi a rischio alto per PROM (consapevolezza del trattamento); effetti solo soggettivi; bassa evidenza; l'autore stesso dice che il valore clinico non è stabilito",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "40617928",
@@ -176,7 +176,7 @@
             },
             {
               "testo": "meta-analisi: pazienti con lombalgia cronica; n 332; OLP (171 pazienti) vs controlli (161), 4 articoli; esito: dolore su scala numerica (variazione dal basale). Risultato: differenza media -0.62 (IC 95% -1.09 a -0.14), p=0.01, I2=31%; certezza GRADE molto bassa (2025). Limite: solo 4 articoli; effetto piccolo; certezza molto bassa per limiti metodologici; effetto maggiore con periodi brevi",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "39962721",
@@ -187,7 +187,7 @@
             },
             {
               "testo": "revisione narrativa: sani e pazienti (studi sperimentali e clinici); n non riportato; revisione di 7 studi fattoriali che manipolano sia il farmaco attivo sia le istruzioni sul trattamento; esito: additività tra effetto del farmaco e effetto placebo sul dolore. Risultato: 4 studi contro l'additività, 3 compatibili con l'additività (non numerico nell'abstract) (2018). Limite: revisione narrativa; solo 7 studi, dati misti; l'ipotesi di additività alla base dei RCT è spesso non verificata",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "30146056",
@@ -198,7 +198,7 @@
             },
             {
               "testo": "meta-analisi: pazienti sottoposti a estrazione del terzo molare; n non riportato; 50 RCT con braccio placebo e braccio farmaco attivo; nessun braccio di nessun trattamento; esito: eventi avversi (prevalenza) e drop-out per effetti del farmaco. Risultato: eventi avversi nel placebo 22.8% vs 20.6% nel farmaco attivo; differenza di rischio non significativa; drop-out 0.24% vs 0.08% (2023). Limite: il nocebo è inferito, non misurato (manca il braccio di nessun trattamento); esito di sicurezza, non di sollievo dal dolore",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "36648379",
@@ -209,17 +209,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Nessun trial trovato in PubMed che confronti la suggestione verbale con una suggestione neutra nel dolore (il controllo richiesto per isolare la suggestione). — la ricerca per titolo/abstract con 'verbal suggestion placebo analgesia' e 'no-treatment' non ha prodotto risultati utili; la ricerca è un campione, non un'esaustiva",
-              "livello": "ipotesi",
-              "fonte": {
-                "tipo": "altro",
-                "id": "",
-                "verificata": false
-              },
-              "prova": "Non riletto in questo giro: resta non verificato."
-            },
-            {
-              "testo": "Limite o assenza di dati: Studio sugli attori che interpretano stile standard vs attento/suggestivo del clinico. — nessun riscontro su PubMed con le ricerche provate; non verificabile in questo giro",
-              "livello": "ipotesi",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "altro",
                 "id": "",
@@ -229,7 +219,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Trial in cui l'open-label placebo non produce effetto sul dolore (risultati nulli) — trovato un solo trial nullo in lombalgia (Ikemoto 2020); la ricerca per 'open-label placebo' è risultata in 96 record (solo i primi 10 letti), quindi i nulli non sono stati cercati in modo esaustivo",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "33425079",
@@ -240,7 +230,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Quota di RCT sul dolore neuropatico che riportano una verifica del cieco (blinding assessment) — solo 36 su 288 (12.5%) riportano la verifica; l'aspettativa del paziente resta non controllata nella maggior parte dei trial. Indica un limite generale per tutti gli studi di questo gruppo",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "42751722",
@@ -251,7 +241,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Il PMID 28742263 restituito dalla ricerca 'placebo verbal suggestion pain meta-analysis' è una revisione Cochrane sui modulatori del progesterone nell'endometriosi, non pertinente. — errore di recupero della ricerca: escluso dopo lettura dell'abstract; non usato come fonte",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "28742263",
@@ -262,7 +252,7 @@
             },
             {
               "testo": "Limite o assenza di dati: ClinicalTrials.gov: la ricerca per query.term non ha restituito record pertinenti; ricerche per titolo (query.titles) hanno dato risultati migliori — limite dello strumento di ricerca; solo i record elencati sopra sono stati letti",
-              "livello": "ipotesi",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "NCT",
                 "id": "NCT00937196",
@@ -278,7 +268,7 @@
           "voci": [
             {
               "testo": "meta-analisi: sani; dolore cutaneo e prurito sperimentali (non pazienti); n non riportato; meta-analisi di 68 studi con condizionamento + suggestione verbale, 39 con suggestione sola, 7 su prurito; controlli: stimoli calibrati placebo vs controllo (non un gruppo senza trattamento); esito: dolore e prurito soggettivi (intensità riportata). Risultato: dolore: condizionamento+verbale g=0.59 (k=68); verbale sola g=0.38 (k=39); prurito verbale sola g=0.14 (k=7); nell'abstract non ci sono IC (2023). Limite: effetti soggettivi in esperimenti su sani; la combinazione condizionamento+suggestione non separa il condizionamento puro; effetto piccolo sul prurito",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "36718994",
@@ -289,7 +279,7 @@
             },
             {
               "testo": "meta-analisi: pazienti con dolore sperimentale, procedurale acuto o cronico; n non riportato; confronto con nessun trattamento o controllo; 27 studi quantitativi su 30; esito: sollievo dal dolore riportato dal paziente (soggettivo). Risultato: effetto complessivo g=0.61 (I2=73%); verbale g=0.75 (k=18); condizionamento g=0.65 (k=3, sempre con suggestione); immaginazione g=0.27 (k=6) (2016). Limite: nel clinico il condizionamento è studiato in soli 3 studi e non è mai da solo; la suggestione verbale è altrettanto forte o più forte; l'effetto cronico è piccolo",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "26945235",
@@ -300,7 +290,7 @@
             },
             {
               "testo": "altro (studio clinico su pazienti PD, sequenza placebo prima vs dopo apomorfina): pazienti con Parkinson; n non riportato; placebo somministrato la prima volta vs placebo dopo apomorfina (preacondizionamento farmacologico); esito: bradicinesia misurata con analizzatore di movimento (oggettivo). Risultato: nessuna risposta placebo alla prima somministrazione; risposta sostanziale dopo apomorfina; numeri non nell'abstract (2017). Limite: il preacondizionamento è con farmaco attivo, non sostituzione; è un effetto di esposizione precedente, non dimostra il condizionamento in senso stretto; n non nell'abstract",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "28895186",
@@ -311,7 +301,7 @@
             },
             {
               "testo": "revisione narrativa: pazienti con Parkinson (rassegna); n non riportato; rassegna di studi clinici e di neuroimaging sul placebo nel PD; esito: motricità; PET dopaminergica e fMRI. Risultato: fattori predittivi della risposta placebo: aspettativa, fluttuazioni motorie, UPDRS basale; PET: dopamina nello striato dorsale e ventrale; la preacondizione con apomorfina aumenta la risposta placebo; 'compare anche in pazienti de novo' non è nell'abstract (2020). Limite: revisione narrativa (Lou 2020); l'abstract non dice che l'autore attribuisca il PD più a meccanismi cognitivi che al condizionamento, nè non fornisce numeri: attribuzione non verificata",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "32563288",
@@ -322,7 +312,7 @@
             },
             {
               "testo": "revisione narrativa: sani e pazienti (rassegna, solo dolore); n non riportato; rassegna; studi con condizionamento nascosto e stimoli subliminali; esito: analgesia e iperalgesia nocebo soggettive. Risultato: argomenta che il condizionamento sia un meccanismo distinto dall'aspettativa; le prove sono limitate al dolore; nessun numero (2019). Limite: revisione di parte (propone la tesi); prove limitate al dolore; non rispondono a durata o al paradigma farmaco-inerte",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "31293460",
@@ -332,38 +322,41 @@
               "prova": "Rilettura indipendente sull'abstract o sul registro: PubMed riletto (Babel 2019, autore unico, 2019). Coerenti: argomenta che il condizionamento è un meccanismo distinto dall'aspettativa, con condizionamento nascosto e subliminale; l'evidenza è limitata al dolore. Il giudizio 'revisione di parte' non è dichiarato nell'abstract, ma è una lettura ragionevole. DOI 10.3389/fpsyt.2019.00449."
             },
             {
-              "testo": "Limite o assenza di dati: Studio originale di Colloca e Benedetti sull'analgesia da condizionamento classico (2005) — non trovato in PubMed con le query dedicate; fonte non reperita",
-              "livello": "ipotesi",
+              "testo": "Studio originale di Colloca e Benedetti sul condizionamento: ritrovato dal giro 3 (Pain 2006, non 2005; PMID 16701952): adulti sani, condizionamento con riduzione nascosta dello stimolo; chi aveva avuto un analgesico inefficace 4-7 giorni prima mostrava risposte placebo ridotte; n non nell'abstract.",
+              "livello": "sperimentale",
               "fonte": {
-                "tipo": "altro",
-                "id": "",
-                "verificata": false
+                "tipo": "PMID",
+                "id": "16701952",
+                "verificata": false,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/16701952/"
               },
-              "prova": "Non riletto in questo giro: resta non verificato."
+              "prova": "Controllo indipendente del giro 3 su abstract PubMed o registro; non passata dalla rilettura del giro 2: resta non verificata."
             },
             {
-              "testo": "Limite o assenza di dati: Ricerca di studi analgesici umani con sostituzione di un analgesico vero con un inerte (es. ketorolac) — nessun record PubMed; query con ketorolac, sostituzione e giorni: zero risultati",
-              "livello": "ipotesi",
+              "testo": "Sostituzione di un analgesico vero con un inerte nel dolore umano: nessun RCT di condizionamento con follow-up trovato; il giro 3 ha trovato un RCT crociato in doppio cieco in dolore cronico non oncologico (PMID 15773875, n=10, morfina sostituita con placebo per periodi di 60 ore; effetti qualitativi nell'abstract), che riguarda più l'astinenza che il condizionamento. I trial con ketorolac trovati sono co-interventi attivi contro salina.",
+              "livello": "sperimentale",
               "fonte": {
-                "tipo": "altro",
-                "id": "",
-                "verificata": false
+                "tipo": "PMID",
+                "id": "15773875",
+                "verificata": false,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/15773875/"
               },
-              "prova": "Non riletto in questo giro: resta non verificato."
+              "prova": "Controllo indipendente del giro 3 su abstract PubMed o registro; non passata dalla rilettura del giro 2: resta non verificata."
             },
             {
-              "testo": "Limite o assenza di dati: Studi PET primari sul rilascio di dopamina da condizionamento o placebo nel Parkinson (oltre le revisioni) — la ricerca non ha restituito articoli primari con il condizionamento come variabile; solo revisioni e studi sul caffeina/aspettativa",
-              "livello": "ipotesi",
+              "testo": "Studi PET primari sul placebo nel Parkinson: esistono (PMID 11498597, 20679593, 16545582, 12429397); nessuno manipola il condizionamento come variabile; in 16545582 il placebo è una rTMS sham.",
+              "livello": "sperimentale",
               "fonte": {
-                "tipo": "altro",
-                "id": "",
-                "verificata": false
+                "tipo": "PMID",
+                "id": "11498597",
+                "verificata": false,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/11498597/"
               },
-              "prova": "Non riletto in questo giro: resta non verificato."
+              "prova": "Controllo indipendente del giro 3 su abstract PubMed o registro; non passata dalla rilettura del giro 2: resta non verificata."
             },
             {
               "testo": "Limite o assenza di dati: Studio di Naltrexone sul condizionamento del dolore: effetto del condizionamento in assenza di placebo farmacologico — il condizionamento avviene (effetti significativi), ma la naltrexone non lo modifica; il paradigma non è un placebo farmacologico, è un condizionamento a stimolo del dolore",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "32538267",
@@ -374,7 +367,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Aspettativa da istruzioni (caffeina placebo) induce dopamina nel talamo, senza condizionamento — dimostra un meccanismo di aspettativa nella dopamina, non di condizionamento; n=8",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "15090062",
@@ -385,7 +378,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Nei topi condizionati con CsA si osserva immunosoppressione senza avversione al gusto — dissocia l'effetto immunitario dal comportamento; limita l'idea che l'immunità condizionata sia un riflesso del comportamento condizionato",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "16631347",
@@ -396,7 +389,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Commento critico a Voudouris 1990 sul ruolo del condizionamento nel placebo — solo il titolo riletto; abstract non disponibile; contenuto della critica NON verificato",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "8233540",
@@ -407,7 +400,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Studi registrati su condizionamento a placebo aperto (open-label) post-operatorio e per oppioidi, con confronto con trattamento usuale — registro letto (API v2): NCT04574388 open-label placebo post spinal fusion, COMPLETED, n=51, nessun risultato pubblicato, outcome primari: uso di oppioidi al bisogno e dolore acuto; NCT05351333 open-label placebo condizionato in riabilitazione intensiva, ACTIVE_NOT_RECRUITING, 66 iscritti, nessun risultato pubblicato, outcome primario: MEDC. Entrambi confrontano con trattamento usuale; non sono sostituzione di farmaco attivo con inerte",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "NCT",
                 "id": "NCT04574388",
@@ -418,7 +411,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Registro ClinicalTrials.gov: nessuno studio interventistico su sostituzione di farmaco attivo con inerte per dolore o per immunosoppressione condizionata — le ricerche per condizionamento placebo/analgesia e ciclosporina/immunosoppressione hanno restituito studi di altre patologie (trapianto, GVHD) non pertinenti; nessuno verificato nel dettaglio",
-              "livello": "ipotesi",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "altro",
                 "id": "",
@@ -428,7 +421,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Condizionamento e nocebo di dolore e prurito (meta-analisi 2023 e studio preliminare 2020 sul nocebo) — tangenziali al tema placebo; il nocebo è un effetto diverso; non inseriti negli elementi",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "36961347",
@@ -436,6 +429,17 @@
                 "url": "https://pubmed.ncbi.nlm.nih.gov/36961347/"
               },
               "prova": "Rilettura indipendente: PubMed riletti entrambi. 36961347 (Thomaidou 2023, Psychosom Med): meta-analisi di 37 studi sul nocebo in sani, tema nocebo e non placebo: esclusione corretta. 31165888 (Bajcar 2020, Pain Med): studio preliminare sul nocebo, N=99: anno e 'preliminary study' coerenti. DOI 10.1097/PSY.0000000000001194; 10.1093/pm/pnz123."
+            },
+            {
+              "testo": "Condizionamento immunitario nell'uomo con controllo: PMID 12468450 (Goebel 2002, volontari sani, doppio cieco, IL-2 e IFN-gamma soppressi), 23185342 (Albring 2012, gruppi di controllo) e 24699032 (Albring 2014, estinzione); lo studio sui trapiantati (29610294) resta pre/post senza controllo.",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "12468450",
+                "verificata": false,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/12468450/"
+              },
+              "prova": "Controllo indipendente del giro 3 su abstract PubMed o registro; non passata dalla rilettura del giro 2: resta non verificata."
             }
           ]
         },
@@ -444,7 +448,7 @@
           "voci": [
             {
               "testo": "meta-analisi: sani (nessun paziente nei 17 studi della meta-analisi, per quanto riportato nell'abstract); n 764; meta-analisi di 17 studi (18 esperimenti) su placebo/nocebo indotti per osservazione; confronto tra cue associato a dolore basso vs alto durante l'osservazione (controllo interno, non un gruppo senza trattamento); esito: dolore riportato (soggettivo) e aspettativa di dolore (soggettivo). Risultato: dolore: SMD 0.44 (IC 95% 0.21-0.68; p<0.01); aspettativa: SMD 1.11 (IC 0.49-2.04; p<0.01); tipo di osservazione (dal vivo vs video) modula l'effetto (p<0.01); empatia concernente r=0.14 (IC 0.01-0.27; p=0.03) (2023). Limite: sani; effetto piccolo-medio; abstract non riporta confronto diretto con condizionamento o suggestione verbale, né bias di pubblicazione né eterogeneità",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "37326688",
@@ -455,7 +459,7 @@
             },
             {
               "testo": "altro: ratti Sprague-Dawley maschi con emicrania indotta da nitroglicerina (modello animale, non umano); n non riportato; osservazione di un modello che riceve salina (placebo) o LiCl (inducente nausea) dopo sollievo del mal di testa; confronto con condizionamento pavloviano; esito: risposta di nausea nel modello animale (comportamentale). Risultato: entrambe le strategie inducono risposte di nausea nocebo; il condizionamento ha effetto maggiore; la combinazione aumenta ulteriormente; n non nell'abstract (2024). Limite: solo animale; prova di concetto, non dati su nausea umana; nausea nel modello indotta da LiCl, quindi modello di nocebo più che di placebo",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "37545429",
@@ -466,7 +470,7 @@
             },
             {
               "testo": "altro: revisione di studi su sani e, in un caso, pazienti con dolore cronico; n non riportato; revisione di 12 studi selezionati con criteri di inclusione ed esclusione (tipo di revisione non chiaro dall'abstract); esito: dolore e aspettativa (non definiti in dettaglio nell'abstract). Risultato: dichiarato: effetti di osservazione dal vivo, video e foto simili; effetti da osservazione e condizionamento di grandezza simile; un solo studio in pazienti con dolore cronico (studio non identificato nell'abstract) (2022). Limite: base piccola (12 studi) e di fatto poche popolazioni; autori dichiarano che non permette affermazioni universali; sul paziente solo uno studio",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "35419736",
@@ -477,7 +481,7 @@
             },
             {
               "testo": "revisione narrativa: non applicabile (revisione); n non riportato; revisione dei meccanismi comportamentali e neurali dell'osservazione nell'effetto placebo; esito: non applicabile. Risultato: dichiarato: l'osservazione del beneficio in un'altra persona produce effetti di ampiezza simile a quelli da esperienza diretta di analgesia; abstract senza numeri (2024). Limite: revisione di un gruppo di ricerca che sviluppa il paradigma (possibile conflitto di prospettiva); nessun dato originale",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "38743108",
@@ -488,7 +492,7 @@
             },
             {
               "testo": "revisione narrativa: non applicabile (revisione critica con modello teorico); n non riportato; revisione critica della letteratura su apprendimento sociale e placebo nel dolore, con modello riveduto; esito: non applicabile. Risultato: nessun numero nell'abstract; propone un modello in cui l'empatia disposizionale e le caratteristiche del modello modulano l'effetto (2024). Limite: modello teorico, non verifica empirica; gli stessi autori del modello originale",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "38825051",
@@ -499,7 +503,7 @@
             },
             {
               "testo": "revisione narrativa: non applicabile (capitolo di manuale); n non riportato; capitolo di manuale sull'apprendimento osservativo in placebo e nocebo, con modelli comportamentali, simbolici e verbali; esito: non applicabile. Risultato: dichiara efficacia dell'apprendimento osservativo su vari sintomi e condizioni incluso il dolore, senza elencare nell'abstract i risultati per prurito, insonnia o nausea (2025). Limite: capitolo di manuale, non verifica; nell'abstract nessuna indicazione per prurito o insonnia",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "41161970",
@@ -509,18 +513,19 @@
               "prova": "Rilettura indipendente sull'abstract o sul registro: Riletto PubMed: capitolo di manuale (Handb Clin Neurol, vol 213, 2025; PubType Review). Abstract: efficacia su vari sintomi e condizioni incluso il dolore; nessun risultato elencato per prurito, insonnia o nausea (confermato). Coerente."
             },
             {
-              "testo": "Limite o assenza di dati: Studi sul prurito indotto per osservazione (placebo o nocebo) in sani o pazienti — Due ricerche PubMed dedicate (osservazione+prurito; osservazione+prurito+istamina) hanno restituito 0 risultati o risultati non pertinenti. Nessun record letto.",
-              "livello": "ipotesi",
+              "testo": "Studi sul prurito per osservazione: il giro 3 ha trovato uno studio umano di nocebo (PMID 33320279, n=58 donne sane, prurito da cowhage): il condizionamento classico induce nocebo, l'osservazione no; revisione 38699574. Nessuno studio sul beneficio placebo osservativo per il prurito.",
+              "livello": "sperimentale",
               "fonte": {
-                "tipo": "altro",
-                "id": "",
-                "verificata": false
+                "tipo": "PMID",
+                "id": "33320279",
+                "verificata": false,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/33320279/"
               },
-              "prova": "Non riletto in questo giro: resta non verificato."
+              "prova": "Controllo indipendente del giro 3 su abstract PubMed o registro; non passata dalla rilettura del giro 2: resta non verificata."
             },
             {
               "testo": "Limite o assenza di dati: Studi su insonnia indotta o modulata per osservazione sociale — Ricerca PubMed su sonno+osservazione+placebo e insonnia+social+osservazione: nessun record pertinente tra quelli restituiti.",
-              "livello": "ipotesi",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "altro",
                 "id": "",
@@ -530,7 +535,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Studi umani sulla nausea indotta per osservazione — Solo ricerca PubMed su placebo+nausea+osservazione con un unico risultato, che è uno studio sul ratto. Nessun RCT umano trovato.",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "37545429",
@@ -541,7 +546,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Studio in pazienti con dolore cronico con apprendimento osservativo — La revisione 35419736 dichiara che esiste un solo studio in pazienti con dolore cronico, ma non lo identifica nell'abstract. Non trovato.",
-              "livello": "ipotesi",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "altro",
                 "id": "",
@@ -550,18 +555,19 @@
               "prova": "Non riletto in questo giro: resta non verificato."
             },
             {
-              "testo": "Limite o assenza di dati: Replica diretta del disegno originale del 2009 (osservazione vs condizionamento vs verbale) — Nessun RCT letto replica esattamente i tre bracci del 2009. Gli RCT più recenti usano disegni diversi (combinazioni, nocebo, sintomi).",
-              "livello": "ipotesi",
+              "testo": "Repliche del paradigma osservativo del 2009: il giro 3 ha trovato PMID 27362552 (Swider e Babel 2016, replica ed estensione con gruppi indipendenti), 34633464 (Bieniek e Babel 2022, RCT) e 23725779 (replica parziale con esito nocebo); gli autori dei lavori più numerosi si sovrappongono.",
+              "livello": "sperimentale",
               "fonte": {
-                "tipo": "altro",
-                "id": "",
-                "verificata": false
+                "tipo": "PMID",
+                "id": "27362552",
+                "verificata": false,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/27362552/"
               },
-              "prova": "Non riletto in questo giro: resta non verificato."
+              "prova": "Controllo indipendente del giro 3 su abstract PubMed o registro; non passata dalla rilettura del giro 2: resta non verificata."
             },
             {
               "testo": "Limite o assenza di dati: Grandezze numeriche dell'osservazione rispetto a condizionamento e suggestione verbale — Negli abstract di 19278785, 37468025, 34633464 e 38227574 non ci sono numeri di confronto tra metodi. La meta-analisi 37326688 non riporta nell'abstract un confronto diretto tra tipi di apprendimento. Non ricavato da fonti lette.",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "19278785",
@@ -572,7 +578,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Revisione per 'vicarious placebo' — La query PubMed ha restituito 15 PMID, ma nessuna fonte è stata riletta perché non risultavano pertinenti dai titoli. Non sono citati come prova.",
-              "livello": "ipotesi",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "altro",
                 "id": "",
@@ -582,7 +588,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Studi registrati su ClinicalTrials.gov sull'apprendimento osservativo o modeling sociale del placebo — Query su observational learning placebo, observational learning pain, social observation placebo, social modeling nocebo (nessun risultato), vicarious placebo: i record restituiti erano non pertinenti (oncologia, cardiologia, autismo, altro). Nessun NCT pertinente letto; non citato.",
-              "livello": "ipotesi",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "altro",
                 "id": "",
@@ -592,7 +598,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Bias di pubblicazione e eterogeneità della meta-analisi — Non riportati nell'abstract di 37326688; il testo completo non è stato letto.",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "37326688",
@@ -608,7 +614,7 @@
           "voci": [
             {
               "testo": "meta-analisi: pazienti: IBS, depressione, rinite, dolore lombare, ADHD (5 RCT); n 260; RCT OLP vs nessun trattamento; esclusi non randomizzati e studi non clinici; esito: misure cliniche soggettive dei singoli trial (sintesi standardizzata). Risultato: SMD 0.88 (IC 95% 0.62-1.14), P<0.00001, I2=1% (2017). Limite: Solo 5 trial e 260 partecipanti; rischio di distorsione moderato; gli autori segnalano che i messaggi positivi erano inclusi insieme al placebo e che manca la cecità",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "28452193",
@@ -619,7 +625,7 @@
             },
             {
               "testo": "meta-analisi: pazienti: dolore lombare, fatica da cancro, ADHD, rinite, depressione maggiore, IBS, vampate menopausali (11 RCT eleggibili su 13 inclusi); n non riportato; RCT OLP vs nessun trattamento; esito: misure soggettive e miste dei trial. Risultato: SMD 0.72 (IC 95% 0.39-1.05), p<0.0001, I2=76%; n totale non nell'abstract (2021). Limite: Eterogeneità alta (I2=76%); rischio di distorsione moderato in tutti; gli autori: 'la ricerca è ancora agli inizi'; ruolo di aspettative e istruzioni non risolto",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "33594150",
@@ -630,7 +636,7 @@
             },
             {
               "testo": "meta-analisi: sani (studi sperimentali su campioni non clinici: benessere, dolore, stress, guarigione ferita, tristezza, prurito, ansia da test); n 1201; studi sperimentali con OLP vs controllo (nessun trattamento o simili); 17 studi nella meta-analisi; esito: separati: esiti auto-riferiti vs oggettivi. Risultato: auto-riferiti SMD 0.43 (IC 0.28-0.58), k=13, I2=7.2%; oggettivi SMD -0.02 (IC -0.25 a 0.21), k=8, I2=43.6%; suggestività delle istruzioni influisce solo sugli oggettivi (p=0.02) (2023). Limite: Effetto solo sugli esiti soggettivi; oggettivi nulli; qualità delle evidenze bassa o molto bassa; rischio di distorsione moderato per la maggior parte",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "36871028",
@@ -641,7 +647,7 @@
             },
             {
               "testo": "revisione sistematica: pazienti con dolore lombare cronico; n 332; 4 RCT con gruppi OLP e controllo (171 OLP, 161 controllo), follow-up e variazione dal basale del gruppo di controllo; esito: NRS del dolore (soggettivo). Risultato: differenza media -0.62 (IC 95% -1.09 a -0.14), p=0.01, I2=31%; certezza GRADE molto bassa (2025). Limite: Solo 4 trial; GRADE molto bassa; effetto piccolo; durata del trattamento: riduzione maggiore nei periodi brevi; il controllo può essere TAU o nessun trattamento",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "39962721",
@@ -652,7 +658,7 @@
             },
             {
               "testo": "meta-analisi: pazienti con rinite allergica; n non riportato; RCT OLP vs controllo (non specificato nell'abstract); esito: frequenza dei sintomi; gravità dei sintomi; impedimento (soggettivi). Risultato: riduzione significativa della frequenza dei sintomi; nessun effetto sulla gravità e sull'impedimento; 'non clinicamente significativo' secondo gli autori (2025). Limite: Effetto statisticamente significativo ma clinicamente piccolo; l'abstract non riporta dimensione dell'effetto nè IC",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "39212086",
@@ -662,18 +668,19 @@
               "prova": "Rilettura indipendente sull'abstract o sul registro: Abstract riletto (2025, meta-analisi di RCT): riduzione significativa della frequenza, nessun effetto su gravità e impedimento, effetto 'non clinicamente significativo'. Nell'abstract non ci sono SMD, IC né p: coerente con l'elemento, che non li riporta."
             },
             {
-              "testo": "Limite o assenza di dati: Nessun RCT open-label di placebo per depressione maggiore con risultati pubblicati e leggibili — La ricerca non è stata riletta per intero. Dal registro letto: NCT01650740 è terminato con n=1 ACTUAL (duloxetina vs OLP vs gestione di supporto, senza risultati); NCT07889908 è in corso (start 2026-10-25, 330 previsti) ma riguarda sintomi depressivi subclinici, non la depressione maggiore. Quindi la frase 'il registro ha solo' va letta come 'i due record trovati'.",
-              "livello": "documentato",
+              "testo": "Il giro 3 ha trovato un RCT pilota open-label in depressione maggiore (Kelley 2012, PMID 22854752; lettera senza abstract, n e risultati non verificati) e un trial registrato terminato con n=1 (NCT01650740) senza risultati. ADHD: incluso nella meta-analisi 28452193, ma il trial primario non è stato reperito.",
+              "livello": "sperimentale",
               "fonte": {
-                "tipo": "altro",
-                "id": "",
-                "verificata": false
+                "tipo": "PMID",
+                "id": "22854752",
+                "verificata": false,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/22854752/"
               },
-              "prova": "Rilettura indipendente: Nessun identificativo da rileggere (fonte non reperita). Verificate solo le due registrazioni citate nella ragione; la ricerca completa non è stata rifatta."
+              "prova": "Controllo indipendente del giro 3 su abstract PubMed o registro; non passata dalla rilettura del giro 2: resta non verificata."
             },
             {
               "testo": "Limite o assenza di dati: Nessun RCT di OLP per ADHD trovato — Le ricerche con termini ADHD e open-label placebo hanno restituito solo trial farmacologici in aperto o in doppio cieco (per esempio NCT, viloxazina, metilfenidato) e nessun OLP",
-              "livello": "ipotesi",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "altro",
                 "id": "",
@@ -683,7 +690,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Follow-up a 5 anni di OLP nel dolore lombare senza gruppo di controllo: il sollievo persiste (nessuna differenza significativa tra fine studio e 5 anni, 55 partecipanti seguiti, 82% di quelli con OLP), ma senza controlli per storia naturale e co-interventi — Senza controllo non si separa la storia naturale, la regressione alla media e i co-interventi; l'autore stesso lo dichiara",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "33259459",
@@ -694,7 +701,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Trial di OLP in IBS replicato in modo confermativo: i risultati primari non sono stati letti nel dettaglio — Il trial confermativo è NCT02802241 (Ballou et al.): nel registro risulta hasResults=true, n=340 ACTUAL, bracci OLP, DBP, olio di menta e nessun trattamento. 35412513 è un'analisi secondaria; il protocollo 28545508 (PMID) descrive il disegno (n=280 previsti) e non ha risultati. I risultati primari del registro non sono stati interpretati in modo affidabile.",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "35412513",
@@ -705,7 +712,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Trial registrato di OLP per insonnia completato nel 2020 senza risultati pubblicati nel registro — hasResults non impostato; non ho letto un articolo con risultati",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "NCT",
                 "id": "NCT03616652",
@@ -716,7 +723,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Trial di OLP per dolore dopo chirurgia scoliosi in corso — Trial in corso (completamento previsto 2027-11), nessun risultato",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "NCT",
                 "id": "NCT06365892",
@@ -727,7 +734,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Risultati primari dei trial di OLP in rinite (37225724) e in obesità (39266589) senza numeri nell'abstract — L'abstract non riporta n, differenze o p; non ho inventato valori",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "37225724",
@@ -738,7 +745,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Un RCT di OLP vs placebo in doppio cieco con risultati registrati (NCT02802241, IBS, n=340 ACTUAL): i risultati primari sono nel registro ma non sono stati letti in modo affidabile; la pubblicazione primaria non è stata reperita — Per il confronto diretto OLP vs DBP sono disponibili solo abstract; il testo integrale non è stato letto per nessun trial",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "NCT",
                 "id": "NCT02802241",
@@ -749,7 +756,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Test diretto dell'ipotesi 'il corpo risponde' (spiegazione fisiologica dell'OLP) come meccanismo — Nessuno degli studi letti testa direttamente la spiegazione del corpo; fMRI (39259542) mostra correlati di rete compatibili con modulazione del dolore ma non causalità",
-              "livello": "ipotesi",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "altro",
                 "id": "",
@@ -759,7 +766,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Meta-analisi sull'OLP con dimensione dell'effetto per il dolore sperimentale in volontari sani — La meta-analisi 36871028 è su campioni non clinici ma non separa dolore sperimentale da altri esiti nell'abstract; non ho dati specifici per dolore nei sani",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "36871028",
@@ -770,7 +777,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Effetto OLP vs placebo cieco su intrusioni memoria (36122440): il confronto con nessun trattamento non è nell'abstract — L'abstract confronta OLP con DP; il braccio di controllo senza trattamento esiste ma non è riportato nei risultati letti",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "36122440",
@@ -781,7 +788,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Record di registro NCT07889908 (in corso) e NCT01650740 (terminato, n=1): nessun dato di efficacia; tenuti fuori dagli elementi — Nessun risultato disponibile; NCT01650740 ha un solo partecipante",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "NCT",
                 "id": "NCT07889908",
@@ -792,7 +799,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Trial di OLP in obesita (39266589, n=57) e sulla tristezza nei sani (35181385, d=0.79) esclusi dagli elementi principali — 39266589: n=57, sovrappeso/obesità, OLP vs TAU per 4 settimane; l'esito primario è il peso corporeo, quindi oggettivo, non soggettivo; senza numeri nell'abstract. 35181385: n=84 donne sane, OLP spray vs nessun trattamento, tristezza soggettiva d=0.79; campione piccolo e esito soggettivo.",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "39266589",
@@ -808,7 +815,7 @@
           "voci": [
             {
               "testo": "altro: non specificata nell'abstract (soggetti sottoposti a prick test con reazione allergica indotta); n non riportato; un operatore sanitario ('health care provider') applica una crema senza principio attivo con aspettativa positiva o negativa; calore alto/basso o competenza alta/bassa; randomizzazione e n non nell'abstract; esito: reazione allergica misurata fisiologicamente dopo prick test (dettagli di misura, es. pomfo/eritema, non nell'abstract); oggettivo. Risultato: non nell'abstract (numeri non riportati). Qualitativo: l'effetto delle aspettative e amplificato quando l'operatore e caldo e competente, annullato quando e freddo e poco competente (2017). Limite: esito fisiologico e non dolore; n e popolazione non nell'abstract; il record 35925707 e solo una correzione dello stesso articolo; l'effetto e riportato come moderatore, non come confronto con nessun trattamento",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "28277699",
@@ -819,7 +826,7 @@
             },
             {
               "testo": "meta-analisi: misto: dolore lombare, fatica da cancro, ADHD, rinite allergica, depressione maggiore, IBS, vampate menopausali; n non riportato; revisione sistematica di RCT di placebo open-label vs nessun trattamento; 1246 record, 13 studi inclusi, 11 nella meta-analisi; esito: effetto standardizzato (SMD) su esiti vari, prevalentemente soggettivi. Risultato: SMD 0.72 (IC 95% 0.39-1.05; p<0.0001; I2=76%); rischio di bias moderato (2021). Limite: eterogeneita molto alta (I2=76%); rischio di bias moderato; numero di pazienti non riportato nell'abstract; gli autori stessi scrivono che la ricerca e 'in fase iniziale'",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "33594150",
@@ -830,7 +837,7 @@
             },
             {
               "testo": "meta-analisi: pazienti in trial con placebo vs nessun trattamento, varie condizioni; n non riportato; revisione sistematica di 130 trial placebo vs nessun trattamento; 32 con esito binario (3795 pazienti) e 82 con esito continuo (4730 pazienti); esito: esiti binari (soggettivi e oggettivi) ed esiti continui; separatamente soggettivi vs oggettivi; 27 trial sul dolore. Risultato: binari: RR 0.95 (IC 0.88-1.02), non significativo; continui: SMD -0.28 (IC -0.38 a -0.19), ma l'effetto diminuisce con la dimensione del campione; soggettivi SMD -0.36 (IC -0.47 a -0.25); oggettivi non significativi; dolore SMD -0.27 (IC -0.40 a -0.15), circa 6.5 mm su VAS 100 mm (2001). Limite: effetto presente solo su esiti continui soggettivi, con segnale di bias da piccoli trial; nessun effetto su esiti oggettivi; il dolore e l'eccezione più favorevole ma piccola; anno del testo 2001 (dato storico, non aggiornato)",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "11372012",
@@ -841,7 +848,7 @@
             },
             {
               "testo": "meta-analisi: pazienti in consultazioni sanitarie, varie condizioni (soprattutto dolore); n 6017; revisione sistematica e meta-analisi di 28 RCT su empatia (7 trial) e aspettative positive (22 trial); rischio di bias basso; esito: dolore, ansia, soddisfazione (empatia); esiti psicologici (per lo più dolore) e fisici (aspettative). Risultato: empatia: SMD -0.18 (IC -0.32 a -0.03); aspettative positive su esiti psicologici: SMD -0.43 (IC -0.65 a -0.21); su esiti fisici: SMD -0.18 (IC -0.32 a -0.05); nessuna evidenza di effetti avversi (OR 1.04) (2018). Limite: effetti piccoli; eterogeneita alta per alcuni confronti; difficolta di cecita; empatia e aspettative mescolate nei risultati; include RCT eterogenei e non confronta direttamente lo stile standard vs attento",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "29672201",
@@ -852,7 +859,7 @@
             },
             {
               "testo": "altro: sani: 84 addette alle pulizie di camere d'albergo (sette hotel); n 84; gruppo informato (il lavoro e esercizio fisico) vs gruppo di controllo non informato; randomizzazione non chiarita nell'abstract; esito: peso, pressione, massa grassa, rapporto vita-fianchi, BMI (fisiologico) e percezione dell'esercizio (soggettivo). Risultato: non nell'abstract (numeri non riportati). Il gruppo informato riferisce maggiore esercizio percepito a 4 settimane (significativo, abstract); rispetto al controllo l'abstract riporta riduzioni di peso, pressione, massa grassa, rapporto vita-fianchi e BMI, senza dichiarare la significativita per questi esiti; il comportamento reale non cambia (2007). Limite: effetto mediato dalla credenza su un esito fisiologico; abstract senza dimensioni dell'effetto; contesto non pain; replicazione negativa in adolescenti (Beauchamp 2011, PMID 21749238)",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "17425538",
@@ -863,7 +870,7 @@
             },
             {
               "testo": "altro: pazienti con dolore acuto in ambito clinico (dopo chirurgia non specificato nell'abstract) e volontari sani con dolore ischemico sperimentale; n non riportato; clinico: iniezioni nascoste vs aperte (in vista del soggetto) di analgesici (buprenorfina, tramadolo, ketorolac, metamizolo); sperimentale: ketorolac nascosto vs aperto vs aperto + naloxone in volontari sani; esito: efficacia analgesica e variabilita della risposta; soggettivo. Risultato: non nell'abstract (numeri non riportati). Qualitativo: le iniezioni nascoste sono meno efficaci e anche meno variabili (non più variabili) delle aperte; naloxone nell'iniezione aperta riproduce l'effetto della nascosta (2001). Limite: la variabile e la visibilita della somministrazione: il confronto e nascosta vs aperta, entrambe iniezioni, quindi la via (orale vs iniettiva) non è confrontata; meccanismo oppioide suggerito dal naloxone, non confermato da questo studio; n non riportato nell'abstract",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "11207392",
@@ -874,7 +881,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Replica indipendente dello studio con attori (stile del clinico e soglia del dolore) — nessuna replica trovata: ricerche PubMed per autore, stile, placebo e dolore; articoli correlati a 27445878 senza replica evidente. Ricerca nel registro ClinicalTrials.gov per stile del clinico non fatta (solo ricerca OLP per IBS)",
-              "livello": "ipotesi",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "altro",
                 "id": "",
@@ -884,7 +891,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Colore delle pillole placebo come modulatore: evidenze datate e non replicate nell'abstract — solo due studi (1970, 1974) con esito misto; nessun RCT recente trovato; l'abstract di Huskisson 1974 non riporta n",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "4913961",
@@ -895,7 +902,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Effetto del prezzo sulla risposta al placebo (Waber 2008, JAMA) — lettera con abstract non disponibile nel database: n, disegno e risultati non verificati; non citato come prova",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "18319411",
@@ -906,7 +913,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Nessun effetto del consulto empatico sul dolore in un RCT ampio (n=221) — contraddice la tesi che la relazione sia il componente più robusto; resta come contro-evidenza, non come conferma",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "22169359",
@@ -917,7 +924,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Mindset di Crum non replicato negli adolescenti — replicazione negativa in popolazione diversa e con esito fisiologico, non di dolore",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "21749238",
@@ -928,7 +935,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Effetto placebo piccolo e concentrato su esiti soggettivi; nessun effetto su esiti oggettivi — meta-analisi di 130 trial con effetto decrescente al crescere del campione (bias da piccoli trial); dato del 2001, non aggiornato",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "11372012",
@@ -939,7 +946,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Open-label placebo non superiore al placebo doppio cieco — nel trial 2021 OLP e DBP non differiscono (p=0.485); la differenza e solo vs nessun trattamento",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "33605656",
@@ -950,7 +957,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Discrepanza tra registro e articolo (Lembo 2021) — Registro riletto (API v2): 340 arruolati (articolo: 262 nello studio primario); bracci etichettati nel risultato: OG000 open-label placebo, OG001 double-blind placebo, OG002 no pill control, OG003 double-blind peppermint oil. Due set di valori: primo (74.6; 94.6; 56.4; 90.8) e secondo (90.6 OLP; 100.3 DBP; 52.3 no pill; 90.8 menta). Il secondo set coincide con l'articolo: la discrepanza e nel secondo set, non di etichette",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "NCT",
                 "id": "NCT02802241",
@@ -961,7 +968,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Studio open-label pediatrico con esiti dichiarati (NCT02389998): assegnazione dei bracci verificata dai gruppi etichettati nel registro — Registro riletto: OG000 'Placebo' (dolore 39.9 mm; salvataggio 2.0) e OG001 'No Treatment' (45.14 mm; 3.8); l'associazione per gruppo e esplicita, non per ordine. Dato ANCOVA p<0.03 (dolore), Mann-Whitney p=0.001 (salvataggio), McNemar p=0.3 (miglioramento globale)",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "NCT",
                 "id": "NCT02389998",
@@ -972,7 +979,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Studio su OLP in volontari sani con educazione al placebo (dolore indotto) — registro senza risultati pubblicati: non utilizzabile per l'effetto",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "NCT",
                 "id": "NCT03361579",
@@ -983,7 +990,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Revisione narrativa sul covert vs overt (Colloca 2004) — non include numeri nell'abstract; revisione, non trial primario",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "15488461",
@@ -994,7 +1001,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Consensi di esperti sulla comunicazione del placebo (Evers 2018, Evers 2021) — non sono evidenze, sono consensi; citati solo come contesto",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "29895014",
@@ -1005,7 +1012,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Studi sul condizionamento e sull'osservazione sociale (Colloca & Benedetti 2009; Carlino 2015; Benedetti 2024) — appartengono ad altri gruppi (apprendimento osservativo e condizionamento), non a questo gruppo",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "19278785",
@@ -1021,7 +1028,7 @@
           "voci": [
             {
               "testo": "meta-analisi: pazienti in trial clinici di varie condizioni (non solo sani); n non riportato; placebo contro nessun trattamento, in 130 RCT (fonte: 32 trial con esiti binari, 3795 pazienti; 82 con esiti continui, 4730 pazienti); esito: esiti binari (RR) ed esiti continui (SMD); distinti tra soggettivi e oggettivi. Risultato: binari: RR 0,95 (IC 95% 0,88-1,02); continui: SMD -0,28 (IC -0,38 a -0,19); soggettivi SMD -0,36 (IC -0,47 a -0,25); oggettivi non significativo; dolore SMD -0,27 (IC -0,40 a -0,15), circa 6,5 mm su 100; l'effetto cala con la dimensione del campione (2001). Limite: effetto piccolo e limitato a esiti soggettivi continui; bias di piccoli studi",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "11372012",
@@ -1032,7 +1039,7 @@
             },
             {
               "testo": "revisione sistematica: pazienti in 60 condizioni cliniche; n non riportato; placebo contro nessun trattamento, randomizzati (202 trial con dati); esito: esiti riportati dal paziente e dall'osservatore, binari e continui. Risultato: binari: RR 0,93 (IC 0,88-0,99) complessivo, 0,93 per esiti riportati dal paziente; continui: SMD -0,23 (IC -0,28 a -0,17), -0,26 per riportati dal paziente, -0,13 per osservatore; dolore SMD -0,28 (IC -0,36 a -0,19), molto variabile anche tra trial a basso rischio; acupuntura placebo: 4 trial SMD -0,68 contro 3 trial SMD -0,13 (2010). Limite: solo 16 trial (8%) a basso rischio di bias; effetto sul dolore molto variabile; difficile distinguere l'effetto dal bias di riporto",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "20091554",
@@ -1043,7 +1050,7 @@
             },
             {
               "testo": "meta-analisi: pazienti in 8 condizioni cliniche (nausea, fumo, depressione, fobia, dolore acuto, altre); n 2900; trial a tre bracci: nessun trattamento, placebo, trattamento attivo (37 trial); esito: variazione dal basale su scala continua (soggettivo e a giudizio). Risultato: variazione SMD: nessun trattamento -0,24 (IC -0,36 a -0,12); placebo -0,44 (IC -0,61 a -0,28); attivo -1,01 (IC -1,16 a -0,86). Miglioramento spontaneo circa 24% e placebo circa 20% dell'effetto attivo; dolore acuto 25% di miglioramento spontaneo (2009). Limite: la variazione del gruppo placebo include quella spontanea; l'effetto placebo netto è inferiore a quello grezzo",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "19123933",
@@ -1054,7 +1061,7 @@
             },
             {
               "testo": "meta-analisi: pazienti con dolore (trial della meta-analisi di Hróbjartsson e Gøtzsche); n non riportato; meta-regressione su trial placebo contro nessun trattamento sul dolore; esito: dolore su scala 0-100 (soggettivo). Risultato: effetto placebo medio 3,2 punti su 100 (IC 95% 1,6-4,7); nessun fattore (disegno, tipo di paziente, tipo di placebo) spiega la dimensione dell'effetto (p da 0,13 a 0,90) (2008). Limite: effetto piccolo; l'assenza di moderatori non dimostra la riproducibilità",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "18226748",
@@ -1065,7 +1072,7 @@
             },
             {
               "testo": "revisione sistematica: pazienti con dolore neuropatico cronico in RCT pubblicati 1990-2013; n non riportato; RCT farmaco contro placebo (nessun gruppo senza trattamento); esito: risposta al placebo e al farmaco nel tempo. Risultato: la risposta al placebo è aumentata nel periodo, la risposta al farmaco è rimasta stabile, quindi il vantaggio del farmaco è diminuito; il trend è guidato dagli studi USA; valori numerici non nell'abstract (2015). Limite: associato a studi USA più grandi e più lunghi (associazione, non causa dimostrata); la spiegazione come caratteristica del contesto dei trial non è nell'abstract",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "26307858",
@@ -1076,7 +1083,7 @@
             },
             {
               "testo": "meta-analisi: soggetti in modelli di dolore sperimentale (popolazione sana non specificata nell'abstract); n non riportato; meta-analisi ALE di 9 studi fMRI e 2 PET su effetto placebo analgesico; esito: attivazione e deattivazione cerebrale (oggettivo, neuroimmagine). Risultato: nell'attesa di analgesia: ACC sinistra, corteccia prefrontale laterale destra, PAG sinistra; durante lo stimolo: ACC, corteccia prefrontale, insula, talamo, ipotalamo, PAG, ponte; deattivazioni di insula, putamen, cingolo posteriore (2013). Limite: 11 studi (9 fMRI, 2 PET); numero di soggetti per studio non nell'abstract; correlazione tra regioni ed effetto, non causa; le regioni si sovrappongono a quelle della regolazione emotiva",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "22125184",
@@ -1087,7 +1094,7 @@
             },
             {
               "testo": "studio di neuroimmagine: sani (4 studi, 114 partecipanti); n 114; addestramento su dolore da calore e validazione su studi indipendenti; confronto con dolore sociale e con remifentanil; esito: risposta cerebrale (oggettivo, fMRI) per predire l'intensità del dolore. Risultato: sensibilità e specificità 94% o più (IC 89-98) per dolore da calore contro calore non doloroso; 93% in validazione; 85% di sensibilità e 73% di specificità contro dolore sociale; risposta ridotta dal remifentanil (2013). Limite: misura il dolore da calore in sani, non l'effetto placebo; gli autori dichiarano che non è noto se predice il dolore clinico",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "23574118",
@@ -1098,7 +1105,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Versione Cochrane 2003 della revisione di Hróbjartsson e Gøtzsche: 114 trial con dati, nessun effetto clinicamente importante, effetto possibile sul dolore non separabile dal bias — conferma la stessa conclusione su un corpus precedente; l'effetto sul dolore è incerto per il bias",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "12535498",
@@ -1109,7 +1116,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Commento di Hróbjartsson e Gøtzsche (2007) alla rianalisi di Wampold: la stessa stima (SMD -0,28 contro -0,29; RR 0,95 contro OR 0,99) viene interpretata in senso opposto — mostra che la stessa evidenza è letta in modo discordante; gli autori la chiamano « powerful spin »",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "17279532",
@@ -1120,7 +1127,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Rianalisi di Wampold et al. (2005): l'effetto placebo è « robusto » e vicino a quello del trattamento nei trial in cui il disegno lo consente — posizione contraria; si basa su un sottoinsieme di trial (11 secondo il commento di Hróbjartsson e Gøtzsche), non sull'intera revisione; l'abstract non riporta numeri",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "15827993",
@@ -1131,7 +1138,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Lettera di Pain (2003) sull'analisi inaffidabile dell'analgesia placebo nei trial sui meccanismi del placebo — critica metodologica; abstract non disponibile, letto solo il titolo",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "12927646",
@@ -1142,7 +1149,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Revisione su trial di depressione: la risposta al placebo è variabile, spesso sostanziale e cresce nel tempo (r=0,45 con l'anno di pubblicazione) — controprova sul tempo della riproducibilità; non sul dolore",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "11939870",
@@ -1153,7 +1160,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Meta-analisi di open-label: 5 trial, 260 partecipanti, SMD 0,88, rischio di bias moderato, mancanza di cieco, messaggi positivi associati — pochi trial e forte effetto di contesto; le autrici chiedono trial più grandi",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "28452193",
@@ -1164,7 +1171,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Meta-analisi di open-label: 11 trial, SMD 0,72, eterogeneità I2=76% — eterogeneità elevata; rischio di bias moderato",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "33594150",
@@ -1175,7 +1182,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Trial pediatrico crossover di open-label: differenza di 5,2 punti su 100 sul dolore (IC 0,2-10,1), 30 pazienti completati — effetto piccolo su campione piccolo, ma coerente con la direzione",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "35099543",
@@ -1186,7 +1193,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Associazione tra metilazione COMT e risposta al placebo in ADHD: r=-0,15, p=0,045, solo valutazione degli insegnanti — correlazione debole e isolata; non provata come marcatore di riproducibilità",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "33453563",
@@ -1197,7 +1204,7 @@
             },
             {
               "testo": "Limite o assenza di dati: Capitolo di revisione (Review) su placebo senza inganno: esiti, meccanismi, etica; non un dato empirico — non riporta dati empirici né numeri nell'abstract; la frase che il lavoro empirico sull'etica dell'inganno sia limitato a Kaptchuk 2010 e Lembo 2021 non è nell'abstract",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "29681327",
@@ -1207,28 +1214,19 @@
               "prova": "Rilettura indipendente: Riletto IRN 2018 (Colloca, Howick): review senza numeri nell'abstract. La parte sulle sole due fonti empiriche non è verificabile dall'abstract."
             },
             {
-              "testo": "Limite o assenza di dati: Studio con attori che interpretano due stili del clinico, con aumento della soglia del dolore nei soggetti predisposti — tre ricerche PubMed (stile del clinico, attori, placebo analgesia, soglia del dolore) senza risultati; non verificato",
-              "livello": "ipotesi",
+              "testo": "Apprendimento osservativo su prurito, insonnia e nausea: studi sul beneficio non trovati; per il prurito esiste solo lo studio di nocebo PMID 33320279; per insonnia e nausea umana nessuno studio trovato (ricerca non esaustiva).",
+              "livello": "sperimentale",
               "fonte": {
-                "tipo": "altro",
-                "id": "",
-                "verificata": false
+                "tipo": "PMID",
+                "id": "33320279",
+                "verificata": false,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/33320279/"
               },
-              "prova": "Non riletto in questo giro: resta non verificato."
-            },
-            {
-              "testo": "Limite o assenza di dati: Apprendimento osservativo su prurito, insonnia e nausea (oltre al dolore) — le fonti reperite (Colloca 2009, Meeuwis 2024) studiano solo il dolore",
-              "livello": "ipotesi",
-              "fonte": {
-                "tipo": "altro",
-                "id": "",
-                "verificata": false
-              },
-              "prova": "Non riletto in questo giro: resta non verificato."
+              "prova": "Controllo indipendente del giro 3 su abstract PubMed o registro; non passata dalla rilettura del giro 2: resta non verificata."
             },
             {
               "testo": "Limite o assenza di dati: Condizionamento implicito senza consapevolezza e durata « per giorni » — né l'abstract di Amanzio 1999 né altre fonti reperite riportano questi dettagli",
-              "livello": "documentato",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "9870976",
@@ -1243,7 +1241,7 @@
           "titolo": "Controesempi trovati dal giro 3 alle affermazioni negative",
           "voci": [
             {
-              "testo": "Affermazione negativa «N1: nessuno studio umano di osservazione/apprendimento sociale per prurito (itch) o insonnia/sonno»: esito SMENTITA (componente prurito); sonno non falsificato entro i limiti della ricerca. Blythe JS, Peerdeman KJ, Veldhuijzen DS, et al. 'Nocebo Effects on Cowhage-evoked Itch: A Randomized Controlled Trial of Classical Conditioning and Observational Learning.' Acta Derm Venereol 2021;101(1):adv00370. DOI https://doi.org/10.2340/00015555-3723. Anno 2021. Popolazione: 58 volontarie sane femmine. Disegno: RCT a tre bracci (condizionamento classico, apprendimento osservazionale tramite video, condizionamento sham) con prurito indotto da cowhage. Esito: il condizionamento classico induce un effetto nocebo significativo sul prurito; l'apprendimento osservazionale NON produce effetto significativo. Sovrapposizione: non presente tra gli studi noti del brief. Il controesempio falsifica ",
+              "testo": "Affermazione negativa «N1: nessuno studio umano di osservazione/apprendimento sociale per prurito (itch) o insonnia/sonno»: esito SMENTITA (componente prurito); sonno non falsificato entro i limiti della ricerca. Blythe JS, Peerdeman KJ, Veldhuijzen DS, et al. 'Nocebo Effects on Cowhage-evoked Itch: A Randomized Controlled Trial of Classical Conditioning and Observational Learning.' Acta Derm Venereol 2021;101(1):adv00370. DOI https://doi.org/10.2340/00015555-3723. Anno 2021. Popolazione: 58 volontarie sane femmine. Disegno: RCT a tre bracci (condizionamento classico, apprendimento osservazionale tramite video, condizionamento sham) con prurito indotto da cowhage. Esito: il condizionamento classico induce un effetto nocebo significativo sul prurito; l'apprendimento osservazionale NON produce effetto significativo. Sovrapposizione: non presente tra gli studi noti del brief. Il controesempio falsifica l'affermazione 'nessuno studio umano' di apprendimento osservazionale per il prurito, pur con esito negativo per l'osservazione.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1276,7 +1274,7 @@
               "prova": "Controllo indipendente del giro 3 su abstract PubMed o registro; testo integrale non letto."
             },
             {
-              "testo": "Affermazione negativa «N2: nessun RCT umano di sostituzione ketorolac/analgesico con inerte (o morfina con placebo) con esito di dolore»: esito SMENTITA (con caveat: dati numerici non nell'abstract). Cowan DT, Wilson-Barnett J, Griffiths P, Vaughan DJA, Gondhia A, Allan LG. 'A randomized, double-blind, placebo-controlled, cross-over pilot study to assess the effects of long-term opioid drug consumption and subsequent abstinence in chronic noncancer pain patients receiving controlled-release morphine.' Pain Med 2005;6(2):113-21. DOI https://doi.org/10.1111/j.1526-4637.2005.05020.x. Anno 2005. Popolazione: 10 pazienti con dolore cronico non oncologico in morfina a rilascio controllato (dose media 40 mg/die). Disegno: RCT crossover randomizzato, doppio cieco, controllato con placebo; la morfina è sostituita con placebo per periodi di 60 ore. Esito: include Brief Pain Inventory (intensità de",
+              "testo": "Affermazione negativa «N2: nessun RCT umano di sostituzione ketorolac/analgesico con inerte (o morfina con placebo) con esito di dolore»: esito SMENTITA (con caveat: dati numerici non nell'abstract). Cowan DT, Wilson-Barnett J, Griffiths P, Vaughan DJA, Gondhia A, Allan LG. 'A randomized, double-blind, placebo-controlled, cross-over pilot study to assess the effects of long-term opioid drug consumption and subsequent abstinence in chronic noncancer pain patients receiving controlled-release morphine.' Pain Med 2005;6(2):113-21. DOI https://doi.org/10.1111/j.1526-4637.2005.05020.x. Anno 2005. Popolazione: 10 pazienti con dolore cronico non oncologico in morfina a rilascio controllato (dose media 40 mg/die). Disegno: RCT crossover randomizzato, doppio cieco, controllato con placebo; la morfina è sostituita con placebo per periodi di 60 ore. Esito: include Brief Pain Inventory (intensità del dolore), umore, sonno, attività; l'abstract riporta effetti del dolore in astinenza senza valori numerici. Controesempio di morfina->placebo con esito di dolore. Limiti: n=10; esito primario è l'astinenza, non il dolore; dati numerici non nell'abstract, full text non letto.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1287,46 +1285,13 @@
               "prova": "Controllo indipendente del giro 3 su abstract PubMed o registro; testo integrale non letto."
             },
             {
-              "testo": "Affermazione negativa «N2: nessun RCT umano di sostituzione ketorolac/analgesico con inerte (o morfina con placebo) con esito di dolore»: esito SMENTITA (con caveat: dati numerici non nell'abstract). Amanzio M, Pollo A, Maggi G, Benedetti F. 'Response variability to analgesics: a role for non-specific activation of endogenous opioids.' Pain 2001;90(3):205-215. DOI https://doi.org/10.1016/S0304-3959(00)00486-3. Anno 2001. Clinica: buprenorfina, tramadolo, ketorolac, metamizolo somministrati in modo nascosto vs aperto. Volontari sani: ketorolac nascosto vs aperto, con e senza naloxone. Il confronto è farmaco nascosto vs farmaco aperto, NON farmaco attivo vs inerte: quasi-controesempio, non soddisfa il criterio di sostituzione con inerte.",
-              "livello": "sperimentale",
-              "fonte": {
-                "tipo": "PMID",
-                "id": "11207392",
-                "verificata": true,
-                "url": "https://pubmed.ncbi.nlm.nih.gov/11207392/"
-              },
-              "prova": "Controllo indipendente del giro 3 su abstract PubMed o registro; testo integrale non letto."
-            },
-            {
-              "testo": "Affermazione negativa «N2: nessun RCT umano di sostituzione ketorolac/analgesico con inerte (o morfina con placebo) con esito di dolore»: esito SMENTITA (con caveat: dati numerici non nell'abstract). Rich BA. 'A placebo for the pain: a medico-legal case analysis.' Pain Med 2003;4(4):366-72. DOI https://doi.org/10.1111/j.1526-4637.2003.03046.x. Caso clinico medico-legale: un adolescente con emicrania, morfina sostituita con soluzione salina all'insaputa del paziente, dolore 'subsided'. Non è un RCT e non ha dati numerici: non è un controesempio valido, ma indica che la sostituzione è stata osservata nella pratica.",
-              "livello": "sperimentale",
-              "fonte": {
-                "tipo": "PMID",
-                "id": "14750916",
-                "verificata": true,
-                "url": "https://pubmed.ncbi.nlm.nih.gov/14750916/"
-              },
-              "prova": "Controllo indipendente del giro 3 su abstract PubMed o registro; testo integrale non letto."
-            },
-            {
-              "testo": "Affermazione negativa «N3: lo studio originale Colloca e Benedetti 2005 'How prior experience shapes placebo analgesia' non è reperibile (cercare: autori, anno, rivista, PMI»: esito SMENTITA (lo studio è reperibile; l'anno è 2006, non 2005). Colloca L, Benedetti F. 'How prior experience shapes placebo analgesia.' Pain 2006;124(1-2):126-33. DOI https://doi.org/10.1016/j.pain.2006.04.005. Pubblicazione 2006 (epub 15 maggio 2006); titolo esatto corrispondente. Popolazione: soggetti adulti sani (MeSH: Adult, Humans). Disegno: condizionamento in cui l'intensità dello stimolo doloroso è ridotta di nascosto per far credere che un trattamento analgesico funzioni; gruppo 2 ripete il condizionamento 4-7 giorni dopo un trattamento analgesico inefficace. Risultato: risposte placebo forti dopo pochi minuti, ridotte ma persistenti fino a 4-7 giorni; risposte più piccole nel gruppo con esperienza inefficace; effetti non estinti in pochi minuti",
+              "testo": "Affermazione negativa «N3: lo studio originale Colloca e Benedetti 2005 'How prior experience shapes placebo analgesia' non è reperibile (cercare: autori, anno, rivista, PMI»: esito SMENTITA (lo studio è reperibile; l'anno è 2006, non 2005). Colloca L, Benedetti F. 'How prior experience shapes placebo analgesia.' Pain 2006;124(1-2):126-33. DOI https://doi.org/10.1016/j.pain.2006.04.005. Pubblicazione 2006 (epub 15 maggio 2006); titolo esatto corrispondente. Popolazione: soggetti adulti sani (MeSH: Adult, Humans). Disegno: condizionamento in cui l'intensità dello stimolo doloroso è ridotta di nascosto per far credere che un trattamento analgesico funzioni; gruppo 2 ripete il condizionamento 4-7 giorni dopo un trattamento analgesico inefficace. Risultato: risposte placebo forti dopo pochi minuti, ridotte ma persistenti fino a 4-7 giorni; risposte più piccole nel gruppo con esperienza inefficace; effetti non estinti in pochi minuti. Numero di soggetti (n) NON riportato nell'abstract: non verificato. Full text non letto.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "16701952",
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/16701952/"
-              },
-              "prova": "Controllo indipendente del giro 3 su abstract PubMed o registro; testo integrale non letto."
-            },
-            {
-              "testo": "Affermazione negativa «N3: lo studio originale Colloca e Benedetti 2005 'How prior experience shapes placebo analgesia' non è reperibile (cercare: autori, anno, rivista, PMI»: esito SMENTITA (lo studio è reperibile; l'anno è 2006, non 2005). Colloca L, Benedetti F. 'Placebo analgesia induced by social observational learning.' Pain 2009;144(1-2):28-34. DOI https://doi.org/10.1016/j.pain.2009.01.033. Anno 2009. RCT; tre gruppi (osservazione sociale, condizionamento diretto, suggestione verbale). Esito: l'osservazione sociale produce risposte placebo analgesiche sostanziali, simili al condizionamento diretto. Non è lo studio richiesto, ma è un altro lavoro di Colloca e Benedetti sull'apprendimento sociale nel dolore (non nel prurito, quindi non falsifica N1).",
-              "livello": "sperimentale",
-              "fonte": {
-                "tipo": "PMID",
-                "id": "19278785",
-                "verificata": true,
-                "url": "https://pubmed.ncbi.nlm.nih.gov/19278785/"
               },
               "prova": "Controllo indipendente del giro 3 su abstract PubMed o registro; testo integrale non letto."
             },
@@ -1353,18 +1318,7 @@
               "prova": "Controllo indipendente del giro 3 su abstract PubMed o registro; testo integrale non letto."
             },
             {
-              "testo": "Affermazione negativa «N4: nessun RCT di placebo open-label in depressione maggiore o in ADHD con risultati»: esito SMENTITA per depressione maggiore (dati numerici non verificati); ADHD: primario non reperito. Muller A, Konigorski S, Meissner C, et al. 'Study protocol: combined N-of-1 trials to assess open-label placebo treatment for antidepressant discontinuation symptoms [FAB-study].' BMC Psychiatry 2023;23:749. DOI https://doi.org/10.1186/s12888-023-05184-y. Protocollo (nessun risultato): OLP in pazienti con MDD in remissione durante la sospensione di antidepressivi. Non falsifica ma indica attività in corso.",
-              "livello": "sperimentale",
-              "fonte": {
-                "tipo": "PMID",
-                "id": "37833651",
-                "verificata": true,
-                "url": "https://pubmed.ncbi.nlm.nih.gov/37833651/"
-              },
-              "prova": "Controllo indipendente del giro 3 su abstract PubMed o registro; testo integrale non letto."
-            },
-            {
-              "testo": "Affermazione negativa «Nessuno studio PET primario sul rilascio di dopamina indotto da placebo nel Parkinson (de la Fuente-Fernandez 2001, Lidstone 2010, Strafella 2006).»: esito SMENTITA. titolo: Expectation and dopamine release: mechanism of the placebo effect in Parkinson's disease.; anno: 2001; popolazione: Pazienti con Parkinson; n: non riportato nell'abstract; disegno: PET con [11C]raclopride, placebo; studio clinico controllato; risultato: Rilascio sostanziale di dopamina endogena nello striato in risposta al placebo.; sovrapposizione: è lo studio citato nell'affermazione stessa: il riferimento contraddice la negazione.; verificata: True",
+              "testo": "Affermazione negativa «Nessuno studio PET primario sul rilascio di dopamina indotto da placebo nel Parkinson (de la Fuente-Fernandez 2001, Lidstone 2010, Strafella 2006).»: esito SMENTITA. titolo: Expectation and dopamine release: mechanism of the placebo effect in Parkinson's disease.; anno: 2001; popolazione: Pazienti con Parkinson; n: non riportato nell'abstract; disegno: PET con [11C]raclopride, placebo; studio clinico controllato; risultato: Rilascio sostanziale di dopamina endogena nello striato in risposta al placebo.; sovrapposizione: è lo studio citato nell'affermazione stessa: il riferimento contraddice la negazione.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1375,7 +1329,7 @@
               "prova": "Controllo indipendente del giro 3 su abstract PubMed o registro; testo integrale non letto."
             },
             {
-              "testo": "Affermazione negativa «Nessuno studio PET primario sul rilascio di dopamina indotto da placebo nel Parkinson (de la Fuente-Fernandez 2001, Lidstone 2010, Strafella 2006).»: esito SMENTITA. titolo: Effects of expectation on placebo-induced dopamine release in Parkinson disease.; anno: 2010; popolazione: 35 pazienti con Parkinson lieve-moderato in levodopa; n: 35; disegno: Randomizzato, misure ripetute; PET [11C]raclopride; probabilità dichiarata di farmaco attivo (25/50/75/100%) con placebo somministrato; risultato: Rilascio significativo di dopamina con probabilità dichiarata del 75%, non agli altri livelli; correlato con la risposta dopaminergica all'aperto.; sovrapposizione: Lidstone 2010 citato nell'affermazione; stessa domanda (placebo, PD, PET dopaminergico).; verificata: True",
+              "testo": "Affermazione negativa «Nessuno studio PET primario sul rilascio di dopamina indotto da placebo nel Parkinson (de la Fuente-Fernandez 2001, Lidstone 2010, Strafella 2006).»: esito SMENTITA. titolo: Effects of expectation on placebo-induced dopamine release in Parkinson disease.; anno: 2010; popolazione: 35 pazienti con Parkinson lieve-moderato in levodopa; n: 35; disegno: Randomizzato, misure ripetute; PET [11C]raclopride; probabilità dichiarata di farmaco attivo (25/50/75/100%) con placebo somministrato; risultato: Rilascio significativo di dopamina con probabilità dichiarata del 75%, non agli altri livelli; correlato con la risposta dopaminergica all'aperto.; sovrapposizione: Lidstone 2010 citato nell'affermazione; stessa domanda (placebo, PD, PET dopaminergico).",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1386,7 +1340,7 @@
               "prova": "Controllo indipendente del giro 3 su abstract PubMed o registro; testo integrale non letto."
             },
             {
-              "testo": "Affermazione negativa «Nessuno studio PET primario sul rilascio di dopamina indotto da placebo nel Parkinson (de la Fuente-Fernandez 2001, Lidstone 2010, Strafella 2006).»: esito SMENTITA. titolo: Therapeutic application of transcranial magnetic stimulation in Parkinson's disease: the contribution of expectation.; anno: 2006; popolazione: Pazienti con Parkinson; n: non riportato nell'abstract; disegno: PET [11C]raclopride prima/dopo; placebo = rTMS sham (non pillola); risultato: Riduzione significativa del binding di raclopride in striato dorsale e ventrale dopo placebo-rTMS, indice di aumento della neurotrasmissione dopaminergica.; sovrapposizione: Strafella 2006 citato nell'affermazione. Il placebo è una stimolazione sham, non un farmaco inerte: la sovrapposizione è parziale sul tipo di placebo ma piena sull'esito (rilascio dopaminico indotto da attesa, PD, PET).; verifica",
+              "testo": "Affermazione negativa «Nessuno studio PET primario sul rilascio di dopamina indotto da placebo nel Parkinson (de la Fuente-Fernandez 2001, Lidstone 2010, Strafella 2006).»: esito SMENTITA. titolo: Therapeutic application of transcranial magnetic stimulation in Parkinson's disease: the contribution of expectation.; anno: 2006; popolazione: Pazienti con Parkinson; n: non riportato nell'abstract; disegno: PET [11C]raclopride prima/dopo; placebo = rTMS sham (non pillola); risultato: Riduzione significativa del binding di raclopride in striato dorsale e ventrale dopo placebo-rTMS, indice di aumento della neurotrasmissione dopaminergica.; sovrapposizione: Strafella 2006 citato nell'affermazione. Il placebo è una stimolazione sham, non un farmaco inerte: la sovrapposizione è parziale sul tipo di placebo ma piena sull'esito (rilascio dopaminico indotto da attesa, PD, PET).",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1397,7 +1351,7 @@
               "prova": "Controllo indipendente del giro 3 su abstract PubMed o registro; testo integrale non letto."
             },
             {
-              "testo": "Affermazione negativa «Nessuno studio PET primario sul rilascio di dopamina indotto da placebo nel Parkinson (de la Fuente-Fernandez 2001, Lidstone 2010, Strafella 2006).»: esito SMENTITA. titolo: Dopamine release in human ventral striatum and expectation of reward.; anno: 2002; popolazione: Pazienti con Parkinson; n: non riportato nell'abstract; disegno: PET [11C]raclopride; iniezione placebo (soluzione salina); confronto tra responder e non responder; risultato: Rilascio di dopamina nello striato ventrale indotto da placebo, di grandezza simile a quella dopo amfetamina in volontari sani.; sovrapposizione: Non citato nell'affermazione; studio primario aggiuntivo sullo stesso esito.; verificata: True",
+              "testo": "Affermazione negativa «Nessuno studio PET primario sul rilascio di dopamina indotto da placebo nel Parkinson (de la Fuente-Fernandez 2001, Lidstone 2010, Strafella 2006).»: esito SMENTITA. titolo: Dopamine release in human ventral striatum and expectation of reward.; anno: 2002; popolazione: Pazienti con Parkinson; n: non riportato nell'abstract; disegno: PET [11C]raclopride; iniezione placebo (soluzione salina); confronto tra responder e non responder; risultato: Rilascio di dopamina nello striato ventrale indotto da placebo, di grandezza simile a quella dopo amfetamina in volontari sani.; sovrapposizione: Non citato nell'affermazione; studio primario aggiuntivo sullo stesso esito.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1408,7 +1362,7 @@
               "prova": "Controllo indipendente del giro 3 su abstract PubMed o registro; testo integrale non letto."
             },
             {
-              "testo": "Affermazione negativa «Non esistono studi sul condizionamento dell'immunità (ciclosporina) con controllo nell'uomo oltre il proof-of-concept PMID 29610294 (Goebel 2002, Sch»: esito SMENTITA. titolo: Behavioral conditioning of immunosuppression is possible in humans.; anno: 2002; popolazione: Volontari sani maschi; n: non riportato nell'abstract; disegno: Doppio cieco, controllato con placebo; ciclosporina A come US abbinata a una bevanda aromatizzata (CS); riesposizione alla CS con capsule placebo; risultato: Soppressione condizionata di IL-2 e IFN-gamma (mRNA, produzione intracellulare e rilascio) e della proliferazione linfocitaria.; sovrapposizione: Goebel 2002 citato nell'affermazione. è uno studio umano controllato con placebo sull'immunosoppressione condizionata con ciclosporina: l'affermazione lo esclude.; verificata: True",
+              "testo": "Affermazione negativa «Non esistono studi sul condizionamento dell'immunità (ciclosporina) con controllo nell'uomo oltre il proof-of-concept PMID 29610294 (Goebel 2002, Sch»: esito SMENTITA. titolo: Behavioral conditioning of immunosuppression is possible in humans.; anno: 2002; popolazione: Volontari sani maschi; n: non riportato nell'abstract; disegno: Doppio cieco, controllato con placebo; ciclosporina A come US abbinata a una bevanda aromatizzata (CS); riesposizione alla CS con capsule placebo; risultato: Soppressione condizionata di IL-2 e IFN-gamma (mRNA, produzione intracellulare e rilascio) e della proliferazione linfocitaria.; sovrapposizione: Goebel 2002 citato nell'affermazione. è uno studio umano controllato con placebo sull'immunosoppressione condizionata con ciclosporina: l'affermazione lo esclude.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1419,7 +1373,7 @@
               "prova": "Controllo indipendente del giro 3 su abstract PubMed o registro; testo integrale non letto."
             },
             {
-              "testo": "Affermazione negativa «Non esistono studi sul condizionamento dell'immunità (ciclosporina) con controllo nell'uomo oltre il proof-of-concept PMID 29610294 (Goebel 2002, Sch»: esito SMENTITA. titolo: Placebo effects on the immune response in humans: the role of learning and expectation.; anno: 2012; popolazione: Volontari sani maschi; n: gruppi condizionati: controllo n=15, sperimentale n=17 (4 riesposizioni); controllo n=9, sperimentale n=10 (1 riesposizione); aspettativa 8-9 per condizione; disegno: Doppio cieco, gruppi di controllo e sperimentali; modello di immunosuppressione condizionata (US non dettagliato nell'abstract); risultato: Con 4 riesposizioni alla CS si riduce la produzione di IL-2 (anti-CD3); con una sola riesposizione no; l'aspettativa verbale da sola non induce soppressione.; sovrapposizione: Albring (gruppo Essen) citato nell'affermazione; studio umano control",
+              "testo": "Affermazione negativa «Non esistono studi sul condizionamento dell'immunità (ciclosporina) con controllo nell'uomo oltre il proof-of-concept PMID 29610294 (Goebel 2002, Sch»: esito SMENTITA. titolo: Placebo effects on the immune response in humans: the role of learning and expectation.; anno: 2012; popolazione: Volontari sani maschi; n: gruppi condizionati: controllo n=15, sperimentale n=17 (4 riesposizioni); controllo n=9, sperimentale n=10 (1 riesposizione); aspettativa 8-9 per condizione; disegno: Doppio cieco, gruppi di controllo e sperimentali; modello di immunosuppressione condizionata (US non dettagliato nell'abstract); risultato: Con 4 riesposizioni alla CS si riduce la produzione di IL-2 (anti-CD3); con una sola riesposizione no; l'aspettativa verbale da sola non induce soppressione.; sovrapposizione: Albring (gruppo Essen) citato nell'affermazione; studio umano controllato sull'immunosoppressione condizionata, oltre il proof-of-concept.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1430,7 +1384,7 @@
               "prova": "Controllo indipendente del giro 3 su abstract PubMed o registro; testo integrale non letto."
             },
             {
-              "testo": "Affermazione negativa «Non esistono studi sul condizionamento dell'immunità (ciclosporina) con controllo nell'uomo oltre il proof-of-concept PMID 29610294 (Goebel 2002, Sch»: esito SMENTITA. titolo: Preserving learned immunosuppressive placebo response: perspectives for clinical application.; anno: 2014; popolazione: Volontari sani maschi; n: non riportato nell'abstract; disegno: RCT (tipo di articolo: Randomized Controlled Trial), doppio cieco, placebo; CsA come US, estinzione e CsA subterapeutica; risultato: Soppressione condizionata dei linfociti T che si estingue dopo 14 riesposizioni non rinforzate; la CsA subterapeutica insieme alla CS ne impedisce l'estinzione.; sovrapposizione: Albring 2014, citato nell'affermazione; RCT umano controllato con placebo.; verificata: True",
+              "testo": "Affermazione negativa «Non esistono studi sul condizionamento dell'immunità (ciclosporina) con controllo nell'uomo oltre il proof-of-concept PMID 29610294 (Goebel 2002, Sch»: esito SMENTITA. titolo: Preserving learned immunosuppressive placebo response: perspectives for clinical application.; anno: 2014; popolazione: Volontari sani maschi; n: non riportato nell'abstract; disegno: RCT (tipo di articolo: Randomized Controlled Trial), doppio cieco, placebo; CsA come US, estinzione e CsA subterapeutica; risultato: Soppressione condizionata dei linfociti T che si estingue dopo 14 riesposizioni non rinforzate; la CsA subterapeutica insieme alla CS ne impedisce l'estinzione.; sovrapposizione: Albring 2014, citato nell'affermazione; RCT umano controllato con placebo.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1441,18 +1395,7 @@
               "prova": "Controllo indipendente del giro 3 su abstract PubMed o registro; testo integrale non letto."
             },
             {
-              "testo": "Affermazione negativa «Non esistono studi sul condizionamento dell'immunità (ciclosporina) con controllo nell'uomo oltre il proof-of-concept PMID 29610294 (Goebel 2002, Sch»: esito SMENTITA. titolo: Learned immunosuppressive placebo responses in renal transplant patients.; anno: 2018; popolazione: 30 pazienti trapiantati renali; n: 30; disegno: Pre/post; condizionamento gustativo con CsA/immunosoppressori come US; nell'abstract non compare un gruppo di controllo concorrente; risultato: Riduzione della capacità proliferativa dei linfociti T T durante la fase di evocazione rispetto alla cinetica basale.; sovrapposizione: è il proof-of-concept di riferimento. Nell'abstract non risulta un controllo concorrente: è coerente con la premessa dell'affermazione.; verificata: True",
-              "livello": "sperimentale",
-              "fonte": {
-                "tipo": "PMID",
-                "id": "29610294",
-                "verificata": true,
-                "url": "https://pubmed.ncbi.nlm.nih.gov/29610294/"
-              },
-              "prova": "Controllo indipendente del giro 3 su abstract PubMed o registro; testo integrale non letto."
-            },
-            {
-              "testo": "Affermazione negativa «Nessuna replica diretta del paradigma di Colloca e Benedetti 2009 di apprendimento osservativo (PMID 19278785) con gruppi indipendenti.»: esito SMENTITA. titolo: The Effect of the Type and Colour of Placebo Stimuli on Placebo Effects Induced by Observational Learning.; anno: 2016; popolazione: Adulti (gruppo non specificato nell'abstract); n: non riportato nell'abstract; disegno: RCT; 3 gruppi sperimentali osservano un modello con luci verdi/rosse o cerchi/quadrati; 2 gruppi di controllo; dichiarato come replica ed estensione; risultato: Il placebo da osservazione produce analgesia rispetto ai controlli, indipendentemente dal tipo o dal colore dello stimolo.; sovrapposizione: Replica con gruppo indipendente (Jagiellonian University, Cracovia) dell'apprendimento osservativo con luci verde/rosso del paradigma Colloca 2009. Differenze: stimoli, ",
+              "testo": "Affermazione negativa «Nessuna replica diretta del paradigma di Colloca e Benedetti 2009 di apprendimento osservativo (PMID 19278785) con gruppi indipendenti.»: esito SMENTITA. titolo: The Effect of the Type and Colour of Placebo Stimuli on Placebo Effects Induced by Observational Learning.; anno: 2016; popolazione: Adulti (gruppo non specificato nell'abstract); n: non riportato nell'abstract; disegno: RCT; 3 gruppi sperimentali osservano un modello con luci verdi/rosse o cerchi/quadrati; 2 gruppi di controllo; dichiarato come replica ed estensione; risultato: Il placebo da osservazione produce analgesia rispetto ai controlli, indipendentemente dal tipo o dal colore dello stimolo.; sovrapposizione: Replica con gruppo indipendente (Jagiellonian University, Cracovia) dell'apprendimento osservativo con luci verde/rosso del paradigma Colloca 2009. Differenze: stimoli, colori ed estensioni; la replica non è letterale.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1463,7 +1406,7 @@
               "prova": "Controllo indipendente del giro 3 su abstract PubMed o registro; testo integrale non letto."
             },
             {
-              "testo": "Affermazione negativa «Nessuna replica diretta del paradigma di Colloca e Benedetti 2009 di apprendimento osservativo (PMID 19278785) con gruppi indipendenti.»: esito SMENTITA. titolo: The effect of the sex of a model on nocebo hyperalgesia induced by social observational learning.; anno: 2013; popolazione: Adulti (gruppi di donne e di uomini); n: non riportato nell'abstract; disegno: 4 gruppi sperimentali e 2 di controllo; luci verde/rossa; dichiarato come replica ed estensione di Colloca 2009; risultato: L'osservazione produce nocebo (iperalgesia) e non analgesia placebo; il nocebo è maggiore dopo il modello maschile.; sovrapposizione: Gruppo indipendente, stesso paradigma di luci; la direzione dell'effetto è opposta a quella originale: replica parziale.; verificata: True",
+              "testo": "Affermazione negativa «Nessuna replica diretta del paradigma di Colloca e Benedetti 2009 di apprendimento osservativo (PMID 19278785) con gruppi indipendenti.»: esito SMENTITA. titolo: The effect of the sex of a model on nocebo hyperalgesia induced by social observational learning.; anno: 2013; popolazione: Adulti (gruppi di donne e di uomini); n: non riportato nell'abstract; disegno: 4 gruppi sperimentali e 2 di controllo; luci verde/rossa; dichiarato come replica ed estensione di Colloca 2009; risultato: L'osservazione produce nocebo (iperalgesia) e non analgesia placebo; il nocebo è maggiore dopo il modello maschile.; sovrapposizione: Gruppo indipendente, stesso paradigma di luci; la direzione dell'effetto è opposta a quella originale: replica parziale.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1474,7 +1417,7 @@
               "prova": "Controllo indipendente del giro 3 su abstract PubMed o registro; testo integrale non letto."
             },
             {
-              "testo": "Affermazione negativa «Nessuna replica diretta del paradigma di Colloca e Benedetti 2009 di apprendimento osservativo (PMID 19278785) con gruppi indipendenti.»: esito SMENTITA. titolo: The Effect of the Model's Social Status on Placebo Analgesia Induced by Social Observational Learning.; anno: 2022; popolazione: Volontari sani; n: non riportato nell'abstract; disegno: RCT a 3 gruppi (modello di status alto, modello di status basso, controllo senza video); stimoli blu/arancio; risultato: Analgesia placebo indotta in entrambi i gruppi sperimentali rispetto al controllo; nessuna differenza tra modelli di status alto e basso.; sovrapposizione: Gruppo indipendente (Jagiellonian University); stessa famiglia di paradigma (osservazione di un modello che valuta stimoli come meno dolorosi). Estensione, non replica letterale.; verificata: True",
+              "testo": "Affermazione negativa «Nessuna replica diretta del paradigma di Colloca e Benedetti 2009 di apprendimento osservativo (PMID 19278785) con gruppi indipendenti.»: esito SMENTITA. titolo: The Effect of the Model's Social Status on Placebo Analgesia Induced by Social Observational Learning.; anno: 2022; popolazione: Volontari sani; n: non riportato nell'abstract; disegno: RCT a 3 gruppi (modello di status alto, modello di status basso, controllo senza video); stimoli blu/arancio; risultato: Analgesia placebo indotta in entrambi i gruppi sperimentali rispetto al controllo; nessuna differenza tra modelli di status alto e basso.; sovrapposizione: Gruppo indipendente (Jagiellonian University); stessa famiglia di paradigma (osservazione di un modello che valuta stimoli come meno dolorosi). Estensione, non replica letterale.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1709,7 +1652,7 @@
           }
         },
         {
-          "cosa": "Condizionamento classico: studio sperimentale su animali: ratti maschi; n non riportato; condizionamento CTA con CsA; rievocazione dopo 14 e 30 giorni vs controlli; esito: avversione al gusto (comportamentale); IFN-gamma (oggettivo). Risultato: CTA marcata a 14 e 30 giorni; IFN-gamma soppresso a entrambi i tempi; numeri non nell'abstract (2019). Limite: unico dato di durata lunga, nell'animale; nessun dato umano sulla durata",
+          "cosa": "Condizionamento classico: studio sperimentale su animali: ratti maschi; n non riportato; condizionamento CTA con CsA; rievocazione dopo 14 e 30 giorni vs controlli; esito: avversione al gusto (comportamentale); IFN-gamma (oggettivo). Risultato: CTA marcata a 14 e 30 giorni; IFN-gamma soppresso a entrambi i tempi; numeri non nell'abstract (2019). Limite: unico dato di durata lunga, nell'animale; nell'uomo il giro 3 ha trovato persistenza di 4-7 giorni in sani (PMID 16701952) ed estinzione dopo 14 riesposizioni nel condizionamento immunitario (PMID 24699032)",
           "esito": "riuscito",
           "ragione": "Testo corretto dopo la rilettura. Rilettura indipendente sull'abstract o sul registro: PubMed riletto (2019). Coerenti: CTA marcata a 14 e 30 giorni; IFN-gamma soppresso a entrambi i tempi; dato di durata solo nell'animale. Errore minore: 'maschi' non è nell'abstract. n non nell'abstract. DOI 10.1016/j.bbr.2019.112208.",
           "fonte": {
@@ -1775,7 +1718,7 @@
           }
         },
         {
-          "cosa": "Apprendimento osservativo: RCT: soggetti (condizione di salute non dichiarata nell'abstract); n non riportato; tre gruppi: osservazione di un modello (simulatore) con luce verde associata ad analgesia; condizionamento con riduzione nascosta dello stimolo; suggestione verbale. Non risulta un gruppo senza trattamento nell'abstract; esito: NRS del dolore (soggettivo); frequenza cardiaca; empatia misurata come tratto. Risultato: non nell'abstract (n e dimensioni dell'effetto non riportati). Dichiarato: osservazione produce effetti sostanziali simili al condizionamento; suggestione verbale produce effetti significativamente minori; risposte correlate positivamente all'empatia (2009). Limite: studio originale del paradigma; n e statistiche non nell'abstract; il modello era un simulatore; nessuna replica diretta trovata",
+          "cosa": "Apprendimento osservativo: RCT: soggetti (condizione di salute non dichiarata nell'abstract); n non riportato; tre gruppi: osservazione di un modello (simulatore) con luce verde associata ad analgesia; condizionamento con riduzione nascosta dello stimolo; suggestione verbale. Non risulta un gruppo senza trattamento nell'abstract; esito: NRS del dolore (soggettivo); frequenza cardiaca; empatia misurata come tratto. Risultato: non nell'abstract (n e dimensioni dell'effetto non riportati). Dichiarato: osservazione produce effetti sostanziali simili al condizionamento; suggestione verbale produce effetti significativamente minori; risposte correlate positivamente all'empatia (2009). Limite: studio originale del paradigma; n e statistiche non nell'abstract; il modello era un simulatore; repliche trovate dal giro 3: PMID 27362552, 34633464",
           "esito": "riuscito",
           "ragione": "Testo corretto dopo la rilettura. Rilettura indipendente sull'abstract o sul registro: Riletto PubMed: RCT (Pain, 2009 lug; epub 2009-03-10), tre gruppi: osservazione di un simulatore con luce verde; condizionamento con riduzione nascosta; suggestione verbale. Abstract: osservazione produce risposte sostanziali simili al condizionamento; suggestione significativamente minore; risposte correlate positivamente all'empatia (coerente). n e dimensioni dell'effetto non nell'abstract (confermato). Nessun gruppo senza trattamento nell'abstract (confermato). Correzione: l'abstract non dice 'sani', quindi la popolazione 'sani' non è verificata.",
           "fonte": {
@@ -2351,9 +2294,9 @@
         {
           "domanda": "Esiste un RCT umano con paradigma 'analgesico vero somministrato per più giorni, poi sostituito da inerte' (o condizionamento farmacologico equivalente), con gruppo di controllo, esito di dolore clinico e follow-up di almeno una settimana, che mostri analgesia persistente dal placebo? Se manca, qual è il dato più vicino? Il condizionamento implicito (28750001, 29016984) è stato replicato da gruppi indipendenti? RIFORMULATA: la domanda mescola due costrutti diversi, (a) condizionamento coperto/ingannevole e (b) open-label (placebo dichiarato). Li verifico separatamente perchè i risultati e le implicazioni cliniche differiscono. Il quesito 'analgesia persistente' richiede una fase di test solo-inerte dopo il condizionamento, non solo un effetto durante la somministrazione.",
           "verdetto": "PARZIALMENTE FATTO",
-          "verifica": "(a) COVERT, dolore sperimentale, sessione singola: PMID 9870976 (Amanzio & Benedetti 1999, J Neurosci; ischemia arto, n non riportato nell'abstract): il condizionamento con ketorolac da solo produce risposta placebo non reversibile da naloxone; il condizionamento con morfina da solo produce risposta reversibile da naloxone; durata del follow-up non riportata nell'abstract (nessun dato oltre la sessione). PMID 12764120 (Benedetti 2003, J Neurosci; volontari sani e pazienti Parkinson): il condizionamento è annullato dalle suggestioni verbali opposte; il ketorolac compare solo tra i MeSH, non nell'abstract. PMID 19278785 (Colloca & Benedetti 2009, Pain): apprendimento per osservazione sociale, confrontato con condizionamento diretto, sessione singola. Condizionamento implicito: PMID 28750001 (Babel et al. 2017, PLoS One; 42 sani, 3 gruppi, 96 stimoli elettrici, luci colorate): analgesia significativa nel gruppo placebo solo nella fase di test; attesa e paura non predicono l'analgesia; sessione singola, nessun follow-up. PMID 29016984 (Babel et al. 2018, Pain Med; 90 donne, condizionamento nascosto vs aperto vs controllo): analgesia significativa solo nel gruppo nascosto; sessione singola. Entrambi sono dello stesso gruppo di ricerca (Jagiellonian, Cracovia). Nessuna replica indipendente di questi due studi specifici è stata trovata con le ricerche eseguite. Replica indipendente di tipo concettuale: PMID 19692178 e PMID 20331992 (Morton et al., Manchester; condizionamento con crema sham; vedi D2); PMID 37468025 (van Lennep et al. 2023, J Pain; 206 sani, dolore da calore, TENS inattivo): analgesia placebo indotta nei gruppi con 2 o 3 tecniche di apprendimento; l'abstract non dichiara significativo il solo condizionamento. PMID 42469238 (Spisak et al. 2026, Nat Commun): meta-analisi IPD di 16 studi within-subject (n=409) che conferma l'effetto del condizionamento aggiunto alle istruzioni; non è un nuovo trial. (b) OPEN-LABEL con gruppo di controllo e follow-up: PMID 33449503 (Flowers et al. 2021, Pain; RCT, COLP vs TAU dopo chirurgia spinale; POD 1-17): morfina equivalente -14,5 mg/die (IC95% da -26,8 a -2,2), circa -30%; dolore peggiore -1,0 punti su 0-10 (IC95% da -2,0 a -0,1); dolore medio -0,8 (IC95% da -1,7 a +0,2), NON significativo. PMID 32766465 (Morales-Quezada et al. 2020, Pain Rep; pilot, n=20, 10 vs 10, 6 giorni, inpatient SCI/politrauma): riduzione oppioidi significativa; dolore significativo nel gruppo COLP (P=0,005), differenza tra gruppi non riportata nell'abstract. (c) FARMACOLOGICO non dolore: PMID 37043203 (Belcher et al. 2023, JAMA Netw Open; n=131; metadone + pillola placebo condizionata vs TAU, 12 settimane): dose di metadone a 90 giorni 79,4 vs 83,1 mg (P=0,43), ritenzione in trattamento 77,9% vs 61,1% (P=0,04). (d) Registro: NCT05351333 (COLP per oppioidi in riabilitazione intensiva; 66 arruolati; attivo non reclutante; completamento previsto 2026-07-31; esito primario MEDC a 6 giorni; nessun risultato pubblicato). NCT04973748 (COLP peri-operatorio testa-collo; 9 arruolati; completato 2024-06; protocollo PMID 37419646 che prevede 5 giorni di condizionamento e follow-up fino a 6 mesi; nessun risultato pubblicato trovato: fonte non reperita). NCT04646460 (social modeling e condizionamento con crema inerte, non ancora reclutante, inizio 2026-12). Protocolli: PMID 40413049 (OLP tapering morfina, 6-9 settimane, NCT06350786), PMID 40536435 (COLP AIS, n=64, follow-up 6 settimane). (e) Animale negativo: PMID 34320522 (Boorman & Keay 2021; ratti CCI; morfina scalata 8-12 mg/kg; 0/12 ratti placebo con analgesia). Non trovato: uno studio RCT umano con dolore clinico, condizionamento coperto o farmaco-inerte, gruppo di controllo e follow-up di almeno 7 giorni che mostri analgesia persistente dal placebo.",
-          "disegno": "RCT a 4 bracci in adulti con dolore postoperatorio o cronico che assumono oppioidi o FANS a dose stabile (n=80 per braccio, 320 totali; calcolo: SD 2,0 su NRS 0-10, differenza minima attesa 1,0 punto, alfa 0,05 bilaterale, potenza 80% ~63 per braccio più 20% di perdite). Bracci: (1) condizionamento coperto: 7 giorni di farmaco attivo (es. morfina o ketorolac a dose fissa) abbinato a uno stimolo distintivo (es. capsula di colore specifico, odore); (2) solo inerte con stimolo, senza condizionamento farmacologico (controllo del solo segnale); (3) nessun trattamento (controllo naturale); (4) condizionamento open-label dichiarato (aggiunto per confronto con lo studio di Flowers 2021). Fase di test: giorni 8-14, solo inerte per tutti i bracci con stimolo. Esito primario: dolore peggiore NRS 0-10 al giorno 8 (media dei giorni 8-14), bracci (1) vs (3). Esiti secondari: consumo di oppioidi, dolore medio, reversibilità con naloxone in un sottogruppo. Durata: 14 giorni (follow-up 14 giorni dopo l'ultima dose attiva).",
-          "falsificazione": "Ipotesi: il condizionamento farmaco-inerte produce analgesia persistente. Smentita se, nei giorni 8-14 (solo inerte), la differenza (braccio 1 meno braccio 3) sul dolore peggiore NRS 0-10 ha limite superiore dell'IC95% < 0,5 punti. Un limite superiore >= 0,5 non smentisce, ma richiede replica. Per il confronto open-label (braccio 4 vs TAU) stessa soglia. Clopper-Pearson non applicabile: l'esito è continuo.",
+          "verifica": "(a) COVERT, dolore sperimentale, sessione singola: PMID 9870976 (Amanzio & Benedetti 1999, J Neurosci; ischemia arto, n non riportato nell'abstract): il condizionamento con ketorolac da solo produce risposta placebo non reversibile da naloxone; il condizionamento con morfina da solo produce risposta reversibile da naloxone; durata del follow-up non riportata nell'abstract (nessun dato oltre la sessione). PMID 12764120 (Benedetti 2003, J Neurosci; volontari sani e pazienti Parkinson): il condizionamento è annullato dalle suggestioni verbali opposte; il ketorolac compare solo tra i MeSH, non nell'abstract. PMID 19278785 (Colloca & Benedetti 2009, Pain): apprendimento per osservazione sociale, confrontato con condizionamento diretto, sessione singola. Condizionamento implicito: PMID 28750001 (Babel et al. 2017, PLoS One; 42 sani, 3 gruppi, 96 stimoli elettrici, luci colorate): analgesia significativa nel gruppo placebo solo nella fase di test; attesa e paura non predicono l'analgesia; sessione singola, nessun follow-up. PMID 29016984 (Babel et al. 2018, Pain Med; 90 donne, condizionamento nascosto vs aperto vs controllo): analgesia significativa solo nel gruppo nascosto; sessione singola. Entrambi sono dello stesso gruppo di ricerca (Jagiellonian, Cracovia). Nessuna replica indipendente di questi due studi specifici è stata trovata con le ricerche eseguite. Replica indipendente di tipo concettuale: PMID 19692178 e PMID 20331992 (Morton et al., Manchester; condizionamento con crema sham; vedi D2); PMID 37468025 (van Lennep et al. 2023, J Pain; 206 sani, dolore da calore, TENS inattivo): analgesia placebo indotta nei gruppi con 2 o 3 tecniche di apprendimento; l'abstract non dichiara significativo il solo condizionamento. PMID 42469238 (Spisak et al. 2026, Nat Commun): meta-analisi IPD di 16 studi within-subject (n=409) che conferma l'effetto del condizionamento aggiunto alle istruzioni; non è un nuovo trial. (b) OPEN-LABEL con gruppo di controllo e follow-up: PMID 33449503 (Flowers et al. 2021, Pain; RCT, COLP vs TAU dopo chirurgia spinale; POD 1-17): morfina equivalente -14,5 mg/die (IC95% da -26,8 a -2,2), circa -30%; dolore peggiore -1,0 punti su 0-10 (IC95% da -2,0 a -0,1); dolore medio -0,8 (IC95% da -1,7 a +0,2), NON significativo. PMID 32766465 (Morales-Quezada et al. 2020, Pain Rep; pilot, n=20, 10 vs 10, 6 giorni, inpatient SCI/politrauma): riduzione oppioidi significativa; dolore significativo nel gruppo COLP (P=0,005), differenza tra gruppi non riportata nell'abstract. (c) FARMACOLOGICO non dolore: PMID 37043203 (Belcher et al. 2023, JAMA Netw Open; n=131; metadone + pillola placebo condizionata vs TAU, 12 settimane): dose di metadone a 90 giorni 79,4 vs 83,1 mg (P=0,43), ritenzione in trattamento 77,9% vs 61,1% (P=0,04). (d) Registro: NCT05351333 (COLP per oppioidi in riabilitazione intensiva; 66 arruolati; attivo non reclutante; completamento previsto 2026-07-31; esito primario MEDC a 6 giorni; nessun risultato pubblicato). NCT04973748 (COLP peri-operatorio testa-collo; 9 arruolati; completato 2024-06; protocollo PMID 37419646 che prevede 5 giorni di condizionamento e follow-up fino a 6 mesi; nessun risultato pubblicato trovato: fonte non reperita). NCT04646460 (social modeling e condizionamento con crema inerte, non ancora reclutante, inizio 2026-12). Protocolli: PMID 40413049 (OLP tapering morfina, 6-9 settimane, NCT06350786), PMID 40536435 (COLP AIS, n=64, follow-up 6 settimane). (e) Animale negativo: PMID 34320522 (Boorman & Keay 2021; ratti CCI; morfina scalata 8-12 mg/kg; 0/12 ratti placebo con analgesia). Non trovato: uno studio RCT umano con dolore clinico, condizionamento coperto o farmaco-inerte, gruppo di controllo e follow-up di almeno 7 giorni che mostri analgesia persistente dal placebo. Il giro 3 ha trovato anche l'articolo originale di Colloca e Benedetti (Pain 2006, PMID 16701952: persistenza di 4-7 giorni in sani) e un RCT crociato piccolo con sostituzione della morfina con placebo nel dolore cronico (PMID 15773875, n=10, effetti qualitativi).",
+          "disegno": "RCT a quattro bracci in dolore clinico: (A) analgesico con cue, poi cue con inerte; (B) cue con inerte senza condizionamento; (C) nessun trattamento; (D) solo suggestione verbale; esito primario dolore NRS 0-10 a 7 giorni, con farmaco di salvataggio come co-esito etico; confronto primario A contro B.",
+          "falsificazione": "Beneficio = punteggio NRS del braccio B meno quello del braccio A (positivo = A migliore). Ipotesi smentita se il limite superiore dell'IC al 95% del beneficio è sotto 0,5 punti; sostenuta se il limite inferiore è sopra 0,5; altrimenti inconcludente. Con una deviazione standard ipotizzata di 2,0 punti (non da fonti) servono circa 250 per braccio perché la semiampiezza dell'IC sia circa 0,35.",
           "fonti": [
             {
               "tipo": "PMID",
@@ -2407,49 +2350,49 @@
             {
               "tipo": "PMID",
               "id": "33449503",
-              "verificata": true,
+              "verificata": false,
               "nota": "Flowers et al. 2021, Pain: COLP vs TAU spina, POD 1-17, dolore medio NS",
               "url": "https://pubmed.ncbi.nlm.nih.gov/33449503/"
             },
             {
               "tipo": "PMID",
               "id": "32766465",
-              "verificata": true,
+              "verificata": false,
               "nota": "Morales-Quezada et al. 2020, Pain Rep: COLP pilot n=20, 6 giorni",
               "url": "https://pubmed.ncbi.nlm.nih.gov/32766465/"
             },
             {
               "tipo": "PMID",
               "id": "37043203",
-              "verificata": true,
+              "verificata": false,
               "nota": "Belcher et al. 2023, JAMA Netw Open: C-OLP con metadone, 90 giorni, non dolore",
               "url": "https://pubmed.ncbi.nlm.nih.gov/37043203/"
             },
             {
               "tipo": "PMID",
               "id": "37419646",
-              "verificata": true,
+              "verificata": false,
               "nota": "Trakimas et al. 2023, BMJ Open: protocollo COLP testa-collo (NCT04973748)",
               "url": "https://pubmed.ncbi.nlm.nih.gov/37419646/"
             },
             {
               "tipo": "PMID",
               "id": "40413049",
-              "verificata": true,
+              "verificata": false,
               "nota": "Carratta et al. 2025, BMJ Open: protocollo OLP tapering morfina (NCT06350786)",
               "url": "https://pubmed.ncbi.nlm.nih.gov/40413049/"
             },
             {
               "tipo": "PMID",
               "id": "40536435",
-              "verificata": true,
+              "verificata": false,
               "nota": "Furie et al. 2025, Pain Manag: protocollo COLP scoliosi, n=64",
               "url": "https://pubmed.ncbi.nlm.nih.gov/40536435/"
             },
             {
               "tipo": "PMID",
               "id": "34320522",
-              "verificata": true,
+              "verificata": false,
               "nota": "Boorman & Keay 2021, Behav Pharmacol: ratti, morfina scalata, 0/12 placebo",
               "url": "https://pubmed.ncbi.nlm.nih.gov/34320522/"
             },
@@ -2463,14 +2406,14 @@
             {
               "tipo": "NCT",
               "id": "NCT04973748",
-              "verificata": true,
+              "verificata": false,
               "nota": "COLP testa-collo: completato, n=9, nessun risultato pubblicato",
               "url": "https://clinicaltrials.gov/study/NCT04973748"
             },
             {
               "tipo": "NCT",
               "id": "NCT04646460",
-              "verificata": true,
+              "verificata": false,
               "nota": "Social modeling e condizionamento: non ancora reclutante, inizio 2026-12",
               "url": "https://clinicaltrials.gov/study/NCT04646460"
             }
@@ -2481,26 +2424,26 @@
           "verdetto": "PARZIALMENTE FATTO",
           "verifica": "Test-retest diretti con placebo condizionato (dolore sperimentale, sani): PMID 19692178 (Morton et al. 2009, Pain; due sessioni con crema sham condizionata): correlazione tra sessioni nel gruppo sham R2=0,55 (p<0,001; r equivalente circa 0,74 se lineare); n non riportato nell'abstract; ottimismo disposizionale e bassa ansia di stato predicono la risposta; nessun braccio senza trattamento nel confronto tra sessioni, quindi carry-over e stabilità individuale non separabili. PMID 20331992 (Morton et al. 2010, Neuropsychologia): studio di riproducibilità con seconda sessione a >=2 settimane; cambiamento significativo dei potenziali evocati dopo placebo; nel gruppo sham i responsi anticipatori sono minori nella sessione 2, correlati con la riduzione dell'ansia di stato; effetto riportato per almeno 6 settimane; nessun ICC riportato. Predittori di variabilità intra-soggetto: PMID 39161417 (Agostinho et al. 2024, Pain Rep; 33 volontari sani test-retest a una settimana, 30 interrater): FAST R2 r=0,461, ICC=0,385; FAST ICC r=0,605, ICC=0,539; interrater ICC 0,33-0,34. Consistenza tra protocolli diversi nello stesso individuo: PMID 23935833 (Kong et al. 2013, PLoS One; 48 sani, crossover 5 sessioni; pillola placebo verbale, agopuntura sham, condizionamento con cue visivo): nessuna associazione significativa tra effetto della pillola placebo ed effetto del condizionamento; agopuntura sham e agopuntura reale correlate; r non riportati nell'abstract. Conclusione degli autori: risposta placebo di tipo stato, non tratto. Analogo farmacologico: PMID 23438853 (King et al. 2013, Pain; 4 sessioni, 2 con farmaco e 2 con placebo; morfina n=52, pentazocina n=49): stabilità test-retest moderata per dolore ischemico, dipendente dalla modalità per calore e pressione; coefficienti non riportati nell'abstract. Varianza genetica: PMID 31620030 (pilot twin study 2019; 25 coppie MZ, 14 DZ): effetto placebo significativo ma ereditabilità trascurabile; influenza individuale di apprendimento dominante; studio trasversale, non test-retest. Marcatore del cambiamento nel braccio neutro: fonte riletta solo in titolo e parte dell'abstract (PMID 31770471, Eur J Pain 2020): il cambiamento pre-post con crema inerte predice la risposta placebo/nocebo in questo e in due dataset indipendenti; numeri non riportati. Cross-sectional: PMID 14976306 (Wager 2004, Science) e PMID 17578917 (Wager 2007, PNAS): correlati cerebrali, nessun test-retest. Levine 1978 (PMID 80579, Lancet): risponditori al primo placebo identificati nella stessa sessione; non test-retest tra giorni. Bruehl 2019 (PMID 30640659): due sessioni placebo-morfina; ICC >0,93 riguarda il questionario HOME, non la risposta placebo. Non trovato: studio con n >= 100 e ICC riportato sulla risposta placebo analgesica condizionata in più sessioni con braccio senza trattamento.",
           "disegno": "Studio prospettico test-retest in volontari sani o pazienti con dolore lieve (n=150 arruolati, 120 valutabili; con k=2 sessioni, r atteso circa 0,5 e IC95% ampio circa +/-0,13 per ICC). Due sessioni distanziate di 2-4 settimane; in ciascuna, tre braccia randomizzate e intra-soggetto (ordine bilanciato): placebo condizionato con crema inerte, placebo verbale senza condizionamento, nessun trattamento. Modalità di dolore: calore, pressione, ischemia (ordine fisso). Esito primario: ICC(2,1) dell'effetto placebo (placebo meno nessun trattamento, dolore 0-100) tra sessione 1 e 2. Esiti secondari: r di Pearson tra sessioni per ciascuna modalità; correlazione tra effetti placebo tra modalità nello stesso individuo; ansia di stato e aspettativa come covariate. Ripetizione con gruppo di controllo senza condizionamento per separare il carry-over dell'effetto dalla stabilità individuale.",
-          "falsificazione": "Ipotesi: esiste una risposta placebo stabile nello stesso individuo. Smentita se l'ICC(2,1) dell'effetto placebo tra sessioni ha limite superiore dell'IC95% < 0,30 (stabilità assente o molto bassa), oppure se, nel braccio senza condizionamento, l'ICC dell'effetto placebo ha limite superiore >= 0,30 (cioè la stabilità non dipende dal condizionamento). Un ICC con IC95% che include 0,30 non è sufficiente a confermare nè a smentire: va replicato con n maggiore. Clopper-Pearson non applicabile.",
+          "falsificazione": "Ipotesi primaria (la risposta placebo è stabile nella stessa persona nello stesso paradigma): smentita se il limite superiore dell'IC al 95% dell'ICC(2,1) è sotto 0,30; sostenuta se il limite inferiore è sopra 0,40; altrimenti inconcludente. Ipotesi secondaria, separata (la stabilità dipende dal condizionamento): sostenuta solo se l'ICC del braccio condizionato supera quello del braccio verbale di almeno 0,20 con IC al 95% della differenza che esclude 0; non cambia il verdetto primario.",
           "fonti": [
             {
               "tipo": "PMID",
               "id": "19692178",
-              "verificata": true,
+              "verificata": false,
               "nota": "Morton et al. 2009, Pain: R2=0,55 tra sessioni, crema sham condizionata",
               "url": "https://pubmed.ncbi.nlm.nih.gov/19692178/"
             },
             {
               "tipo": "PMID",
               "id": "20331992",
-              "verificata": true,
+              "verificata": false,
               "nota": "Morton et al. 2010, Neuropsychologia: riproducibilità a >=2 settimane, EEG",
               "url": "https://pubmed.ncbi.nlm.nih.gov/20331992/"
             },
             {
               "tipo": "PMID",
               "id": "39161417",
-              "verificata": true,
+              "verificata": false,
               "nota": "Agostinho et al. 2024, Pain Rep: test-retest FAST, ICC 0,385 e 0,539",
               "url": "https://pubmed.ncbi.nlm.nih.gov/39161417/"
             },
@@ -2514,14 +2457,14 @@
             {
               "tipo": "PMID",
               "id": "23438853",
-              "verificata": true,
+              "verificata": false,
               "nota": "King et al. 2013, Pain: stabilità analgesia morfina e pentazocina, 4 sessioni",
               "url": "https://pubmed.ncbi.nlm.nih.gov/23438853/"
             },
             {
               "tipo": "PMID",
               "id": "31620030",
-              "verificata": true,
+              "verificata": false,
               "nota": "Pilot twin study 2019, Front Psychiatry: ereditabilità trascurabile del placebo",
               "url": "https://pubmed.ncbi.nlm.nih.gov/31620030/"
             },
@@ -2535,7 +2478,7 @@
             {
               "tipo": "PMID",
               "id": "30640659",
-              "verificata": true,
+              "verificata": false,
               "nota": "Bruehl et al. 2019: ICC del questionario HOME, non risposta placebo",
               "url": "https://pubmed.ncbi.nlm.nih.gov/30640659/"
             },
@@ -2549,14 +2492,14 @@
             {
               "tipo": "PMID",
               "id": "14976306",
-              "verificata": true,
+              "verificata": false,
               "nota": "Wager et al. 2004, Science: correlati fMRI del placebo",
               "url": "https://pubmed.ncbi.nlm.nih.gov/14976306/"
             },
             {
               "tipo": "PMID",
               "id": "17578917",
-              "verificata": true,
+              "verificata": false,
               "nota": "Wager et al. 2007, PNAS: mu-oppioidi e placebo, PET",
               "url": "https://pubmed.ncbi.nlm.nih.gov/17578917/"
             },
@@ -2579,21 +2522,21 @@
         {
           "domanda": "Esiste uno studio sull'uomo in cui l'osservazione di un altro che trae beneficio induce un effetto placebo su prurito, insonnia o nausea? (cerca con: itch, scratching, sleep, nausea, vomiting, social learning, vicarious, modeling, Schedlowski, Bartels, van Laarhoven)",
           "verdetto": "PARZIALMENTE FATTO",
-          "verifica": "PRURITO. Esistono esperimenti umani di apprendimento osservativo sul prurito, ma non nella direzione richiesta (beneficio osservato -> effetto placebo). PMID 33320279 (Blythe et al., 2021, RCT, n=58 donne sane, prurito da cowhage): il condizionamento classico con gel inerte ha prodotto un effetto nocebo significativo rispetto al condizionamento simulato; l'apprendimento osservativo (video del paradigma di condizionamento) NON ha prodotto effetto. PMID 37798390 (van de Burgt et al., 2023, Sci Rep, VR in sani e in persone con malattia cutanea cronica): guardare scratching altrui aumenta prurito e grattamento (contagious itch), ma non c'è un trattamento placebo. PMID 36718994 (Blythe et al., 2023, Pain, meta-analisi): include l'apprendimento osservativo per dolore e prurito in sani, ma nell'abstract i numeri per l'apprendimento osservativo non sono riportati; per la sola suggestione verbale sul prurito k=7, g=0,14. PMID 38699574 (Klauss et al., 2024, Front Psychol, revisione sistematica): 21 studi di apprendimento osservativo su dolore e prurito; effetto placebo complessivo d=0,79 (range -0,36 a 1,58), non separato per prurito nell'abstract. PMID 29947820 (Tekampe et al., 2018, Hautarzt): revisione narrativa in tedesco che cita l'apprendimento osservativo nel prurito contagioso. INSONNIA: nessuno studio umano trovato. Ricerche: 'placebo sleep observation others' (26 risultati, nessun pertinente tra quelli letti), 'nocebo sleep observed others expectation' (0 risultati), 'placebo insomnia sleep randomized controlled' (1588 risultati, non pertinenti per titolo; non letti tutti). NAUSEA: nessuno studio umano trovato. PMID 37545429 (Zhang et al., 2024, CNS Neurosci Ther) è un modello animale (ratto) di nocebo nausea con apprendimento osservativo e condizionamento. Ricerca 'observational learning nausea' (13 risultati, letti solo quelli con titolo chiaramente non pertinente) e 'nocebo observation video healthy volunteers nausea or vomiting' (114958 risultati, non tutti letti). Controllo: l'affermazione del testo di partenza 'nessuno studio umano su prurito' è inesatta per il prurito (esistono studi umani di apprendimento osservativo sul prurito, con direzione nocebo e risultato nullo per l'osservazione). Cosa manca davvero: uno studio umano con osservazione di un modello che riceve un trattamento inerte presentato come efficace e misura del prurito o della nausea o del sonno versus controllo senza osservazione. Domanda ben posta come formulata; la parte 'trae beneficio' non è coperta dal disegno di 33320279, che è nocebo.",
+          "verifica": "PRURITO. Esistono esperimenti umani di apprendimento osservativo sul prurito, ma non nella direzione richiesta (beneficio osservato -> effetto placebo). PMID 33320279 (Blythe et al., 2021, RCT, n=58 donne sane, prurito da cowhage): il condizionamento classico con gel inerte ha prodotto un effetto nocebo significativo rispetto al condizionamento simulato; l'apprendimento osservativo (video del paradigma di condizionamento) NON ha prodotto effetto. PMID 37798390 (van de Burgt et al., 2023, Sci Rep, VR in sani e in persone con malattia cutanea cronica): guardare scratching altrui aumenta prurito e grattamento (contagious itch), ma non c'è un trattamento placebo. PMID 36718994 (Blythe et al., 2023, Pain, meta-analisi): include l'apprendimento osservativo per dolore e prurito in sani, ma nell'abstract i numeri per l'apprendimento osservativo non sono riportati; per la sola suggestione verbale sul prurito k=7, g=0,14. PMID 38699574 (Klauss et al., 2024, Front Psychol, revisione sistematica): 21 studi di apprendimento osservativo su dolore e prurito; effetto placebo complessivo d=0,79 (range -0,36 a 1,58), non separato per prurito nell'abstract. PMID 29947820 (Tekampe et al., 2018, Hautarzt): revisione narrativa in tedesco che cita l'apprendimento osservativo nel prurito contagioso. INSONNIA: nessuno studio umano trovato. Ricerche: 'placebo sleep observation others' (26 risultati, nessun pertinente tra quelli letti), 'nocebo sleep observed others expectation' (0 risultati), 'placebo insomnia sleep randomized controlled' (1588 risultati, non pertinenti per titolo; non letti tutti). NAUSEA: nessuno studio umano trovato. PMID 37545429 (Zhang et al., 2024, CNS Neurosci Ther) è un modello animale (ratto) di nocebo nausea con apprendimento osservativo e condizionamento. Ricerca 'observational learning nausea' (13 risultati, letti solo quelli con titolo chiaramente non pertinente) e 'nocebo observation video healthy volunteers nausea or vomiting' (114958 risultati, non tutti letti). Controllo: l'affermazione del testo di partenza 'nessuno studio umano su prurito' è inesatta per il prurito (esistono studi umani di apprendimento osservativo sul prurito, con direzione nocebo e risultato nullo per l'osservazione). Cosa manca davvero: uno studio umano con osservazione di un modello che riceve un trattamento inerte presentato come efficace e misura del prurito o della nausea o del sonno versus controllo senza osservazione. Domanda ben posta come formulata; la parte 'trae beneficio' non è coperta dal disegno di 33320279, che è nocebo. Per la domanda così posta (beneficio osservato su prurito, insonnia, nausea) non è stato trovato nulla: il verdetto PARZIALMENTE FATTO è dato solo perché esistono studi adiacenti (nocebo osservativo sul prurito, prurito contagioso).",
           "disegno": "Studio randomizzato in sani adulti, n circa 100 per braccio (calcolo approssimato: d=0,4, potenza 80%, alfa bilaterale 0,05, circa 98 per gruppo), tre bracci: (1) osservazione di un modello che riceve un cerotto/crema inerte presentato come antipruritico e mostra sollievo; (2) osservazione di un modello che riceve lo stesso trattamento senza indicazione di beneficio (o video neutro); (3) nessuna osservazione, stessa procedura. Prurito: esito primario intensità di prurito evocato (cowhage o istamina) su scala NRS 0-100 nella fase di test versus baseline, con conteggio dei grattamenti come secondario; durata 1 sessione più un follow-up di 1 settimana. Insonnia e nausea: stesso disegno con esito primario latenza di sonno (actigraphy, minuti) per insonnia e punteggio di nausea NRS 0-100 dopo provocazione standardizzata (es. rotazione o motion sickness) per nausea.",
-          "falsificazione": "Prurito: ipotesi smentita se la differenza (placebo osservato meno nessuna osservazione) sull'intensità di prurito NRS 0-100 ha limite superiore dell'IC 95% inferiore a 5 punti. Nausea: ipotesi smentita se la differenza sul punteggio NRS 0-100 ha limite superiore dell'IC 95% inferiore a 5 punti. Insonnia: ipotesi smentita se la differenza nella latenza di sonno ha limite superiore dell'IC 95% inferiore a 5 minuti. In tutti i casi l'ipotesi è smentita anche se il braccio 'modello senza beneficio' non differisce dal braccio di placebo osservato (la componente specifica del beneficio osservato deve superare il braccio di osservazione neutra).",
+          "falsificazione": "Riduzione del sintomo = braccio senza osservazione meno braccio con osservazione del modello che trae beneficio (positivo = beneficio). Ipotesi smentita se il limite superiore dell'IC al 95% della riduzione è sotto 5 punti su NRS 0-100 per prurito e nausea e sotto 5 minuti per la latenza del sonno; sostenuta se il limite inferiore è sopra quella soglia; altrimenti inconcludente. Con deviazione standard ipotizzata di 20 punti servono circa 125 per braccio.",
           "fonti": [
             {
               "tipo": "PMID",
               "id": "33320279",
-              "verificata": true,
+              "verificata": false,
               "nota": "Blythe 2021, Acta Derm Venereol, RCT n=58, nocebo da condizionamento sul prurito, osservazione non significativa. doi:10.2340/00015555-3723 (Secondo PubMed)",
               "url": "https://pubmed.ncbi.nlm.nih.gov/33320279/"
             },
             {
               "tipo": "PMID",
               "id": "37798390",
-              "verificata": true,
+              "verificata": false,
               "nota": "van de Burgt 2023, Sci Rep, VR e prurito contagioso, non placebo. doi:10.1038/s41598-023-42322-8 (Secondo PubMed)",
               "url": "https://pubmed.ncbi.nlm.nih.gov/37798390/"
             },
@@ -2607,14 +2550,14 @@
             {
               "tipo": "PMID",
               "id": "38699574",
-              "verificata": true,
+              "verificata": false,
               "nota": "Klauss 2024, Front Psychol, revisione sistematica di 21 studi OL su dolore e prurito, d=0,79. doi:10.3389/fpsyg.2024.1293975 (Secondo PubMed)",
               "url": "https://pubmed.ncbi.nlm.nih.gov/38699574/"
             },
             {
               "tipo": "PMID",
               "id": "29947820",
-              "verificata": true,
+              "verificata": false,
               "nota": "Tekampe 2018, Hautarzt, revisione narrativa in tedesco sul prurito contagioso. doi:10.1007/s00105-018-4211-9 (Secondo PubMed)",
               "url": "https://pubmed.ncbi.nlm.nih.gov/29947820/"
             },
@@ -2628,42 +2571,42 @@
             {
               "tipo": "PMID",
               "id": "28280205",
-              "verificata": true,
+              "verificata": false,
               "nota": "Yu 2017, Science, contagious itch nei topi (non umano). doi:10.1126/science.aak9748 (Secondo PubMed)",
               "url": "https://pubmed.ncbi.nlm.nih.gov/28280205/"
             },
             {
               "tipo": "PMID",
               "id": "22735614",
-              "verificata": true,
+              "verificata": false,
               "nota": "Feneran 2013, macachi (non umano). doi:10.2340/00015555-1406 (Secondo PubMed)",
               "url": "https://pubmed.ncbi.nlm.nih.gov/22735614/"
             },
             {
               "tipo": "PMID",
               "id": "33077777",
-              "verificata": true,
+              "verificata": false,
               "nota": "Gonzales-Rojas 2020, topi con sindrome X fragile (non umano). doi:10.1038/s41598-020-72891-x (Secondo PubMed)",
               "url": "https://pubmed.ncbi.nlm.nih.gov/33077777/"
             },
             {
               "tipo": "NCT",
               "id": "NCT04646460",
-              "verificata": true,
+              "verificata": false,
               "nota": "Social modeling (osservazione di successo/fallimento) e placebo sul dolore, fMRI, n=120 stimato, non ancora reclutato alla data della lettura: esito dolore, non prurito/sonno/nausea",
               "url": "https://clinicaltrials.gov/study/NCT04646460"
             },
             {
               "tipo": "NCT",
               "id": "NCT05425563",
-              "verificata": true,
+              "verificata": false,
               "nota": "Aspettative e dolore vicario (video di paziente), completato, n=133: esito dolore, non prurito/sonno/nausea",
               "url": "https://clinicaltrials.gov/study/NCT05425563"
             },
             {
               "tipo": "NCT",
               "id": "NCT03897998",
-              "verificata": true,
+              "verificata": false,
               "nota": "Ipoalgesia da osservazione in realta' virtuale con naloxone/soluzione salina, completato, n=211: esito neurale sul dolore, non prurito/sonno/nausea",
               "url": "https://clinicaltrials.gov/study/NCT03897998"
             }
@@ -2674,7 +2617,7 @@
           "verdetto": "PARZIALMENTE FATTO",
           "verifica": "REPLICA DIRETTA DI CZERNIAK 2016: NON TROVATA. PMID 27445878 (Czerniak et al., 2016, Front Psychol, n=122 sani, cold pressor, crema placebo, medico interpretato da attore con due copioni): stile B (attentivo, suggestivo) vs stile A (standard): effetto principale dello stile F=4,30, p=0,040, eta quadro=0,035; interazione stile x responder F=5,21, p=0,024; nei responder allo stile B aumento della soglia di circa 60% (p=0,020). Non c'è un braccio senza trattamento: entrambi i bracci ricevono crema placebo. Responder definiti come aumento >=30% della soglia o tolleranza rispetto al basale, misurato nella stessa sessione; l'abstract indica l'analisi del sottogruppo come post hoc e non riporta una definizione preregistrata, quindi il sottogruppo è definito dopo l'esito. ALTRI STUDI TROVATI: PMID 22169359 (White et al., 2012, Pain, RCT n=221 pazienti con artrosi, consultazione empatica vs non empatica con agopuntura, placebo e mock): l'empatia non ha modificato il dolore (differenza 3,0 mm, IC 95% da -2,2 a 8,2, p=0,26); è un confronto con controllo ma su dolore clinico VAS, non su soglia sperimentale. PMID 28277699 (Howe, Goyer, Crum, 2017, Health Psychol): medico con calore e competenza alti vs bassi, crema inerte con aspettativa positiva o negativa su reazione allergica da prick test istaminico (esito fisiologico, non soglia del dolore); l'abstract indica effetto maggiore con medico caldo e competente; n non riportato nell'abstract. PMID 35925707 è la correzione dell'articolo Howe 2017 (verificata, nessuna modifica ai risultati). NON TROVATI: studi di Brown/Kelley, Kelley 2009, Ponten e Fuentes sulla soglia del dolore con gruppo di controllo. Ricerche PubMed: 'Kelley placebo empathy practitioner analgesia' (0), 'Brown Kelley placebo analgesia practitioner' (0), 'Fuentes placebo clinician communication pain' (0), 'Ponten placebo clinician' (1 risultato: PMID 32772861, articolo sulle note cliniche, non sperimentale, non pertinente). Ricerche 'physician empathy placebo analgesia' (2 risultati, di cui 22169359 e 2029161, revisione storica di Oh 1991 senza dati) e 'Howe Crum physician characteristics placebo response' (2 risultati: 28277699 e correzione 35925707). Ricerche su 'Czerniak placebo' (9 risultati): 27445878 e 22608298 (storia, non pertinente) e altri non pertinenti per titolo. Cosa manca davvero: una replica preregistrata del disegno a tre bracci (stile A, stile B, nessun trattamento) con esito soglia del dolore sperimentale. Domanda correttamente posta; la citazione 'Kelley 2009', 'Brown/Kelley', 'Ponten', 'Fuentes' non è stata reperita in PubMed con le ricerche eseguite: 'fonte non reperità.",
           "disegno": "Studio randomizzato, tre bracci, sani adulti, n circa 100 per braccio (d=0,4, potenza 80%, alfa 0,05 bilaterale, circa 98 per gruppo; l'effetto di Czerniak è piccolo, eta quadro 0,035, quindi la stima è prudente): stile B (attentivo, suggestivo, copione preregistrato) con crema placebo; stile A (standard, copione preregistrato) con crema placebo; nessun trattamento (stessa durata e stesso sperimentatore, senza crema). Attore o medico formato con verifica di fedelta' per video. Esito primario: variazione percentuale della soglia del freddo (cold pressor) rispetto al basale. Esito secondario: tolleranza. Criterio responder definito prima della randomizzazione come aumento >=30% della soglia nella sessione di baseline-test, con analisi dell'interazione stile x responder preregistrata. Durata una sessione.",
-          "falsificazione": "Ipotesi smentita se la differenza di variazione percentuale della soglia tra stile B e stile A ha limite superiore dell'IC 95% inferiore a 5 punti percentuali. Ipotesi smentita anche se l'interazione stile x responder preregistrata non raggiunge p<0,05 o se lo stile B non differisce dal braccio senza trattamento (cioè se la differenza con 'nessun trattamento' è compresa tra -5 e +5 punti percentuali con IC 95% completo).",
+          "falsificazione": "Confronto primario preregistrato: variazione percentuale della soglia del dolore, stile B meno stile A, con un terzo braccio senza trattamento; sottogruppo «responder» definito prima dell'esito (non dopo). Ipotesi smentita se il limite superiore dell'IC al 95% della differenza B meno A è sotto 5 punti percentuali; sostenuta se il limite inferiore è sopra 5; altrimenti inconcludente. La deviazione standard va stimata da un pilota o dai dati di Czerniak 2016 (non nell'abstract) prima di fissare n.",
           "fonti": [
             {
               "tipo": "PMID",
@@ -2700,21 +2643,21 @@
             {
               "tipo": "PMID",
               "id": "35925707",
-              "verificata": true,
+              "verificata": false,
               "nota": "Correzione di Howe 2017 (timing delle misure fisiologiche). doi:10.1037/hea0001235 (Secondo PubMed)",
               "url": "https://pubmed.ncbi.nlm.nih.gov/35925707/"
             },
             {
               "tipo": "PMID",
               "id": "32772861",
-              "verificata": true,
+              "verificata": false,
               "nota": "Blease et al. 2022 (con Ponten M come coautrice), note cliniche e nocebo: non sperimentale, non replica. doi:10.1177/1359105320948588 (Secondo PubMed)",
               "url": "https://pubmed.ncbi.nlm.nih.gov/32772861/"
             },
             {
               "tipo": "PMID",
               "id": "2029161",
-              "verificata": true,
+              "verificata": false,
               "nota": "Oh 1991, revisione narrativa storica: l'empatia del medico evoca effetto placebo, senza dati. (Secondo PubMed)",
               "url": "https://pubmed.ncbi.nlm.nih.gov/2029161/"
             }
@@ -2725,40 +2668,40 @@
           "verdetto": "PARZIALMENTE FATTO",
           "verifica": "Esistono almeno quattro trial che separano in parte le componenti, ma nessuno con tutti e quattro i bracci in un unico disegno concorrente. (1) Leibowitz 2019 (PMID 31021124; doi 10.1037/hea0000751), n=148, reazione allergica indotta da prick test (esito fisiologico misurato da un assistente cieco): bracci Controllo (relazione di supporto, nessuna crema, n=40), Rituale (OLP, n=36), Aspettativa e Razionale (n=72 in totale, non letti separatamente). Il controllo a pari attenzione c'è. Nessun effetto principale; solo nel sottogruppo con forte fiducia nei placebo il pacchetto completo riduce la reazione fisiologica rispetto al controllo (interazione post hoc, numeri non estratti). (2) Locher 2017 (PMID 28708766; doi 10.1097/j.pain.0000000000001012; registrazione NCT02578420), N=160 (40 per braccio), dolore da calore: bracci NT, OPR- (OLP senza razionale), OPR+ (OLP con razionale), DP (placebo ingannevole). Esito oggettivo (tolleranza) non differente tra i gruppi. Esito soggettivo: gruppi con razionale (OPR+ e DP uniti) riportano intensità minore rispetto a OPR- (t(146)=-2,15; p=0,033; d=0,43). Il braccio NT non riceve crema, quindi non è a pari attenzione. Il registro NCT02578420 elenca quattro bracci diversi (OLP, placebo ingannevole, controllo con crema inerte, nessun trattamento): la discrepanza con l'articolo non è risolta. (3) Barnes 2023 (PMID 36932997; doi 10.1111/aphw.12444), N=102 (35/35/32), sani: OLP con informazione vs OLP senza informazione vs nessun trattamento. OLP senza informazione e controllo non differiscono; OLP con informazione migliora il benessere solo nei soggetti con basso benessere iniziale (moderazione). (4) Schaefer 2018 (PMID 29513699; doi 10.1371/journal.pone.0192758), N=46, rinite allergica: OLP vs nessuna pillola, con o senza induzione di aspettative sul placebo. OLP migliora i sintomi rispetto al controllo; l'induzione di aspettative non cambia il sintomo primario, solo la qualità di vita mentale. Nessun controllo a pari attenzione. Altri: Kaptchuk 2010 (PMID 21203519; doi 10.1371/journal.pone.0015591), N=80, IBS: OLP con razionale vs nessun trattamento con interazione identica, IBS-GIS a 21 giorni 5,0 vs 3,9 (p=0,002); manca il braccio OLP senza razionale. Haas 2022 (PMID 35487141; doi 10.1016/j.jpsychores.2022.110923), N=45, insonnia: OLP con razionale vs senza razionale non differiscono, e nessuna differenza vs controllo storico non concorrente (n=23). Friehs 2024 (PMID 38108636; doi 10.1002/ejp.2216), N=71, calore: due razionali vs controllo che riceve lo stesso placebo etichettato come pomata: nessuna differenza in tolleranza al dolore. Buergler 2023 (PMID 36788309; doi 10.1038/s41598-023-29624-7), N=173, ansia da esame: pillola immaginaria vs OLP non differiscono (d=0,11); entrambi vs controllo d=-0,71; il tipo di controllo non è specificato nell'abstract. Autori cercati: Locher (in 28708766, 36788309, 34408060, 36481801), Buergler (36788309), Schaefer (29513699), Kube (35980787, OLP remoto vs TAU, non scompone le componenti), Carvalho (27755279, OLP vs TAU), Mundt (nessun risultato). Cosa manca davvero: un disegno concorrente con quattro bracci nominati, esito primario oggettivo, un braccio OLP senza spiegazione e un braccio a pari attenzione senza pillola, con n adeguato. Nessun trial con questo disegno trovato. Ricerca PubMed e ClinicalTrials.gov non esaustiva.",
           "disegno": "RCT parallelo, quattro bracci concorrenti in soggetti sani o con sintomo misurabile (es. prurito o dolore da calore, scelta dell'esito oggettivo a rischio di efficacia bassa): (A) OLP con spiegazione completa del meccanismo (razionale, rituale, aspettative); (B) OLP senza spiegazione sul meccanismo (solo pillola inerte dichiarata, stesso rituale minimo); (C) controllo a pari attenzione senza pillola (stessa durata e qualità dell'interazione, nessun messaggio sul placebo); (D) nessun trattamento e nessuna interazione aggiuntiva. Valutatore cieco per l'esito oggettivo. Esito primario: misura fisiologica o di laboratorio (es. wheal con righello, latenza di reazione) o funzionale. Esiti secondari: soggettivi e manipulation check su aspettative e credenza nei placebo. Durata: sessione singola per l'esperimento acuto, oppure 2-3 settimane per un esito clinico. n: circa 200 per braccio (circa 800 in totale) per avere un IC95% della differenza tra bracci di ampiezza circa 0,40 SMD, cioè SE circa 0,10 (sqrt(2/200)).",
-          "falsificazione": "Ipotesi principale: la spiegazione (componente del messaggio) produce un effetto oggettivo aggiuntivo. Smentita se l'IC95% della differenza A meno B ha limite superiore inferiore a 0,20 SMD (effetto aggiuntivo trascurabile). Ipotesi secondaria: l'OLP produce un effetto oggettivo rispetto al controllo a pari attenzione. Smentita se l'IC95% della differenza B meno C ha limite superiore inferiore a 0,20 SMD. Controllo di coerenza: se la differenza C meno D supera 0,20 SMD, l'attenzione da sola ha effetto e il confronto va letto come effetto aspecifico. Non si usa 'IC che include 0' come conclusione. Per un esito binario (es. evento 0/N nel braccio D), usare il limite superiore Clopper-Pearson: 0/50 approssimativamente 7,1%, 0/100 approssimativamente 3,6%.",
+          "falsificazione": "Beneficio = effetto del braccio OLP con razionale meno quello senza razionale, in SMD sul sintomo riferito, orientato in modo che positivo = beneficio. Ipotesi (il razionale aggiunge effetto) smentita se il limite superiore dell'IC al 95% è sotto 0,20 SMD; sostenuta se il limite inferiore è sopra 0,20; altrimenti inconcludente. Con 200 per braccio l'errore standard è circa 0,10: l'esclusione di effetti oltre 0,20 è possibile solo se l'effetto vero è vicino a zero.",
           "fonti": [
             {
               "tipo": "PMID",
               "id": "28708766",
-              "verificata": true,
+              "verificata": false,
               "nota": "Locher 2017 Pain: NT vs OPR- vs OPR+ vs DP, dolore da calore, N=160 (doi 10.1097/j.pain.0000000000001012)",
               "url": "https://pubmed.ncbi.nlm.nih.gov/28708766/"
             },
             {
               "tipo": "NCT",
               "id": "NCT02578420",
-              "verificata": true,
+              "verificata": false,
               "nota": "Basel, quattro bracci registrati (OLP, placebo ingannevole, controllo con crema, nessun trattamento); arm diversi dall'articolo; nessun risultato sul registro",
               "url": "https://clinicaltrials.gov/study/NCT02578420"
             },
             {
               "tipo": "PMID",
               "id": "30654990",
-              "verificata": true,
+              "verificata": false,
               "nota": "Locher 2019, analisi secondaria dello stesso trial NCT02578420 (ottimismo)",
               "url": "https://pubmed.ncbi.nlm.nih.gov/30654990/"
             },
             {
               "tipo": "PMID",
               "id": "34408060",
-              "verificata": true,
+              "verificata": false,
               "nota": "Locher 2021 BMJ Open, intervista qualitativa nello stesso trial NCT02578420 (doi 10.1136/bmjopen-2021-053346)",
               "url": "https://pubmed.ncbi.nlm.nih.gov/34408060/"
             },
             {
               "tipo": "PMID",
               "id": "31021124",
-              "verificata": true,
+              "verificata": false,
               "nota": "Leibowitz 2019: controllo a pari attenzione, ritual, aspettativa, razionale; esito fisiologico cieco; effetto solo in sottogruppo (doi 10.1037/hea0000751)",
               "url": "https://pubmed.ncbi.nlm.nih.gov/31021124/"
             },
@@ -2786,21 +2729,21 @@
             {
               "tipo": "PMID",
               "id": "35487141",
-              "verificata": true,
+              "verificata": false,
               "nota": "Haas 2022: OLP con vs senza razionale, insonnia, N=45, controllo storico (doi 10.1016/j.jpsychores.2022.110923)",
               "url": "https://pubmed.ncbi.nlm.nih.gov/35487141/"
             },
             {
               "tipo": "PMID",
               "id": "38108636",
-              "verificata": true,
+              "verificata": false,
               "nota": "Friehs 2024: due razionali vs controllo con stesso placebo etichettato come pomata, N=71 (doi 10.1002/ejp.2216)",
               "url": "https://pubmed.ncbi.nlm.nih.gov/38108636/"
             },
             {
               "tipo": "PMID",
               "id": "36788309",
-              "verificata": true,
+              "verificata": false,
               "nota": "Buergler 2023: pillola immaginaria vs OLP vs controllo, ansia da esame, N=173 (doi 10.1038/s41598-023-29624-7)",
               "url": "https://pubmed.ncbi.nlm.nih.gov/36788309/"
             }
@@ -2811,19 +2754,19 @@
           "verdetto": "PARZIALMENTE FATTO",
           "verifica": "Trial con esito oggettivo e effetto positivo: solo in forma condizionata. Leibowitz 2019 (PMID 31021124; doi 10.1037/hea0000751): esito primario fisiologico (wheal da prick test, misurato con righello da un assistente cieco), N=148, braccio di controllo senza crema ma con relazione di supporto. Effetto principale nullo. Il pacchetto completo riduce la reazione fisiologica solo nei soggetti con forte fiducia nei placebo, sottogruppo post hoc. Locher 2017 (PMID 28708766; doi 10.1097/j.pain.0000000000001012): tolleranza al calore (esito oggettivo primario pianificato), N=160, placebo ingannevole e OLP vs NT: nessuna differenza tra gruppi. Nurko 2022 (PMID 35099543; doi 10.1001/jamapediatrics.2021.5750), crossover, N=30, bambini con dolore addominale funzionale: esito primario soggettivo (VAS 39,9 vs 45,0; differenza 5,2; IC95% 0,2-10,1; p=0,03); esito oggettivo secondario positivo: pillole di iosciamina di salvataggio 2,0 vs 3,8 (differenza 1,8; IC95% 0,5-3,1). Negativi con esito oggettivo: Swafford 2019 (PMID 31468171; doi 10.1007/s00421-019-04219-1), N=21, forza MVC: nessun effetto di placebo o OLP vs controllo. Hartmann 2023 (PMID 37945662; doi 10.1038/s41598-023-45979-3), N=78, test cognitivi oggettivi: nessun beneficio OLP (braccio di controllo non confermato dall'abstract). Potthoff 2026 (PMID 41421113; doi 10.1016/j.actpsy.2025.106127), N=197, tempi di reazione: nessuna differenza di gruppo (evidenza di assenza diretta). Stopper 2026 (PMID 42535010; doi 10.3389/fpsyg.2026.1833541), N=105, performance creativa: nessun effetto oggettivo, solo effetti soggettivi. Haas 2022 (PMID 35487141): misure oggettive e soggettive del sonno, nessun effetto. Revisioni: Hrobjartsson 2001 NEJM (PMID 11372012; doi 10.1056/NEJM200105243442106): 130 trial, nessun effetto significativo del placebo sugli esiti binari oggettivi o soggettivi (RR 0,95; IC95% 0,88-1,02); effetto continuo significativo solo per esiti soggettivi (SMD -0,36; IC95% -0,47 a -0,25), non per quelli oggettivi. Hrobjartsson 2010 Cochrane (PMID 20091554; doi 10.1002/14651858.CD003974.pub3), 202 trial: l'abstract non riporta un dato separato per gli esiti oggettivi. Riporta esiti riferiti dal paziente SMD -0,26 (IC95% -0,32 a -0,19) ed esiti riferiti dall'osservatore SMD -0,13 (IC95% -0,24 a -0,02); binari osservatore RR 0,93 (IC95% 0,85-1,02). Revisione post-2010 su esiti oggettivi: Zunhammer 2018 (PMID 30073258; doi 10.1001/jamaneurol.2018.2017), IPD di 20 studi fMRI, N=603: effetto placebo su pain report g=-0,66 (IC95% -0,80 a -0,53), ma su firma neurologica del dolore (misura oggettiva) g=-0,08 (IC95% -0,15 a -0,01); a basso rischio di bias g=-0,07 (IC95% -0,15 a 0,00). Revisioni narrative senza dati aggregati: Dutile 2014 (PMID 24951239) asma; Lou 2020 (PMID 32563288) PD. Cosa manca davvero: una meta-analisi post-2010 che aggreghi solo esiti oggettivi placebo vs nessun trattamento con i numeri. Fonte non reperita nella ricerca; il dato Hrobjartsson 2010 sugli oggettivi andrebbe letto nel testo completo (PMC non fornisce il full text).",
           "disegno": "RCT a tre bracci, paralleli o crossover: (1) placebo dichiarato (OLP) o ingannevole (controllo positivo di sfondo); (2) pari attenzione senza pillola (rituale e relazione uguali); (3) nessun trattamento. Popolazione: soggetti sani con un esito fisiologico misurabile (es. wheal da prick test, forza MVC, latenza di reazione, PEF, pressione arteriosa), oppure pazienti con esito oggettivo di base. Esito primario oggettivo misurato da valutatore cieco alla randomizzazione, con protocollo di misura fisso. Durata: sessione singola o 2-4 settimane per esiti cronici. n: circa 200 per braccio, cioè SE della differenza circa 0,10 SMD (sqrt(2/200)), con 80% di potenza per effetti di 0,40 SMD. Il registro deve dichiarare il primario oggettivo e l'analisi per sottogruppi come esplorativa.",
-          "falsificazione": "Ipotesi: il placebo produce un effetto oggettivo positivo rispetto a nessun trattamento. Ipotesi operativa: beneficio oggettivo di almeno 0,20 SMD rispetto a nessun trattamento (SMD negativo = beneficio). Smentita se, con n circa 200 per braccio, il limite meno favorevole dell'IC95% della differenza placebo meno nessun trattamento sull'esito oggettivo primario è maggiore di -0,20 SMD, cioè l'intervallo non esclude un beneficio inferiore a 0,20 SMD. Se l'intero IC95% sta sotto -0,20 SMD, l'ipotesi regge. Per un esito binario (es. evento come 0/N nel braccio placebo o nessun trattamento), usare il limite superiore Clopper-Pearson: 0/50 approssimativamente 7,1%, 0/100 approssimativamente 3,6%. Il sottogruppo post hoc non conta come prova: va replicato con interazione pre-specificata.",
+          "falsificazione": "Differenza placebo meno nessun trattamento in SMD con segno negativo = beneficio, su esito primario oggettivo. Ipotesi (il placebo ha effetto su esiti oggettivi) smentita se il limite più favorevole dell'IC al 95% (il più negativo) è sopra -0,20; sostenuta se il limite superiore è sotto -0,20; altrimenti inconcludente. Con 200 per braccio l'errore standard è circa 0,10 e la potenza all'80% vale per circa 0,28 SMD.",
           "fonti": [
             {
               "tipo": "PMID",
               "id": "31021124",
-              "verificata": true,
+              "verificata": false,
               "nota": "Leibowitz 2019: esito fisiologico cieco, effetto solo in sottogruppo, controllo con relazione di supporto (doi 10.1037/hea0000751)",
               "url": "https://pubmed.ncbi.nlm.nih.gov/31021124/"
             },
             {
               "tipo": "PMID",
               "id": "28708766",
-              "verificata": true,
+              "verificata": false,
               "nota": "Locher 2017: tolleranza al calore oggettiva primaria, nessuna differenza, N=160 (doi 10.1097/j.pain.0000000000001012)",
               "url": "https://pubmed.ncbi.nlm.nih.gov/28708766/"
             },
@@ -2837,35 +2780,35 @@
             {
               "tipo": "PMID",
               "id": "31468171",
-              "verificata": true,
+              "verificata": false,
               "nota": "Swafford 2019: forza MVC, placebo e OLP vs controllo, nessun effetto, N=21 (doi 10.1007/s00421-019-04219-1)",
               "url": "https://pubmed.ncbi.nlm.nih.gov/31468171/"
             },
             {
               "tipo": "PMID",
               "id": "37945662",
-              "verificata": true,
+              "verificata": false,
               "nota": "Hartmann 2023: test cognitivi oggettivi, OLP, nessun effetto, N=78 (doi 10.1038/s41598-023-45979-3); braccio di controllo non confermato dall'abstract",
               "url": "https://pubmed.ncbi.nlm.nih.gov/37945662/"
             },
             {
               "tipo": "PMID",
               "id": "41421113",
-              "verificata": true,
+              "verificata": false,
               "nota": "Potthoff 2026: tempi di reazione, nocebo/placebo ingannevole/OLP/nessuna suggestione, N=197, nessun effetto di gruppo (doi 10.1016/j.actpsy.2025.106127)",
               "url": "https://pubmed.ncbi.nlm.nih.gov/41421113/"
             },
             {
               "tipo": "PMID",
               "id": "42535010",
-              "verificata": true,
+              "verificata": false,
               "nota": "Stopper 2026: performance creativa oggettiva con OLP vs nessun trattamento, N=105, nessun effetto oggettivo (doi 10.3389/fpsyg.2026.1833541)",
               "url": "https://pubmed.ncbi.nlm.nih.gov/42535010/"
             },
             {
               "tipo": "PMID",
               "id": "35487141",
-              "verificata": true,
+              "verificata": false,
               "nota": "Haas 2022: misure oggettive e soggettive del sonno, OLP, nessun effetto; confronto storico (doi 10.1016/j.jpsychores.2022.110923)",
               "url": "https://pubmed.ncbi.nlm.nih.gov/35487141/"
             },
@@ -2886,14 +2829,14 @@
             {
               "tipo": "PMID",
               "id": "30073258",
-              "verificata": true,
+              "verificata": false,
               "nota": "Zunhammer 2018 JAMA Neurol: IPD fMRI, firma neurologica del dolore g=-0,08 (-0,15 a -0,01) vs pain report g=-0,66 (doi 10.1001/jamaneurol.2018.2017)",
               "url": "https://pubmed.ncbi.nlm.nih.gov/30073258/"
             }
           ]
         }
       ],
-      "note": "Procedura: giro 1 con 6 agenti Haiku in parallelo (suggestione, condizionamento, osservazione, placebo dichiarato, stile del clinico, neurobiologia e limiti); giro 2 con 6 agenti che hanno riletto 106 elementi e le voci di limiti con identificativo; passo 6 con 3 agenti su 6 domande residue (disegno e criterio di falsificazione con soglie numeriche); giro 3 con 2 agenti che hanno cercato controesempi alle affermazioni negative.\nCorrezioni emerse dal giro 3 alle affermazioni negative del giro 1: lo studio originale di Colloca e Benedetti sul condizionamento esiste (Pain 2006, PMID 16701952, e non 2005); esistono studi PET primari sul rilascio di dopamina con placebo nel Parkinson (PMID 11498597, 20679593, 16545582); esistono studi umani controllati sul condizionamento immunitario con ciclosporina (PMID 12468450, 23185342, 24699032); esistono repliche indipendenti dell'apprendimento osservativo (PMID 27362552, 34633464); esiste un RCT piccolo con sostituzione di morfina con placebo nel dolore cronico (PMID 15773875); esiste uno studio umano sull'osservazione per il prurito (PMID 33320279, risultato nullo); esiste un RCT pilota open-label in depressione maggiore (PMID 22854752, abstract senza numeri).\nLimiti: letti solo titoli e abstract PubMed e campi dei registri, nessun testo integrale (salvo uno, dichiarato dall'agente). Molti abstract non riportano n o dimensione dell'effetto: sono lasciati vuoti, non completati. Le ricerche non sono esaustive e per alcune affermazioni negative il controllo è parziale. I sottogruppi «responder» sono spesso definiti dopo l'esito. Le fonti sono marcate verificate solo se rilette; le altre restano non verificate. Non è consulenza medica."
+      "note": "Procedura: giro 1 con 6 agenti Haiku in parallelo (suggestione, condizionamento, osservazione, placebo dichiarato, stile del clinico, neurobiologia e limiti); giro 2 con 6 agenti che hanno riletto 106 elementi e le voci di limiti con identificativo; passo 6 con 3 agenti su 6 domande residue (disegno e criterio di falsificazione con soglie numeriche); giro 3 con 2 agenti che hanno cercato controesempi alle affermazioni negative.\nCorrezioni emerse dal giro 3 alle affermazioni negative del giro 1: lo studio originale di Colloca e Benedetti sul condizionamento esiste (Pain 2006, PMID 16701952, e non 2005); esistono studi PET primari sul rilascio di dopamina con placebo nel Parkinson (PMID 11498597, 20679593, 16545582); esistono studi umani controllati sul condizionamento immunitario con ciclosporina (PMID 12468450, 23185342, 24699032); esistono repliche indipendenti dell'apprendimento osservativo (PMID 27362552, 34633464); esiste un RCT piccolo con sostituzione di morfina con placebo nel dolore cronico (PMID 15773875); esiste uno studio umano sull'osservazione per il prurito (PMID 33320279, risultato nullo); esiste un RCT pilota open-label in depressione maggiore (PMID 22854752, abstract senza numeri).\nLimiti: letti solo titoli e abstract PubMed e campi dei registri, nessun testo integrale (salvo Leibowitz 2019, PMC7640758, letto per intero da un agente). Molti abstract non riportano n o dimensione dell'effetto: sono lasciati vuoti, non completati. Le ricerche non sono esaustive e per alcune affermazioni negative il controllo è parziale. I sottogruppi «responder» sono spesso definiti dopo l'esito. Le fonti sono marcate verificate solo se rilette; le altre restano non verificate. Non è consulenza medica.\nProvenienza delle fonti: sono marcate «verificata» solo quelle rilette nel giro 2; le fonti lette una sola volta nel passo 6 o nel giro 3 (per esempio 33320279, 15773875, 16701952, 22854752, 12468450) restano non verificate anche se i loro abstract sono stati letti dagli agenti. Livelli: tutte le voci sono sperimentali o cliniche e usano il livello «sperimentale»; nessuna ha il livello «consolidato». Il campo «controesempi» elenca solo studi che il giro 3 ha indicato come controesempi validi. I marcatori neurali (PET, fMRI, firme di neuroimmagine) sono marcatori, non esiti clinici oggettivi."
     },
     {
       "id": "molecole-naturali-osteolisi-via-rankl",
