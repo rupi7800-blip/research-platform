@@ -2,6 +2,7 @@
 @media (prefers-color-scheme:dark){:root{--bg:#15191c;--fg:#e6e8ea;--mut:#9aa4aa;--lin:#2b3338;--acc:#6db3e3;--ok:#5fcf8f;--no:#e0b050;--ass:#e08080;--pan:#1c2226}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,sans-serif}
+main,main *{overflow-wrap:anywhere}
 header{display:flex;gap:16px;align-items:center;flex-wrap:wrap;padding:12px 16px;border-bottom:1px solid var(--lin)}
 h1{font-size:1.2rem;margin:0;display:flex;align-items:center;gap:8px}
 .logo{border-radius:6px}
