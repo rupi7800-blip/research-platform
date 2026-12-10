@@ -1,6 +1,12 @@
 {
   "categorie": [
     {
+      "nome": "Farmacologia",
+      "sottocategorie": [
+        "Antielmintici"
+      ]
+    },
+    {
       "nome": "Medicina complementare",
       "sottocategorie": [
         "Pratiche energetiche"
