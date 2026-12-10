@@ -99,7 +99,7 @@
               "prova": "Dato discordante del 1998 su un nematode del maiale; gli studi a favore sono del 1989-1992 e non separano la tubulina da altri effetti."
             },
             {
-              "testo": "Verdetto: PARZIALE. Il calo di glicogeno compare in alcuni vermi trattati; in Trichinella con mebendazolo il glicogeno non scende in vitro. L'ATP ridotto è documentato in cestodi trattati (Echinococcus, Cysticercus fasciolaris) ma per i nematodi non è stato trovato nessuno studio con ATP misurato dopo un benzimidazolo. Manca una serie temporale che metta in ordine tubulina, glucosio, glicogeno e ATP.",
+              "testo": "Verdetto: PARZIALE. Il calo di glicogeno compare in alcuni vermi trattati; in Trichinella con mebendazolo il glicogeno non scende in vitro. L'ATP ridotto è documentato in cestodi trattati (Echinococcus, PMID 39097707 e 37820499; Cysticercus fasciolaris, PMID 1459601) ma per i nematodi non è stato trovato nessuno studio con ATP misurato dopo un benzimidazolo. Manca una serie temporale che metta in ordine tubulina, glucosio, glicogeno e ATP.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -121,7 +121,7 @@
               "prova": "Albendazolo solfossido su Toxocara canis: disruzione cuticolare in microscopia ottica ed elettronica a scansione; altri nematodi non mostrano lo stesso danno."
             },
             {
-              "testo": "Verdetto: PARZIALE. «Molto simile» regge per il bersaglio generale, ma i due farmaci differiscono: nello stesso saggio su tubulina di Haemonchus affinità e potenza non coincidono, e in clinica l'ordine di efficacia cambia con il verme (uncinaria: albendazolo 69% contro mebendazolo 29% in dose singola; Trichuris: mebendazolo superiore). Il perché (bersaglio o esposizione al farmaco) non è documentato.",
+              "testo": "Verdetto: PARZIALE. «Molto simile» regge per il bersaglio generale, ma i due farmaci differiscono: nello stesso saggio su tubulina di Haemonchus affinità e potenza non coincidono, e in clinica l'ordine di efficacia cambia con il verme (uncinaria: albendazolo 69% contro mebendazolo 29% in dose singola, PMID 21980373; Trichuris: mebendazolo superiore, PMID 24521107). Il perché (bersaglio o esposizione al farmaco) non è documentato.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -145,7 +145,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/7877171/"
               },
-              "prova": "Direzione rispetto all'affermazione: supporta. Limite: sistema eterologo in nematode modello, non nel parassita; farmaci diversi dal mebendazolo e dall'albendazolo"
+              "prova": "Direzione rispetto all'affermazione: supporta. Limite: sistema eterologo in nematode modello, non nel parassita; farmaci diversi dal mebendazolo e dall'albendazolo."
             },
             {
               "testo": "benzimidazoli antimicrotubulo (benomil citato); Caenorhabditis elegans; proteina ben-1: resistenza ai benzimidazoli. Risultato: Tutte le mutazioni di resistenza mappano su ben-1, che codifica una beta-tubulina; alcune sono delezioni complete; la beta-tubulina ben-1 è l'unica sensibile ai benzimidazoli in C. elegans. Gli animali senza ben-1 sono vitali e coordinati. (1989).",
@@ -156,7 +156,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/2592410/"
               },
-              "prova": "Direzione rispetto all'affermazione: supporta. Limite: modello di vita libera; la correlazione genetica non dice dove agisce il farmaco nel parassita"
+              "prova": "Direzione rispetto all'affermazione: supporta. Limite: modello di vita libera; la correlazione genetica non dice dove agisce il farmaco nel parassita."
             },
             {
               "testo": "mebendazolo (inibitore) con colchicina marcata; tubulina di C. elegans (parziale purificazione) vs tubulina ovina: competizione per il sito della colchicina. Risultato: Il mebendazolo inibisce il legame di colchicina alla tubulina di C. elegans circa 10 volte più che alla tubulina ovina (nessun Ki numerico nell'abstract). Podofillotossina e vinblastina modulano il legame. (1989).",
@@ -167,7 +167,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/2597695/"
               },
-              "prova": "Direzione rispetto all'affermazione: supporta. Limite: competizione con colchicina non dimostra lo stesso sito; tubulina parzialmente purificata"
+              "prova": "Direzione rispetto all'affermazione: supporta. Limite: competizione con colchicina non dimostra lo stesso sito; tubulina parzialmente purificata."
             },
             {
               "testo": "mebendazolo; Ascaris suum, tubulina intestinale parzialmente purificata; tubulina di cervello suino: perdita della capacità di legame della colchicina nell'intestino; Ki. Risultato: Ki 4,22x10-6 M per tubulina di Ascaris contro 8,0x10-6 M per cervello suino: differenza piccola. Gli autori scrivono che la tossicità selettiva non è spiegata solo dall'interazione con i microtubuli e propongono una farmacocinetica differenziale tra parassita e ospite. (1981).",
@@ -178,7 +178,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/7335116/"
               },
-              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: selettività modesta (circa 2 volte); gli stessi autori escludono che il solo bersaglio spieghi la selettività; nessun dato di glucosio"
+              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: selettività modesta (circa 2 volte); gli stessi autori escludono che il solo bersaglio spieghi la selettività; nessun dato di glucosio."
             },
             {
               "testo": "mebendazolo, fenbendazolo, ossibendazolo, albendazolo; Trichinella spiralis, larve; tubulina parzialmente purificata: Ki per ciascun benzimidazolo. Risultato: Tutti i benzimidazoli inibiscono il legame di colchicina in modo competitivo. Ki da 1,4x10-7 M (mebendazolo) a 3,9x10-6 M (fenbendazolo). Il Ki dell'albendazolo non è indicato separatamente nell'abstract: ricadrebbe nell'intervallo. (1991).",
@@ -189,7 +189,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/1897122/"
               },
-              "prova": "Direzione rispetto all'affermazione: supporta. Limite: Ki con intervallo non separato per albendazolo; tubulina parzialmente purificata; nessuna struttura"
+              "prova": "Direzione rispetto all'affermazione: supporta. Limite: Ki con intervallo non separato per albendazolo; tubulina parzialmente purificata; nessuna struttura."
             },
             {
               "testo": "luxabendazolo (non mebendazolo né albendazolo); Trichinella spiralis, larve muscolari: glucosio libero, glicogeno, legame della colchicina. Risultato: Dopo trattamento in vivo: glucosio libero -46,71%, glicogeno -35,66%. Fumarato reduttasi inibita del 24,15% in vitro. Legame di [3H]colchicina alla tubulina del parassita competitivo, Ki 0,9x10-7 M; nessuna inibizione sulla tubulina di cervello suino. (1990).",
@@ -200,7 +200,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/2381894/"
               },
-              "prova": "Direzione rispetto all'affermazione: supporta. Limite: luxabendazolo, stadio muscolare e non intestinale; ATP non misurato; un solo studio"
+              "prova": "Direzione rispetto all'affermazione: supporta. Limite: luxabendazolo, stadio muscolare e non intestinale; ATP non misurato; un solo studio."
             },
             {
               "testo": "albendazolo e mebendazolo; parassiti e cellule di mammifero (uso antitumorale): meccanismo proposto. Risultato: L'abstract afferma che i due farmaci bloccano il sistema dei microtubuli e inibiscono l'assorbimento e il trasporto del glucosio, con morte cellulare. Non cita studi primari nell'abstract. (2021).",
@@ -211,7 +211,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/34218593/"
               },
-              "prova": "Direzione rispetto all'affermazione: neutro. Limite: fonte secondaria, nessun dato primario nell'abstract; mescola parassiti e cellule tumorali"
+              "prova": "Direzione rispetto all'affermazione: neutro. Limite: fonte secondaria, nessun dato primario nell'abstract; mescola parassiti e cellule tumorali."
             },
             {
               "testo": "mebendazolo marcato con 14C; Haemonchus contortus, isotipi ricombinanti alfa, beta 1 e beta 2 espressi in E. coli: affinità del mebendazolo per ciascun isotipo. Risultato: Affinità più alta per l'alfa-tubulina, poi beta isotipo 2, poi beta isotipo 1. Dopo polimerizzazione compare un nuovo recettore sull'isotipo 2. Valori di Kd non nell'abstract. (2001).",
@@ -222,7 +222,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/11444621/"
               },
-              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: in vitro con tubuline ricombinanti; il bersaglio non è solo la beta; non è il sito della colchicina"
+              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: in vitro con tubuline ricombinanti; il bersaglio non è solo la beta; non è il sito della colchicina."
             },
             {
               "testo": "benzimidazolo-2-carbammati (non specificato quale); Trichinella spiralis, beta-tubulina modellata: sito di legame predetto. Risultato: Il modello è in accordo con le mutazioni F167Y, E198A e F200Y e con la competizione sperimentale della colchicina. Glu198, Thr165, Cys239 e Gln134 interagiscono con il farmaco tramite legami a idrogeno. (2013).",
@@ -233,7 +233,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/23454612/"
               },
-              "prova": "Direzione rispetto all'affermazione: neutro. Limite: modello computazionale senza struttura sperimentale; l'abstract stesso dichiara che la struttura cristallografica della tubulina di nematode non è nota"
+              "prova": "Direzione rispetto all'affermazione: neutro. Limite: modello computazionale senza struttura sperimentale; l'abstract stesso dichiara che la struttura cristallografica della tubulina di nematode non è nota."
             },
             {
               "testo": "2-fenil-1H-benzimidazoli (classe chimica diversa dai carbammati); Teladorsagia circumcincta, uova e larve; tubulina modellata: attività antielmintica e orientamento nel sito. Risultato (versione corretta dopo la rilettura): Sul ceppo sensibile il composto più attivo (BZ 3) ha EC50 6,30 µM (ovicida). Sul ceppo resistente il valore più basso è di un altro composto (BZ 2), EC50 14,5 µM. Il docking del BZ 1 (non di BZ 3) nel sito della colchicina mostra orientamento invertito, «probably due to» interazione con acido glutammico al codone 198, che «could justify» l'inattività sul ceppo resistente. Solo in silico, su tubulina modellata. (2020).",
@@ -244,10 +244,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/32971409/"
               },
-              "prova": "Direzione rispetto all'affermazione: neutro. Limite: classe chimica diversa; docking; nessun dato sul mebendazolo né sull'albendazolo"
+              "prova": "Direzione rispetto all'affermazione: neutro. Limite: classe chimica diversa; docking; nessun dato sul mebendazolo né sull'albendazolo."
             },
             {
-              "testo": "albendazolo; Haemonchus contortus, dimero TBA-1/TBB-1 wild-type e varianti F167Y, E198A, F200Y: meccanismo proposto sulla dinamica dei microtubuli. Risultato (versione corretta dopo la rilettura): gli autori ipotizzano ('We hypothesize') che l'albendazolo inibisca la transizione da dimero curvo a dritto, con accorciamento delle estremità dei microtubuli; le varianti F167Y e F200Y formano legami a idrogeno che potrebbero ridurre la carica parziale di E198. Non 'i modelli propongono' come risultato. Data: stampa marzo 2026; e-pub 30/12/2024. (2026).",
+              "testo": "albendazolo; Haemonchus contortus, dimero TBA-1/TBB-1 wild-type e varianti F167Y, E198A, F200Y: meccanismo proposto sulla dinamica dei microtubuli. Risultato (versione corretta dopo la rilettura): gli autori ipotizzano ('We hypothesize') che l'albendazolo inibisca la transizione da dimero curvo a dritto, con accorciamento delle estremità dei microtubuli; le varianti F167Y e F200Y formano legami a idrogeno che potrebbero ridurre la carica parziale di E198. È un'ipotesi ricavata da modelli in silico, non un risultato sperimentale (stampa marzo 2026; pubblicazione elettronica 30/12/2024) (2026).",
               "livello": "ipotesi",
               "fonte": {
                 "tipo": "PMID",
@@ -255,7 +255,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/41874537/"
               },
-              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: solo in silico; l'ipotesi di inibizione della polimerizzazione è una deduzione, non una misura; la data di pubblicazione è 2026 con e-pub a dicembre 2024"
+              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: solo in silico; l'ipotesi di inibizione della polimerizzazione è una deduzione, non una misura; la data di pubblicazione è 2026 con e-pub a dicembre 2024."
             },
             {
               "testo": "nocodazolo; tubulina di Gallus gallus (pollo); non di nematode: ruolo di E198 e delle molecole d'acqua. Risultato: L'abstract dichiara che il nocodazolo è stato co-cristallizzato con la tubulina di pollo. Il calcolo indica che E198 è più probabilmente protonato nel sito di legame e che una molecola d'acqua con C239 e G235 è essenziale. (2018).",
@@ -266,10 +266,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/29059502/"
               },
-              "prova": "Direzione rispetto all'affermazione: neutro. Limite: struttura cristallografica citata ma non riletta; vertebrato e non parassita; nocodazolo non è un farmaco antielmintico"
+              "prova": "Direzione rispetto all'affermazione: neutro. Limite: struttura cristallografica citata ma non riletta; vertebrato e non parassita; nocodazolo non è un farmaco antielmintico."
             },
             {
-              "testo": "mebendazolo; tubulina di cervello bovino: inibizione della polimerizzazione. Risultato (versione corretta dopo la rilettura): Solo titolo: 'Inhibition of tubulin polymerization by mebendazole' (Laclette, 1980). Abstract non disponibile: non si può attribuire al lavoro né 'microscopia elettronica' né 'tubulina di cervello bovino'. (1980). (Abstract non disponibile: letto solo il titolo.)",
+              "testo": "mebendazolo; tubulina (origine non indicata nel record): inibizione della polimerizzazione. Risultato (versione corretta dopo la rilettura): il titolo, «Inhibition of tubulin polymerization by mebendazole» (Laclette, 1980), indica un'inibizione della polimerizzazione della tubulina da parte del mebendazolo; l'abstract non è disponibile, quindi origine della tubulina, metodo e numeri non sono noti (1980). (Abstract non disponibile: letto solo il titolo.)",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -277,7 +277,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/7356473/"
               },
-              "prova": "Direzione rispetto all'affermazione: supporta. Limite: abstract non disponibile; tubulina di mammifero, non di parassita"
+              "prova": "Riletto solo il record PubMed (titolo e termini indicizzati), non il dato. Direzione rispetto all'affermazione: supporta. Limite: abstract non disponibile; tubulina di mammifero, non di parassita."
             },
             {
               "testo": "albendazolo; C. elegans, sei geni beta-tubulina: sensibilità e resistenza all'albendazolo. Risultato: 15 mutazioni su 16 resistenti all'albendazolo cadono nella regione codificante di ben-1. I mutanti tbb-2 sono ipersensibili. Ben-1 nullo dà resistenza. (2022).",
@@ -288,7 +288,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/35731216/"
               },
-              "prova": "Direzione rispetto all'affermazione: supporta. Limite: C. elegans, non parassita; conferma il ruolo di ben-1 ma tbb-2 modula la sensibilità"
+              "prova": "Direzione rispetto all'affermazione: supporta. Limite: C. elegans, non parassita; conferma il ruolo di ben-1 ma tbb-2 modula la sensibilità."
             },
             {
               "testo": "benzimidazoli (non specificati); C. elegans, ben-1 espresso in tessuti diversi: sensibilità ai benzimidazoli. Risultato: La sensibilità significativa compare nei neuroni, con livelli comparabili al promotore nativo. Ristretta ai neuroni colinergici. L'abstract non riporta in modo esplicito il risultato della linea intestinale. (2022).",
@@ -299,7 +299,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/36332489/"
               },
-              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: la sede d'azione indicata è neuronale, non intestinale; C. elegans, non parassita"
+              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: la sede d'azione indicata è neuronale, non intestinale; C. elegans, non parassita."
             },
             {
               "testo": "albendazolo; C. elegans, geni beta-tubulina tbb-1, mec-7, tbb-4, ben-1, tbb-6: resistenza all'albendazolo. Risultato: La perdita di ben-1 dà il massimo livello di resistenza; la perdita di una seconda beta-tubulina non cambia la resistenza a una concentrazione singola. (2024).",
@@ -310,7 +310,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/38991432/"
               },
-              "prova": "Direzione rispetto all'affermazione: supporta. Limite: una sola concentrazione; C. elegans"
+              "prova": "Direzione rispetto all'affermazione: supporta. Limite: una sola concentrazione; C. elegans."
             },
             {
               "testo": "benzimidazoli (non specificati); C. elegans, C. briggsae, C. tropicalis; geni beta-tubulina: resistenza ai benzimidazoli. Risultato: La delezione di ben-1 dà resistenza in tutte e tre le specie. Varianti predette come resistenti in C. briggsae (W21stop, Q134H) sono associate alla resistenza. In C. tropicalis nessuna variante di beta-tubulina è associata alla resistenza. (2026).",
@@ -321,7 +321,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/42247472/"
               },
-              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: la predizione dalle varianti non basta; C. tropicalis non segue lo schema; nematodi liberi"
+              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: la predizione dalle varianti non basta; C. tropicalis non segue lo schema; nematodi liberi."
             },
             {
               "testo": "benzimidazoli (classe, non specificato); Haemonchus contortus da capre in Uganda; beta-tubulina isotipo 1: prevalenza delle mutazioni di resistenza. Risultato (versione corretta dopo la rilettura): 200 capre campionate; H. contortus adulto presente in 126 capre (63%, 126/200), non 126 vermi. Sequenziati 54 isolati adulti maschi. F200Y è la mutazione più comune (13% dei campioni con sequenza valida), seguita da E198A ed E198K (9% ciascuna). F167Y assente; nessun eterozigote per gli SNP di resistenza. (2023).",
@@ -332,7 +332,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/37321794/"
               },
-              "prova": "Direzione rispetto all'affermazione: neutro. Limite: associazione tra mutazioni e fenotipo non misurata; nessun dato sul meccanismo"
+              "prova": "Direzione rispetto all'affermazione: neutro. Limite: associazione tra mutazioni e fenotipo non misurata; nessun dato sul meccanismo."
             },
             {
               "testo": "albendazolo ossido, mebendazolo, oxfendazolo; Trichuris trichiura (tricocefalo umano), Corea del Sud; beta-tubulina: conservazione della cavità di legame. Risultato: Nessuna delle mutazioni canoniche F167Y, E198A, F200Y è presente. Le due varianti nuove (G308W, A352D) sono fuori dalla cavità. Il docking dà orientamenti conservati e ΔG tra -5,3 e -6,7 kcal/mol. (2026).",
@@ -343,7 +343,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/43038298/"
               },
-              "prova": "Direzione rispetto all'affermazione: neutro. Limite: docking su modello omologo, non prova di legame; dati solo di popolazione coreana"
+              "prova": "Direzione rispetto all'affermazione: neutro. Limite: docking su modello omologo, non prova di legame; dati solo di popolazione coreana."
             },
             {
               "testo": "albendazolo e albendazolo sulfossido; Echinococcus granulosus, protoscolici (cestode): immunoreattività della tubulina. Risultato: I protoscolici trattati mostrano meno immunoreattività della tubulina rispetto ai controlli. Nessun dato quantitativo nell'abstract. (1995).",
@@ -354,7 +354,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/7501645/"
               },
-              "prova": "Direzione rispetto all'affermazione: supporta. Limite: cestode e non nematode; alterazione della tubulina non dimostra il sito di legame"
+              "prova": "Direzione rispetto all'affermazione: supporta. Limite: cestode e non nematode; alterazione della tubulina non dimostra il sito di legame."
             }
           ]
         },
@@ -370,7 +370,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/4732035/"
               },
-              "prova": "Direzione rispetto all'affermazione: neutro. Limite: abstract assente; non si può confermare il blocco dell'assorbimento"
+              "prova": "Riletto solo il record PubMed (titolo e termini indicizzati), non il dato. Direzione rispetto all'affermazione: neutro. Limite: abstract assente; non si può confermare il blocco dell'assorbimento."
             },
             {
               "testo": "mebendazole; tiabendazolo; Nippostrongylus brasiliensis, adulti (nematode, ratto): uptake e metabolismo del glucosio; glicogeno endogeno; lattato escreto. Risultato (versione corretta dopo la rilettura): inibizione dell'uptake e del metabolismo del glucosio, aumento dell'uso di glicogeno endogeno e dell'escrezione di lattato; nessun numero né concentrazione nell'abstract (1990).",
@@ -381,7 +381,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/2345031/"
               },
-              "prova": "Direzione rispetto all'affermazione: supporta. Limite: nessuna misura della tubulina; in vitro; nessuna dose"
+              "prova": "Direzione rispetto all'affermazione: supporta. Limite: nessuna misura della tubulina; in vitro; nessuna dose."
             },
             {
               "testo": "mebendazole; CDRI Comp. 81-470 (composto sperimentale, non benzimidazolo di riferimento); Ancylostoma ceylanicum e Nippostrongylus brasiliensis (nematodi): uptake del glucosio; PEP carbossichinasi; LDH; ATP mitocondriale. Risultato (versione corretta dopo la rilettura): Il composto CDRI 81-470 è un benzimidazolo carbammato sperimentale (non un farmaco di riferimento). A 10 e 50 µM entrambi i composti inibiscono il consumo e la conversione del glucosio nei metaboliti finali; il passaggio verso acido lattico «appeared to be the result of» inibizione della PEP carbossichinasi e aumento della LDH; inibizione della produzione di ATP mitocondriale. Nessun dato numerico nell'abstract; la tubulina non è misurata. (1989).",
@@ -392,7 +392,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/2633984/"
               },
-              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: effetti enzimatici e mitocondriali diretti, non mediati dalla tubulina; la tubulina non è misurata"
+              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: effetti enzimatici e mitocondriali diretti, non mediati dalla tubulina; la tubulina non è misurata."
             },
             {
               "testo": "mebendazole; elminti (rassegna clinica): meccanismo di azione. Risultato: l'abstract afferma che la distruzione microtubulare uccide gli elminti inibendo l'uptake del glucosio; nessun dato sperimentale nell'abstract (1979).",
@@ -403,7 +403,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/484964/"
               },
-              "prova": "Direzione rispetto all'affermazione: supporta. Limite: affermazione di una revisione del 1979, non un dato; fonte primaria non citata nell'abstract"
+              "prova": "Direzione rispetto all'affermazione: supporta. Limite: affermazione di una revisione del 1979, non un dato; fonte primaria non citata nell'abstract."
             },
             {
               "testo": "mebendazole; Ascaris suum, intestino (maiale come ospite): ultrastruttura intestinale; glicogeno; fosfatasi acida. Risultato: a 6-9 h: assenza di granuli secretori nel terminal web, accumulo di granuli nell'area del Golgi, vacuoli autofagici, perdita di glicogeno; a 15-24 h degenerazione di quasi tutto il citoplasma e microvilli ridotti e rigonfi; attivita della fosfatasi acida persa nei microvilli (1975).",
@@ -414,7 +414,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/1117352/"
               },
-              "prova": "Direzione rispetto all'affermazione: supporta. Limite: in vivo, nessuna misura della tubulina; ordine temporale (glicogeno perso a 6 h) non prova causa; anno 1975 con metodi d'epoca"
+              "prova": "Direzione rispetto all'affermazione: supporta. Limite: in vivo, nessuna misura della tubulina; ordine temporale (glicogeno perso a 6 h) non prova causa; anno 1975 con metodi d'epoca."
             },
             {
               "testo": "albendazole; Ascaris suum adulto (nematode, maiale): ultrastruttura dell'epitelio intestinale. Risultato: corpi densi necrotici, figure mieliniche (lisosomi/autolisi), disgregazione ed erosione dei microvilli, soprattutto nella zona centrale delle cellule intestinali. Nessun dato su dose e tempo nell'abstract. (1996).",
@@ -425,7 +425,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/8756057/"
               },
-              "prova": "Direzione rispetto all'affermazione: supporta. Limite: albendazole, non mebendazole; in vitro; nessuna misura della tubulina"
+              "prova": "Direzione rispetto all'affermazione: supporta. Limite: albendazole, non mebendazole; in vitro; nessuna misura della tubulina."
             },
             {
               "testo": "mebendazole; albendazole; parbendazolo; tiabendazolo; Ascaris suum, Fasciola hepatica, Moniezia expansa (enzimi): attivita di malato deidrogenasi. Risultato: il mebendazole ha la massima inibizione tra i quattro; per gli altri farmaci il sito di azione resta non chiaro. Nessun numero nell'abstract. (1987).",
@@ -436,7 +436,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/3617430/"
               },
-              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: bersaglio enzimatico diretto, indipendente dalla tubulina, nella via del glicogeno; per albendazole il dato e incerto"
+              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: bersaglio enzimatico diretto, indipendente dalla tubulina, nella via del glicogeno; per albendazole il dato e incerto."
             },
             {
               "testo": "mebendazole e altri anthelmintici (praziquantel, candidati); Ancylostoma ceylanicum, mitocondri (nematode): formazione di ATP mitocondriale; consumo di ossigeno. Risultato: il mebendazole ha l'effetto maggiore sulla formazione di ATP; il consumo di ossigeno risponde poco (tranne praziquantel). Nessun numero nell'abstract. (1990).",
@@ -447,7 +447,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/2401530/"
               },
-              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: effetto diretto sul mitocondrio, non mediato dalla tubulina; non misurato nel tempo"
+              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: effetto diretto sul mitocondrio, non mediato dalla tubulina; non misurato nel tempo."
             },
             {
               "testo": "mebendazole; tiabendazolo; Trichinella spiralis, larve muscolari (nematode, non intestino): glucosio libero; glicogeno; fumarato reduttasi. Risultato: il mebendazole riduce il glucosio libero in vivo e in vitro; glicogeno e proteine restano invariati; la fumarato reduttasi e inibita solo dal tiabendazolo (1987).",
@@ -458,7 +458,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/3670899/"
               },
-              "prova": "Direzione rispetto all'affermazione: contraddice. Limite: contraddice il calo di glicogeno e la fumarato reduttasi come bersaglio del mebendazole; specie e stadio diversi da Ascaris"
+              "prova": "Direzione rispetto all'affermazione: contraddice. Limite: contraddice il calo di glicogeno e la fumarato reduttasi come bersaglio del mebendazole; specie e stadio diversi da Ascaris."
             },
             {
               "testo": "benzimidazoli anthelmintici e loro metaboliti inattivi; Ascaris suum, estratti intestinali; tubulina: binding a tubulina; polimerizzazione in microtubuli. Risultato: i BZ inibiscono il binding di [3H]colchicina e la polimerizzazione in vitro; anche i metaboliti inattivi si legano alla tubulina. Nessun numero nell'abstract. (1984).",
@@ -469,7 +469,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/6487354/"
               },
-              "prova": "Direzione rispetto all'affermazione: supporta. Limite: in vitro; il legame dei metaboliti inattivi indebolisce l'idea che il legame basti a spiegare l'azione"
+              "prova": "Direzione rispetto all'affermazione: supporta. Limite: in vitro; il legame dei metaboliti inattivi indebolisce l'idea che il legame basti a spiegare l'azione."
             },
             {
               "testo": "benzimidazol-carbammati (incluso mebendazolo, albendazolo, fenbendazolo); uova di Haemonchus contortus; tubulina di mammifero: schiusa delle uova; polimerizzazione della tubulina. Risultato: i composti forti inibitori della tubulina di mammifero bloccano la schiusa; i non inibitori no. Correlazione, nessun numero nell'abstract. (1987).",
@@ -480,7 +480,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/3564338/"
               },
-              "prova": "Direzione rispetto all'affermazione: neutro. Limite: correlazione su uova (stadio diverso dal verme adulto); gli autori ne discutono i limiti"
+              "prova": "Direzione rispetto all'affermazione: neutro. Limite: correlazione su uova (stadio diverso dal verme adulto); gli autori ne discutono i limiti."
             },
             {
               "testo": "tiabendazolo; mebendazolo; cambendazolo; Haemonchus contortus, mitocondri (nematode di ovini): attivita della fumarato reduttasi. Risultato: attivita ridotta solo nei ceppi resistenti al tiabendazolo australiani; il ceppo resistente al mebendazolo non differisce dal sensibile; la resistenza non è correlata in generale alla fumarato reduttasi (1983).",
@@ -491,7 +491,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/6877276/"
               },
-              "prova": "Direzione rispetto all'affermazione: contraddice. Limite: contraddice la fumarato reduttasi come meccanismo generale del mebendazolo; resistenza con altro farmaco"
+              "prova": "Direzione rispetto all'affermazione: contraddice. Limite: contraddice la fumarato reduttasi come meccanismo generale del mebendazolo; resistenza con altro farmaco."
             },
             {
               "testo": "mebendazole (con niclosamide, praziquantel); Hymenolepis diminuta, mitocondri (cestode): idrolisi dell'ATP. Risultato: il mebendazole non ha effetto sull'idrolisi dell'ATP (1995).",
@@ -502,7 +502,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/7676597/"
               },
-              "prova": "Direzione rispetto all'affermazione: contraddice. Limite: misura l'idrolisi, non la sintesi di ATP (la domanda riguarda la carenza di ATP); cestode, non nematode"
+              "prova": "Direzione rispetto all'affermazione: contraddice. Limite: misura l'idrolisi, non la sintesi di ATP (la domanda riguarda la carenza di ATP); cestode, non nematode."
             },
             {
               "testo": "albendazolo e albendazolo sulfossido (ABZSO); Ascaris suum e Fasciola hepatica, parassiti da animali non trattati: diffusione e disponibilita nel parassita. Risultato: in A. suum l'AUC del parassita e 4,19 per ABZ e 0,25 per ABZSO (minore che in F. hepatica) (2001).",
@@ -513,7 +513,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/11728018/"
               },
-              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: ex vivo, non in vivo; la concentrazione del metabolita attivo nel verme e bassa, quindi l'attribuzione dell'effetto all'albendazolo e a ABZSO va discussa"
+              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: ex vivo, non in vivo; la concentrazione del metabolita attivo nel verme e bassa, quindi l'attribuzione dell'effetto all'albendazolo e a ABZSO va discussa."
             },
             {
               "testo": "benzimidazoli (tiabendazolo, mebendazolo); Trichostrongylus colubriformis (nematode di ruminanti), ceppi sensibili e resistenti: microtubuli; binding di benzimidazoli alla tubulina. Risultato: nel ceppo sensibile il trattamento ha effetti maggiori su secrezione, microtubuli e binding di colchicina; nel resistente il binding dei BZ e molto ridotto (1985).",
@@ -524,7 +524,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/3840531/"
               },
-              "prova": "Direzione rispetto all'affermazione: supporta. Limite: la resistenza e legata a minore affinita della tubulina: nesso tubulina-effetto sostenuto anche dalla resistenza, ma nessuna sequenza temporale"
+              "prova": "Direzione rispetto all'affermazione: supporta. Limite: la resistenza e legata a minore affinita della tubulina: nesso tubulina-effetto sostenuto anche dalla resistenza, ma nessuna sequenza temporale."
             }
           ]
         },
@@ -540,7 +540,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/15500920/"
               },
-              "prova": "Direzione rispetto all'affermazione: supporta. Limite: protozoi, proteina ricombinante, in vitro; i valori di MBZ e ABZ non sono separati nell'abstract"
+              "prova": "Direzione rispetto all'affermazione: supporta. Limite: protozoi, proteina ricombinante, in vitro; i valori di MBZ e ABZ non sono separati nell'abstract."
             },
             {
               "testo": "fenbendazolo, MBZ, oxibendazolo, ABZ, ABZ-solfossido (ABZSO), ABZ-solfone, oxfendazolo, tiabendazolo; Haemonchus contortus (uova e vermi adulti), tubulina grezza: IC50 e Ka dei BZ; confronto con potenza anti-elmintica. Risultato: IC50, Ka e Bmax correlano con la potenza terapeutica tranne per oxfendazolo e ABZSO, con Ka più bassi del previsto; il legame di [3H]ABZ è ad alta affinità e ridotto nel ceppo resistente. Valori numerici non nell'abstract. (1991).",
@@ -551,7 +551,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/1889474/"
               },
-              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: nematode veterinario, tubulina grezza; ABZSO è il metabolita, non il farmaco madre"
+              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: nematode veterinario, tubulina grezza; ABZSO è il metabolita, non il farmaco madre."
             },
             {
               "testo": "MBZ e OBZ come radioligandi; spiazzamento con OBZ, MBZ, oxfendazolo, ABZ, fenbendazolo, tiabendazolo; Haemonchus contortus, ceppi sensibili e resistenti al tiabendazolo: ranking dei BZ per affinità; perdita di recettori ad alta affinità nel ceppo resistente. Risultato: nel ceppo resistente cala il Bmax (non il Ka); il ranking dei BZ è approssimativamente indipendente dal radioligando e dal ceppo; perdita di recettori più marcata per OBZ che per MBZ. Valori numerici non nell'abstract. (1990).",
@@ -562,7 +562,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/2325707/"
               },
-              "prova": "Direzione rispetto all'affermazione: supporta. Limite: in vitro, un solo nematode; il ranking è per affinità, non per potenza clinica"
+              "prova": "Direzione rispetto all'affermazione: supporta. Limite: in vitro, un solo nematode; il ranking è per affinità, non per potenza clinica."
             },
             {
               "testo": "ABZ, parbendazolo, OBZ, MBZ, oxfendazolo, fenbendazolo, tiabendazolo (confronto nel test di schiusa); Haemonchus contortus, ceppi sensibili e resistenti: riduzione del legame nel ceppo resistente per ciascun BZ; fattore di resistenza per BZ. Risultato: il legame è ridotto nel ceppo resistente per tutti i BZ, ma l'entità dipende dalla struttura; MBZ lega meglio il tubulina resistente; il fattore di resistenza di MBZ nel test di schiusa è inferiore a quello di ABZ. (1986).",
@@ -573,7 +573,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/3755220/"
               },
-              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: nematode veterinario, 1986; il risultato di MBZ è peculiare, non generalizzato agli altri BZ"
+              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: nematode veterinario, 1986; il risultato di MBZ è peculiare, non generalizzato agli altri BZ."
             },
             {
               "testo": "ABZ, ABZ-solfossido (SX), ABZ-solfone (SO), MBZ, OBZ, cambendazolo, parbendazolo, triclabendazolo; Fasciola hepatica (omogenati e vermi interi): inibizione del legame della colchicina; embrionazione delle uova. Risultato (versione corretta dopo la rilettura): Nel trematode Fasciola il legame della colchicina è inibito in vitro da albendazolo e metaboliti; i vermi recuperati da pecore trattate con ABZ a 12 o 24 h non mostrano ridotto legame della colchicina (dato di vermi interi, non di tessuto). (1986).",
@@ -584,7 +584,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/3701915/"
               },
-              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: trematode; in vivo l'effetto sul legame non si vede; la potenza di MBZ non è quantificata nell'abstract"
+              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: trematode; in vivo l'effetto sul legame non si vede; la potenza di MBZ non è quantificata nell'abstract."
             },
             {
               "testo": "MBZ (meccanismo studiato), ABZ, fenbendazolo, ossibendazolo (in screening); linee di melanoma umano M-14 e SK-Mel-19 e melanociti non tumorali melan-a: inibizione della crescita e apoptosi. Risultato: 4 dei 10 composti attivi sono BZ (MBZ, ABZ, fenbendazolo, ossibendazolo); MBZ con IC50 medio 0.32 microM e apoptosi preferenziale nelle cellule di melanoma; meccanismo mediato da fosforilazione di Bcl-2. Il meccanismo di MBZ non è stato dimostrato per ABZ nell'abstract. (2008).",
@@ -595,7 +595,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/18667591/"
               },
-              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: cellule umane in vitro; l'apoptosi via Bcl-2 è stata studiata solo per MBZ; non è un dato su tubulina in cellule umane"
+              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: cellule umane in vitro; l'apoptosi via Bcl-2 è stata studiata solo per MBZ; non è un dato su tubulina in cellule umane."
             },
             {
               "testo": "vari BZ (ABZ citato esplicitamente); fumarato reduttasi di Ascaris suum (elminto): inibizione della fumarato reduttasi. Risultato: BZ attivi e inattivi inibiscono in misura simile fino al 50%; l'inibizione da ABZ non si vede quando l'enzima è preincubato con NADH. (1984).",
@@ -606,7 +606,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/6518278/"
               },
-              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: in vitro, nematode; il dato contraddice che la fumarato reduttasi sia il bersaglio anti-elmintico specifico di ABZ"
+              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: in vitro, nematode; il dato contraddice che la fumarato reduttasi sia il bersaglio anti-elmintico specifico di ABZ."
             },
             {
               "testo": "triclabendazolo e suoi metaboliti; altri BZ come confronto; mitocondri di cestodi (Echinococcus multilocularis), trematodi, nematodi e cellule di mammifero: inibizione SDH. Risultato: triclabendazolo e metaboliti inibiscono SDH; altri BZ no. (2026).",
@@ -617,7 +617,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/42059379/"
               },
-              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: il triclabendazolo non è ABZ né MBZ; il dato mostra che la classe non agisce in modo uniforme sul metabolismo"
+              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: il triclabendazolo non è ABZ né MBZ; il dato mostra che la classe non agisce in modo uniforme sul metabolismo."
             },
             {
               "testo": "ABZ 400 mg + ivermectina; ABZ + MBZ 500 mg; ABZ + oxantel pamoato; MBZ 500 mg da sola; bambini infetti da Trichuris trichiura (nematode), Pemba, Tanzania: guarigione da T. trichiura e riduzione delle uova. Risultato: ABZ+oxantel 74/108 (68.5%) e ABZ+ivermectina 30/109 (27.5%) superiori a MBZ sola 9/107 (8.4%); ABZ+MBZ 9/107 (8.4%), come MBZ sola; riduzione uova ABZ+MBZ 51.6% vs MBZ 58.5%. (2015).",
@@ -628,7 +628,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/25589326/"
               },
-              "prova": "Direzione rispetto all'affermazione: contraddice. Limite: non è un confronto ABZ vs MBZ in monoterapia; la combinazione ABZ+MBZ non migliora MBZ; solo Trichuris"
+              "prova": "Direzione rispetto all'affermazione: contraddice. Limite: non è un confronto ABZ vs MBZ in monoterapia; la combinazione ABZ+MBZ non migliora MBZ; solo Trichuris."
             },
             {
               "testo": "ABZ, MBZ, ABZ-solfossido, ABZ-solfone, oxantel pamoato e combinazioni; CYP umani ricombinanti; ratti Sprague-Dawley: AUC e Cmax plasmatici. Risultato: in ratti, l'AUC di MBZ è 3.5 volte e la Cmax 2.8 volte maggiore quando co-somministrata con ABZ rispetto a MBZ sola; ABZ-solfone 1.3 volte. (2016).",
@@ -639,7 +639,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/27480864/"
               },
-              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: ratti e CYP ricombinanti, non uomo; interazione farmacocinetica, non meccanismo sul parassita"
+              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: ratti e CYP ricombinanti, non uomo; interazione farmacocinetica, non meccanismo sul parassita."
             },
             {
               "testo": "MBZ 1000 mg o ABZ 400 mg, con e senza ritonavir (breve e lungo termine); uomo (16 volontari sani): AUC0-24 e Cmax di ABZ, MBZ e ABZSO. Risultato: con ritonavir a lungo termine, AUC0-24 di ABZ scende al 27% e quella di MBZ al 43% del basale; Cmax al 26% e 41%. (2009).",
@@ -650,7 +650,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/19562329/"
               },
-              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: uomo sano, interazione con inibitore CYP3A4; il dato mostra che i due farmaci hanno PK diverse nella stessa interazione, non un meccanismo"
+              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: uomo sano, interazione con inibitore CYP3A4; il dato mostra che i due farmaci hanno PK diverse nella stessa interazione, non un meccanismo."
             },
             {
               "testo": "MBZ, ABZ, ricobendazolo; topo (in vivo) e caratterizzazione in vitro di solubilità: AUC e Cmax dopo somministrazione orale. Risultato: maggiore solubilità aumenta AUC e Cmax e riduce Tmax; la dissoluzione è lo stadio limitante l'assorbimento di questi farmaci. (2004).",
@@ -661,7 +661,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/15019066/"
               },
-              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: topo; i tre farmaci sono nello stesso studio ma i valori per farmaco non sono nell'abstract"
+              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: topo; i tre farmaci sono nello stesso studio ma i valori per farmaco non sono nell'abstract."
             },
             {
               "testo": "ABZ (ceppo selezionato) e MBZ come sfida; Ancylostoma ceylanicum (ceppo selezionato per resistenza all'albendazolo): fenotipo, resistenza crociata a MBZ. Risultato: il ceppo resistente ad ABZ mostra resistenza crociata a MBZ; non c'è resistenza crociata a ivermectina e nitazoxanide. (2022).",
@@ -672,7 +672,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/36179854/"
               },
-              "prova": "Direzione rispetto all'affermazione: supporta. Limite: un solo ceppo, un solo ospite (criceto); è un argomento sulla somiglianza del bersaglio nei nematodi, non su potenza o meccanismo"
+              "prova": "Direzione rispetto all'affermazione: supporta. Limite: un solo ceppo, un solo ospite (criceto); è un argomento sulla somiglianza del bersaglio nei nematodi, non su potenza o meccanismo."
             },
             {
               "testo": "ABZ, MBZ, levamisolo, pirantel pamoato (dose singola); nematodi trasmessi per il suolo nell'uomo: Ascaris lumbricoides, uncinaria, Trichuris trichiura: tasso di guarigione per specie. Risultato: Ascaris: ABZ 88% (IC95% 79-93), MBZ 95% (91-97); Trichuris: ABZ 28% (13-39), MBZ 36% (16-51); uncinaria: ABZ 72% (59-81), MBZ 15% (1-27). (2008).",
@@ -683,7 +683,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/18430913/"
               },
-              "prova": "Direzione rispetto all'affermazione: contraddice. Limite: dose singola, risultati molto diversi per specie; la somiglianza di meccanismo non si traduce in efficacia uguale; dati 2008, prima dei dati di resistenza successivi"
+              "prova": "Direzione rispetto all'affermazione: contraddice. Limite: dose singola, risultati molto diversi per specie; la somiglianza di meccanismo non si traduce in efficacia uguale; dati 2008, prima dei dati di resistenza successivi."
             },
             {
               "testo": "ABZ, MBZ, levamisolo, pirantel pamoato; nematodi intestinali nell'uomo: guarigione e riduzione uova per specie; trend 1995-2015. Risultato: uncinaria: ABZ guarigione 79.5% (71.5-85.6); Trichuris: MBZ migliore 42.1% (25.9-60.2); ABZ contro Trichuris cala da 38.6% (1995) a 16.4% (2015). (2017).",
@@ -694,7 +694,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/28947636/"
               },
-              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: dato di efficacia clinica, non di meccanismo; declino temporale di ABZ contro Trichuris, causa non stabilita"
+              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: dato di efficacia clinica, non di meccanismo; declino temporale di ABZ contro Trichuris, causa non stabilita."
             },
             {
               "testo": "ABZ e MBZ (dose singola); nematodi trasmessi per il suolo in bambini (Ascaris, Trichuris, uncinaria): ERR e CR per specie. Risultato: CR ABZ: Trichuris 50.8%, Ascaris 91.3%, uncinaria 78.32%; CR MBZ: Trichuris 48.15%, Ascaris 92.8%, uncinaria 49.32%. (2024).",
@@ -705,7 +705,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/38696109/"
               },
-              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: non è un confronto diretto randomizzato; eterogeneità alta; i due farmaci hanno efficacia simile su Trichuris e Ascaris e molto diversa su uncinaria"
+              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: non è un confronto diretto randomizzato; eterogeneità alta; i due farmaci hanno efficacia simile su Trichuris e Ascaris e molto diversa su uncinaria."
             }
           ]
         },
@@ -721,7 +721,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/2152732/"
               },
-              "prova": "Direzione rispetto all'affermazione: neutro. Limite: non descrive alcun meccanismo; non chiarisce se il nome indica l'albendazolo o un composto diverso"
+              "prova": "Direzione rispetto all'affermazione: neutro. Limite: non descrive alcun meccanismo; non chiarisce se il nome indica l'albendazolo o un composto diverso."
             },
             {
               "testo": "albendazole sulfoxide (ABZSO, metabolita dell'albendazolo); il titolo dice 'abendazole sulfoxide', l'abstract 'albendazole sulfoxide'; Caenorhabditis elegans (nematode libero, non parassita); animali per la farmacocinetica: letalità su C. elegans; parametri farmacocinetici. Risultato: letalità dell'idrogel con ABZSO a 1, 2 e 4 mg/ml superiore al gruppo PLGA-PEG-PLGA (P<0,05); rilascio prolungato rispetto a ABZSO semplice (nessun valore numerico nell'abstract) (2017).",
@@ -732,7 +732,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/28028630/"
               },
-              "prova": "Direzione rispetto all'affermazione: neutro. Limite: C. elegans non è un parassita; nessun dato su tubulina, glucosio, glicogeno o ATP; farmaco è il metabolita dell'albendazolo"
+              "prova": "Direzione rispetto all'affermazione: neutro. Limite: C. elegans non è un parassita; nessun dato su tubulina, glucosio, glicogeno o ATP; farmaco è il metabolita dell'albendazolo."
             },
             {
               "testo": "'abendazole' per la terapia; MeSH indica albendazole; uomo; Trichinella spiralis: positività anticorpi IFAT dopo terapia. Risultato: positività anticorpi 100% a una settimana dalla terapia con abendazolo, scesa al 25% a 4 mesi (1998).",
@@ -743,7 +743,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/9879735/"
               },
-              "prova": "Direzione rispetto all'affermazione: neutro. Limite: sierologia, non meccanismo; nome del farmaco incerto (probabile albendazolo); nessun gruppo di controllo nell'abstract"
+              "prova": "Direzione rispetto all'affermazione: neutro. Limite: sierologia, non meccanismo; nome del farmaco incerto (probabile albendazolo); nessun gruppo di controllo nell'abstract."
             },
             {
               "testo": "emulsione di albendazolo (titolo: 'ablendazole', refuso); dosi 10 o 12,5 mg/kg/die; uomo; Echinococcus granulosus (echinococcosi cistica epatica): guarigione e recidiva ecografica. Risultato: guarigione 74,5% a fine trattamento, 83,1% a lungo termine; recidiva in 18 pazienti (10,2%) (2001).",
@@ -754,10 +754,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/12571934/"
               },
-              "prova": "Direzione rispetto all'affermazione: neutro. Limite: nessun dato meccanistico; formulazione specifica; nessun gruppo di controllo nell'abstract"
+              "prova": "Direzione rispetto all'affermazione: neutro. Limite: nessun dato meccanistico; formulazione specifica; nessun gruppo di controllo nell'abstract."
             },
             {
-              "testo": "albendazolo (abstract scritto 'abendazole'); uomo; Echinococcus granulosus (cisti epatica): scoleci vitali dopo terapia. Risultato (versione corretta dopo la rilettura): gruppo III (albendazolo 3 mesi preoperatori) 2 pazienti con scoleci vitali su circa 21 (2/21 = 9,5%) vs controllo 17 (80%), p<0,05. L'abstract riporta 0,9%, incoerente con 2/21; segnalare come discrepanza dell'abstract, non come dato. n non esplicito nell'abstract; 21 per gruppo ricavato dalle percentuali (10/21 = 47,6%, 7/21 = 33,3%). (2007).",
+              "testo": "albendazolo (abstract scritto 'abendazole'); uomo; Echinococcus granulosus (cisti epatica): scoleci vitali dopo terapia. Risultato (versione corretta dopo la rilettura): gruppo III (albendazolo per 3 mesi prima dell'intervento): 2 pazienti con scoleci vitali su circa 21 (2/21 = 9,5%) contro 17 (80%) nel gruppo di controllo, p<0,05. L'abstract riporta 0,9%, incoerente con 2/21: la discrepanza è dell'abstract e la percentuale non è utilizzabile. Il numero per gruppo (21) è ricavato dalle percentuali (10/21 = 47,6%; 7/21 = 33,3%) e non è dichiarato nell'abstract (2007).",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -765,7 +765,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/17426473/"
               },
-              "prova": "Direzione rispetto all'affermazione: neutro. Limite: esito surrogato (scoleci), non meccanismo; incoerenza numerica nell'abstract"
+              "prova": "Direzione rispetto all'affermazione: neutro. Limite: esito surrogato (scoleci), non meccanismo; incoerenza numerica nell'abstract."
             },
             {
               "testo": "albendazolo (abstract scritto 'abendazole'), dose standard e dose 100 volte superiore; microsporidio Encephalitozoon cuniculi (genotipi II e III) in topi immunocompetenti e immunodeficienti: numero di organi affetti e conteggio di spore. Risultato: dose standard riduce organi e spore; effetto minore sul genotipo III; dose 100x senza effetto sostanziale sul genotipo III (2020).",
@@ -776,7 +776,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/32152088/"
               },
-              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: microsporidio, non elminto; resistenza sul genotipo III; nessun dato meccanistico"
+              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: microsporidio, non elminto; resistenza sul genotipo III; nessun dato meccanistico."
             },
             {
               "testo": "abendazolo (abstract), trattamento a 5 settimane dall'infezione (probabile albendazolo); topi infetti con Trichinella spiralis: antigeni circolanti di T. spiralis dopo trattamento. Risultato: antigene rilevato al picco del 100% (10/10) a 8 giorni dal trattamento, sotto il limite a 42 giorni (2012).",
@@ -787,7 +787,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/22730960/"
               },
-              "prova": "Direzione rispetto all'affermazione: neutro. Limite: marcatore antigenico, non meccanismo; nome del farmaco incerto"
+              "prova": "Direzione rispetto all'affermazione: neutro. Limite: marcatore antigenico, non meccanismo; nome del farmaco incerto."
             },
             {
               "testo": "albendazolo nel testo; la parola chiave 'Abendazol' è un refuso; uomo; Toxocara canis (tossocariasi): risoluzione dell'eosinofilia. Risultato: trattamento con albendazolo: 82,3% di efficacia nei 45 pazienti vs gruppo senza albendazolo (p=0,007); nel sottogruppo senza steroidi 83,3% vs 28,6% (p=0,045) (2017).",
@@ -798,7 +798,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/28352060/"
               },
-              "prova": "Direzione rispetto all'affermazione: neutro. Limite: retrospettivo, nessun dato meccanistico; il nome del farmaco nei metadati è errato"
+              "prova": "Direzione rispetto all'affermazione: neutro. Limite: retrospettivo, nessun dato meccanistico; il nome del farmaco nei metadati è errato."
             },
             {
               "testo": "albendazolo e 13 benzimidazoli + 7 analoghi dell'albendazolo; protista Giardia duodenalis (non elminto); beta-tubulina del protista: resistenza all'albendazolo; mutazione della beta-tubulina. Risultato: mutazione E198K della beta-tubulina associata alla resistenza; in silico il legame di albendazolo si sovrappone parzialmente al sito della colchicina (2021).",
@@ -809,7 +809,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/34237690/"
               },
-              "prova": "Direzione rispetto all'affermazione: supporta. Limite: Giardia, non parassita elmintico; l'abstract dice che il meccanismo in Giardia è 'presunto ma non provato'; nessun dato su abendazolo"
+              "prova": "Direzione rispetto all'affermazione: supporta. Limite: Giardia, non parassita elmintico; l'abstract dice che il meccanismo in Giardia è 'presunto ma non provato'; nessun dato su abendazolo."
             },
             {
               "testo": "albendazolo come controllo standard; Haemonchus contortus (nematode, ovino); tubulina e glutammato deidrogenasi del parassita: legame in silico; attività antielmintica. Risultato: per l'albendazolo il docking indica il legame all'alfa-tubulina vicino al sito della colchicina, non alla beta-tubulina (2022).",
@@ -820,7 +820,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/35106389/"
               },
-              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: in silico; l'abstract attribuisce l'attività a più meccanismi; nessun dato sull'abendazolo"
+              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: in silico; l'abstract attribuisce l'attività a più meccanismi; nessun dato sull'abendazolo."
             },
             {
               "testo": "benzimidazoli incluso albendazolo e mebendazolo (abendazolo non incluso); beta-tubulina umana (sito della colchicina), target anticancro: ordine di affinità per il sito della colchicina. Risultato: ordine: flubendazolo > oxfendazolo > nocodazolo > mebendazolo > albendazolo > oxibendazolo > fenbendazolo > ciclobendazolo > tiabendazolo > bendazolo; mebendazolo sopra albendazolo (2021).",
@@ -831,7 +831,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/33842429/"
               },
-              "prova": "Direzione rispetto all'affermazione: neutro. Limite: solo in silico, su tubulina umana; abendazolo assente; non dimostra un confronto tra parassita e mammifero"
+              "prova": "Direzione rispetto all'affermazione: neutro. Limite: solo in silico, su tubulina umana; abendazolo assente; non dimostra un confronto tra parassita e mammifero."
             },
             {
               "testo": "albendazolo, albendazolo ossido, flubendazolo, mebendazolo, ossibendazolo, benomyl, carbendazim (sette benzimidazoli attivi); cellule CHO-K1 (ovaio di criceto), non parassiti: frequenza di micronuclei. Risultato: miscela ai livelli soglia: micronuclei circa 15,5%; osservato coerente con addizione di concentrazione (2013).",
@@ -842,7 +842,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/23547264/"
               },
-              "prova": "Direzione rispetto all'affermazione: neutro. Limite: cellule di mammifero, non parassiti; conferma che l'effetto sui microtubuli esiste anche nei mammiferi; nessun dato sull'abendazolo"
+              "prova": "Direzione rispetto all'affermazione: neutro. Limite: cellule di mammifero, non parassiti; conferma che l'effetto sui microtubuli esiste anche nei mammiferi; nessun dato sull'abendazolo."
             },
             {
               "testo": "albendazolo (ABZ) in combinazione con colchicina e 2-metossiestradiolo; cellule umane HCT-116 e DU145; topi nudi con tumore HCT-116: effetto antiproliferativo sinergico; sopravvivenza dei topi. Risultato: sinergia con basse concentrazioni di ABZ; prolungamento della sopravvivenza dei topi (valori non nell'abstract) (2013).",
@@ -853,7 +853,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/23432760/"
               },
-              "prova": "Direzione rispetto all'affermazione: supporta. Limite: cellule tumorali umane, non parassiti; supporta che l'albendazolo agisce sui microtubuli nei mammiferi; nessun dato sull'abendazolo"
+              "prova": "Direzione rispetto all'affermazione: supporta. Limite: cellule tumorali umane, non parassiti; supporta che l'albendazolo agisce sui microtubuli nei mammiferi; nessun dato sull'abendazolo."
             }
           ]
         },
@@ -869,7 +869,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/32858477/"
               },
-              "prova": "Direzione rispetto all'affermazione: supporta. Limite: sistema modello (C. elegans), non il parassita; il dato sul mebendazole non è presente"
+              "prova": "Direzione rispetto all'affermazione: supporta. Limite: sistema modello (C. elegans), non il parassita; il dato sul mebendazole non è presente."
             },
             {
               "testo": "albendazole e un secondo benzimidazolo; C. elegans N2 con alleli E198I, E198K, E198T, E198stop: resistenza, costo di fitness, dominanza. Risultato: tutti e quattro gli alleli conferiscono forte resistenza equivalente; nessun costo in assenza di farmaco; nessuno dei cinque è dominante. Numeri non letti nell'abstract (2021).",
@@ -880,7 +880,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/34637983/"
               },
-              "prova": "Direzione rispetto all'affermazione: supporta. Limite: C. elegans; alleli non ancora osservati in tutti i parassiti; nessun dato su mebendazole"
+              "prova": "Direzione rispetto all'affermazione: supporta. Limite: C. elegans; alleli non ancora osservati in tutti i parassiti; nessun dato su mebendazole."
             },
             {
               "testo": "benzimidazoli (dato di genotipo, non di farmaco); Haemonchus contortus (nematode di ruminanti), 148 maschi adulti: frequenza di alleli di resistenza. Risultato: F167Y assente; frequenze di sostituzioni E198A e F200Y differenti tra due località (E198A 44,8% e F200Y 20,1% a Yining; 11,3% e 13,4% a Tacheng). Nessun test fenotipico (2026).",
@@ -891,7 +891,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/42931220/"
               },
-              "prova": "Direzione rispetto all'affermazione: supporta. Limite: veterinario (ovini), non umano; nessun dato di efficacia del farmaco; campionamento da abattoio"
+              "prova": "Direzione rispetto all'affermazione: supporta. Limite: veterinario (ovini), non umano; nessun dato di efficacia del farmaco; campionamento da abattoio."
             },
             {
               "testo": "albendazole; uomo con geoelminti: Ascaris lumbricoides, Trichuris trichiura, Necator americanus: guarigione e riduzione uova; frequenza SNP pre/post. Risultato: guarigione (Kato-Katz/qPCR): Ascaris 95,8%/93,6%; Trichuris 28%/7,8%; Necator 88,9%/56,7%. SNP putativi presenti in Trichuris 23% e Necator 21% prima del trattamento, senza differenza pre/post (2022).",
@@ -902,7 +902,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/35895348/"
               },
-              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: gli SNP non si associano chiaramente alla risposta clinica; efficacia bassa per Trichuris; campione osservazionale"
+              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: gli SNP non si associano chiaramente alla risposta clinica; efficacia bassa per Trichuris; campione osservazionale."
             },
             {
               "testo": "albendazole; uomo con geoelminti: Trichuris trichiura, Ascaris lumbricoides, ancilostomi (Haiti, Kenya): efficacia di albendazole secondo specie e SNP. Risultato (versione corretta dopo la rilettura): i valori 3,1% → 55,3% (Haiti) e 51,3% → 67,8% (Kenya) riguardano Trichuris trichiura; lo studio comprende anche Panama (ancilostomi) (2013).",
@@ -913,7 +913,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/23738029/"
               },
-              "prova": "Direzione rispetto all'affermazione: supporta. Limite: supporto solo per Trichuris e solo in parte; per Ascaris e ancilostomi il dato ridimensiona il nesso; attribuzione dei numeri di frequenza alla specie non confermata nel frammento letto"
+              "prova": "Direzione rispetto all'affermazione: supporta. Limite: supporto solo per Trichuris e solo in parte; per Ascaris e ancilostomi il dato ridimensiona il nesso; attribuzione dei numeri di frequenza alla specie non confermata nel frammento letto."
             },
             {
               "testo": "albendazole; uomo: Trichuris trichiura: associazione SNP-resistenza. Risultato (versione corretta dopo la rilettura): Nel gene beta-tubulina sono state trovate variazioni lungo tutta la sequenza (esoni e introni), ma nessuna è associata agli SNP di resistenza proposti e nessuna è predetta con effetto significativo sulla funzione proteica. Nessuna differenza di diversità genetica pre/post trattamento. Per il secondo isotipo, analisi su genoma pubblico: nessuna evidenza di ruolo nella resistenza. Conclusione degli autori: i marcatori di resistenza esistono probabilmente fuori dalla beta-tubulina. (2024).",
@@ -924,7 +924,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/39546832/"
               },
-              "prova": "Direzione rispetto all'affermazione: contraddice. Limite: campione piccolo (n=6 accoppiati), area geografica ristretta; suggerisce marcatori di resistenza fuori dalla beta-tubulina"
+              "prova": "Direzione rispetto all'affermazione: contraddice. Limite: campione piccolo (n=6 accoppiati), area geografica ristretta; suggerisce marcatori di resistenza fuori dalla beta-tubulina."
             },
             {
               "testo": "albendazole e mebendazole (contesto); uomo: Trichuris trichiura e Ascaris lumbricoides; campioni fecali di Haiti e Panama: sensibilità e specificità del metodo. Risultato: saggi con alta sensibilità e specificità su campioni di campo e tolleranza agli inibitori fecali; validazione su grandi numeri ancora da fare (2017).",
@@ -935,7 +935,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/28081124/"
               },
-              "prova": "Direzione rispetto all'affermazione: neutro. Limite: metodologico, non dato di efficacia; nessun esito clinico"
+              "prova": "Direzione rispetto all'affermazione: neutro. Limite: metodologico, non dato di efficacia; nessun esito clinico."
             },
             {
               "testo": "benzimidazoli (dato di genotipo); Haemonchus contortus di ovini e caprini, Parana, Brasile: frequenza SNP di resistenza. Risultato (versione corretta dopo la rilettura): Frequenze di resistenza riportate come range tra aziende: F200Y 46,4-72,0%; F167Y 15,7-23,8%; E198A solo alleli sensibili (100% dei campioni). H. contortus prevalente nel 67% delle aziende (12/18). Nessun dato di efficacia del farmaco. (2024).",
@@ -946,7 +946,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/39654428/"
               },
-              "prova": "Direzione rispetto all'affermazione: supporta. Limite: veterinario; nessun dato di efficacia"
+              "prova": "Direzione rispetto all'affermazione: supporta. Limite: veterinario; nessun dato di efficacia."
             },
             {
               "testo": "albendazole; Ancylostoma ceylanicum (ancilostoma zoonotico): resistenza e presenza di SNP. Risultato: la resistenza indotta non è dovuta a SNP nei codoni 167, 198 o 200 (2019).",
@@ -957,7 +957,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/30697644/"
               },
-              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: i codoni canonici non spiegano tutta la resistenza; ceppo di laboratorio"
+              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: i codoni canonici non spiegano tutta la resistenza; ceppo di laboratorio."
             },
             {
               "testo": "albendazole (con parbendazolo per cross-resistenza); Giardia duodenalis (protozoo): resistenza, cambiamenti citoscheletrici, mutazione al codone 200. Risultato: resistenza senza mutazione al codone 200; cambiamenti citoscheletrici e riarrangiamenti cromosomici nella linea a 2 microM (1996).",
@@ -968,7 +968,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/9158790/"
               },
-              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: 1996; protozoo; in vitro; resistenza pu' essere indipendente dalla mutazione al codone 200"
+              "prova": "Direzione rispetto all'affermazione: ridimensiona. Limite: 1996; protozoo; in vitro; resistenza pu' essere indipendente dalla mutazione al codone 200."
             },
             {
               "testo": "mebendazole; uomo: tumori cerebrali pediatrici ricorrenti o progressivi (uso antitumorale): non letto. Risultato: stato del registro: COMPLETED; risultati non letti.",
@@ -979,10 +979,10 @@
                 "verificata": true,
                 "url": "https://clinicaltrials.gov/study/NCT02644291"
               },
-              "prova": "Direzione rispetto all'affermazione: neutro. Limite: non riletto nel dettaglio; dimostra un uso in cui l'effetto sui microtubuli delle cellule umane è terapeutico, quindi la selettività verso il parassita non è la base dell'uso"
+              "prova": "Direzione rispetto all'affermazione: neutro. Limite: non riletto nel dettaglio; dimostra un uso in cui l'effetto sui microtubuli delle cellule umane è terapeutico, quindi la selettività verso il parassita non è la base dell'uso."
             },
             {
-              "testo": "mebendazole; uomo: cancro gastrointestinale o di origine ignota: non letto. Risultato (versione corretta dopo la rilettura): Studio TERMINATED (registro ClinicalTrials.gov, API v2). Motivo di interruzione registrato: \"Lack of effect\" (mancanza di effetto). Data di inizio 2018-05-25 (ACTUAL). Nessun risultato pubblicato sul registro (resultsSection assente). Lo studio non è antiparassitario: va descritto come studio anticancro con mebendazolo..",
+              "testo": "mebendazole; uomo: cancro gastrointestinale o di origine ignota: non letto. Risultato (versione corretta dopo la rilettura): studio terminato (registro ClinicalTrials.gov) con motivo registrato «Lack of effect» (mancanza di effetto); inizio 2018-05-25; nessun risultato pubblicato nel registro. È uno studio anticancro con mebendazolo, non antiparassitario.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "NCT",
@@ -990,7 +990,7 @@
                 "verificata": true,
                 "url": "https://clinicaltrials.gov/study/NCT03628079"
               },
-              "prova": "Direzione rispetto all'affermazione: neutro. Limite: terminato: non si può dedurre nulla sull'esito; registro riletto solo per titolo e stato"
+              "prova": "Direzione rispetto all'affermazione: neutro. Limite: terminato: non si può dedurre nulla sull'esito; registro riletto solo per titolo e stato."
             }
           ]
         },
@@ -998,7 +998,7 @@
           "titolo": "Controesempi e ribaltamenti trovati dal giro 3",
           "voci": [
             {
-              "testo": "Controllo del giro 3 (N2, esito RIBALTATA). Effect of Clinically Used Microtubule Targeting Drugs on Viral Infection and Transport Function (2022): Riletto su PubMed: 'obtain crystallographic high-resolution information of the Mebendazole-tubulin complex'. Parole chiave: 'mebendazole-tubulin complex crystal structure'. Conferma l'esistenza di una struttura cristallografica mebendazolo-tubulina..",
+              "testo": "Controllo del giro 3 (N2, esito RIBALTATA). Effect of Clinically Used Microtubule Targeting Drugs on Viral Infection and Transport Function (2022): Riletto su PubMed: 'obtain crystallographic high-resolution information of the Mebendazole-tubulin complex'. Parole chiave: 'mebendazole-tubulin complex crystal structure'. Conferma l'esistenza di una struttura cristallografica mebendazolo-tubulina.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1006,10 +1006,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/35408808/"
               },
-              "prova": "Mebendazolo: struttura cristallografica esistente (verificata sull'abstract PubMed di 35408808; ID PDB non riletti). Albendazolo: nessuna struttura trovata (né cristallografica né crio-EM); quindi la parte sull'albendazolo della negativa resta CONFERMATA per le ricerche fatte, ma la negativa come scritta è falsa per il mebendazolo. Il PDB 7DBC (parbendazolo-tubulina, 2.4 Å) è comparso in WebSearch"
+              "prova": "Esito del controllo indipendente: RIBALTATA. Ricerche rifatte con termini diversi; record riletti su PubMed."
             },
             {
-              "testo": "Controllo del giro 3 (N3, esito PARZIALE). A comparison of the interaction of anthelmintic benzimidazoles with tubulin isolated from mammalian tissue and the parasitic nematode Ascaridia galli (1984): Riletto su PubMed: colchicina e 'a range of anthelmintic benzimidazoles' inibiscono la polimerizzazione in vitro di tubulina purificata dal nematode Ascaridia galli; l'inibizione è più marcata che sulla tubulina di mammifero; tiabendazolo e oxfendazolo sono inibitori buoni della tubulina nematode e quasi privi di effetto su quella di mammifero. L'abstract non nomina mebendazolo né albendazolo..",
+              "testo": "Controllo del giro 3 (N3, esito PARZIALE). A comparison of the interaction of anthelmintic benzimidazoles with tubulin isolated from mammalian tissue and the parasitic nematode Ascaridia galli (1984): Riletto su PubMed: colchicina e 'a range of anthelmintic benzimidazoles' inibiscono la polimerizzazione in vitro di tubulina purificata dal nematode Ascaridia galli; l'inibizione è più marcata che sulla tubulina di mammifero; tiabendazolo e oxfendazolo sono inibitori buoni della tubulina nematode e quasi privi di effetto su quella di mammifero. L'abstract non nomina mebendazolo né albendazolo.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1017,10 +1017,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/6712717/"
               },
-              "prova": "La negativa, come scritta, è ribaltata per la classe: esiste un saggio in vitro di polimerizzazione con tubulina purificata da un nematode (Ascaridia galli, PMID 6712717) inibita da benzimidazoli. Non posso però confermare che mebendazolo e albendazolo siano tra i composti testati: l'abstract non li nomina, va riletto il testo completo (non disponibile con gli strumenti di questo giro). Non trovat"
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti su PubMed."
             },
             {
-              "testo": "Controllo del giro 3 (N3, esito PARZIALE). In vitro selection of Haemonchus contortus for benzimidazole resistance reveals a mutation at amino acid 198 of beta-tubulin (2009): Riletto su PubMed: nell'introduzione 'Benzimidazoles block the polymerization of nematode microtubules' (affermazione di contesto, senza saggio di polimerizzazione proprio; il lavoro è di selezione in vitro e sequenziamento)..",
+              "testo": "Controllo del giro 3 (N3, esito PARZIALE). In vitro selection of Haemonchus contortus for benzimidazole resistance reveals a mutation at amino acid 198 of beta-tubulin (2009): Riletto su PubMed: nell'introduzione 'Benzimidazoles block the polymerization of nematode microtubules' (affermazione di contesto, senza saggio di polimerizzazione proprio; il lavoro è di selezione in vitro e sequenziamento).",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1028,10 +1028,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/19616042/"
               },
-              "prova": "La negativa, come scritta, è ribaltata per la classe: esiste un saggio in vitro di polimerizzazione con tubulina purificata da un nematode (Ascaridia galli, PMID 6712717) inibita da benzimidazoli. Non posso però confermare che mebendazolo e albendazolo siano tra i composti testati: l'abstract non li nomina, va riletto il testo completo (non disponibile con gli strumenti di questo giro). Non trovat"
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti su PubMed."
             },
             {
-              "testo": "Controllo del giro 3 (N3, esito PARZIALE). Liver fluke β-tubulin isotype 2 binds albendazole and is thus a probable target of this drug (2010): Riletto su PubMed: isotipo 2 di β-tubulina ricombinante di Fasciola hepatica (platelminta) lega l'albendazolo in pull-down; nessun saggio di polimerizzazione..",
+              "testo": "Controllo del giro 3 (N3, esito PARZIALE). Liver fluke β-tubulin isotype 2 binds albendazole and is thus a probable target of this drug (2010): Riletto su PubMed: isotipo 2 di β-tubulina ricombinante di Fasciola hepatica (platelminta) lega l'albendazolo in pull-down; nessun saggio di polimerizzazione.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1039,10 +1039,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/20676683/"
               },
-              "prova": "La negativa, come scritta, è ribaltata per la classe: esiste un saggio in vitro di polimerizzazione con tubulina purificata da un nematode (Ascaridia galli, PMID 6712717) inibita da benzimidazoli. Non posso però confermare che mebendazolo e albendazolo siano tra i composti testati: l'abstract non li nomina, va riletto il testo completo (non disponibile con gli strumenti di questo giro). Non trovat"
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti su PubMed."
             },
             {
-              "testo": "Controllo del giro 3 (N4, esito PARZIALE). Effect of thiabendazole and fenbendazole on glucose uptake and carbohydrate metabolism in Trichuris globulosa. (1990): Assorbimento di 14C-glucosio nel verme adulto inibito markedly da tiabendazolo e fenbendazolo a concentrazioni che non alterano la motilita. Nessuna misura dei microtubuli: il legame causale con la perdita di microtubuli non è testato..",
+              "testo": "Controllo del giro 3 (N4, esito PARZIALE). Effect of thiabendazole and fenbendazole on glucose uptake and carbohydrate metabolism in Trichuris globulosa. (1990): Assorbimento di 14C-glucosio nel verme adulto inibito markedly da tiabendazolo e fenbendazolo a concentrazioni che non alterano la motilita. Nessuna misura dei microtubuli: il legame causale con la perdita di microtubuli non è testato.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1050,10 +1050,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/2343538/"
               },
-              "prova": "La forma causale della negativa regge: nessun lavoro trovato misura insieme perdita di microtubuli e blocco del glucosio nei nematodi intestinali. Pero la negativa NON e confermata in pieno: (a) il blocco dell'uptake del glucosio da benzimidazoli e documentato in vitro in Trichuris globulosa (2343538, 1563924) e Nippostrongylus (2345031, 2633984), studi del 1989-1992 che non misurano i microtubuli"
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti su PubMed."
             },
             {
-              "testo": "Controllo del giro 3 (N4, esito PARZIALE). Effect of benzimidazole drugs on the uptake of low molecular weight nutrients in Trichuris globulosa. (1992): Tiabendazolo (100 microM) e fenbendazolo (250 microM) inibiscono l'uptake di 14C-glucosio, palmitato e acetato; uptake del glucosio Na+-dipendente e mediato. Nessuna misura dei microtubuli..",
+              "testo": "Controllo del giro 3 (N4, esito PARZIALE). Effect of benzimidazole drugs on the uptake of low molecular weight nutrients in Trichuris globulosa. (1992): Tiabendazolo (100 microM) e fenbendazolo (250 microM) inibiscono l'uptake di 14C-glucosio, palmitato e acetato; uptake del glucosio Na+-dipendente e mediato. Nessuna misura dei microtubuli.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1061,10 +1061,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/1563924/"
               },
-              "prova": "La forma causale della negativa regge: nessun lavoro trovato misura insieme perdita di microtubuli e blocco del glucosio nei nematodi intestinali. Pero la negativa NON e confermata in pieno: (a) il blocco dell'uptake del glucosio da benzimidazoli e documentato in vitro in Trichuris globulosa (2343538, 1563924) e Nippostrongylus (2345031, 2633984), studi del 1989-1992 che non misurano i microtubuli"
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti su PubMed."
             },
             {
-              "testo": "Controllo del giro 3 (N4, esito PARZIALE). Glucose uptake in Oesophagostomum dentatum and the effect of oxfendazole. (1998): CONTRO-ESEMPIO: l'esposizione a oxfendazolo prima dell'incubazione NON modifica l'uptake di 14C-glucosio in O. dentatum (nematode intestinale). Conclusione degli autori: l'oxfendazolo non influenza l'uptake..",
+              "testo": "Controllo del giro 3 (N4, esito PARZIALE). Glucose uptake in Oesophagostomum dentatum and the effect of oxfendazole. (1998): CONTRO-ESEMPIO: l'esposizione a oxfendazolo prima dell'incubazione NON modifica l'uptake di 14C-glucosio in O. dentatum (nematode intestinale). Conclusione degli autori: l'oxfendazolo non influenza l'uptake.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1072,10 +1072,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/9870368/"
               },
-              "prova": "La forma causale della negativa regge: nessun lavoro trovato misura insieme perdita di microtubuli e blocco del glucosio nei nematodi intestinali. Pero la negativa NON e confermata in pieno: (a) il blocco dell'uptake del glucosio da benzimidazoli e documentato in vitro in Trichuris globulosa (2343538, 1563924) e Nippostrongylus (2345031, 2633984), studi del 1989-1992 che non misurano i microtubuli"
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti su PubMed."
             },
             {
-              "testo": "Controllo del giro 3 (N4, esito PARZIALE). Multiple lethal effects induced by a benzimidazole anthelmintic in the anterior intestine of the nematode Haemonchus contortus. (2000): Nel nematode intestinale H. contortus il fenbendazolo causa inibizione del trasporto delle vescicole secretorie apicali (meccanismo microtubulare postulato) e disintegrazione intestinale, ma l'abstract non misura il glucosio: e la prova di un meccanismo microtubulare, ma sul trasporto vescicolare e non sul glucosio..",
+              "testo": "Controllo del giro 3 (N4, esito PARZIALE). Multiple lethal effects induced by a benzimidazole anthelmintic in the anterior intestine of the nematode Haemonchus contortus. (2000): Nel nematode intestinale H. contortus il fenbendazolo causa inibizione del trasporto delle vescicole secretorie apicali (meccanismo microtubulare postulato) e disintegrazione intestinale, ma l'abstract non misura il glucosio: e la prova di un meccanismo microtubulare, ma sul trasporto vescicolare e non sul glucosio.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1083,10 +1083,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/10613701/"
               },
-              "prova": "La forma causale della negativa regge: nessun lavoro trovato misura insieme perdita di microtubuli e blocco del glucosio nei nematodi intestinali. Pero la negativa NON e confermata in pieno: (a) il blocco dell'uptake del glucosio da benzimidazoli e documentato in vitro in Trichuris globulosa (2343538, 1563924) e Nippostrongylus (2345031, 2633984), studi del 1989-1992 che non misurano i microtubuli"
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti su PubMed."
             },
             {
-              "testo": "Controllo del giro 3 (N4, esito PARZIALE). Distinct characteristics of two intestinal protein compartments discriminated by using fenbendazole and a benzimidazole resistant isolate of Haemonchus contortus. (2002): Il fenbendazolo altera il trasporto vescicolare intestinale (microtubuli, ipotesi). Nessun dato sul glucosio..",
+              "testo": "Controllo del giro 3 (N4, esito PARZIALE). Distinct characteristics of two intestinal protein compartments discriminated by using fenbendazole and a benzimidazole resistant isolate of Haemonchus contortus. (2002): Il fenbendazolo altera il trasporto vescicolare intestinale (microtubuli, ipotesi). Nessun dato sul glucosio.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1094,10 +1094,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/12594960/"
               },
-              "prova": "La forma causale della negativa regge: nessun lavoro trovato misura insieme perdita di microtubuli e blocco del glucosio nei nematodi intestinali. Pero la negativa NON e confermata in pieno: (a) il blocco dell'uptake del glucosio da benzimidazoli e documentato in vitro in Trichuris globulosa (2343538, 1563924) e Nippostrongylus (2345031, 2633984), studi del 1989-1992 che non misurano i microtubuli"
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti su PubMed."
             },
             {
-              "testo": "Controllo del giro 3 (N4, esito PARZIALE). [Effects of mebendazole on glucose, glycogen, lactic acid, and lactate dehydrogenase in Echinococcus granulosus cyst wall]. (1993): Mebendazolo in vivo: inibisce il trasporto di glucosio dall'ospite alla cisti (Echinococcus, cestode, non nematode). Non e nematode e non misura i microtubuli..",
+              "testo": "Controllo del giro 3 (N4, esito PARZIALE). [Effects of mebendazole on glucose, glycogen, lactic acid, and lactate dehydrogenase in Echinococcus granulosus cyst wall]. (1993): Mebendazolo in vivo: inibisce il trasporto di glucosio dall'ospite alla cisti (Echinococcus, cestode, non nematode). Non e nematode e non misura i microtubuli.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1105,10 +1105,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/8503286/"
               },
-              "prova": "La forma causale della negativa regge: nessun lavoro trovato misura insieme perdita di microtubuli e blocco del glucosio nei nematodi intestinali. Pero la negativa NON e confermata in pieno: (a) il blocco dell'uptake del glucosio da benzimidazoli e documentato in vitro in Trichuris globulosa (2343538, 1563924) e Nippostrongylus (2345031, 2633984), studi del 1989-1992 che non misurano i microtubuli"
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti su PubMed."
             },
             {
-              "testo": "Controllo del giro 3 (N4, esito PARZIALE). Alterations in metabolic activity of Cysticercus fasciolaris on some anthelmintic treatments. (1992): Mebendazolo e composto benzimidazolico (81-470) riducono l'uptake di glucosio e alanina in Cysticercus (cestode). Non e nematode..",
+              "testo": "Controllo del giro 3 (N4, esito PARZIALE). Alterations in metabolic activity of Cysticercus fasciolaris on some anthelmintic treatments. (1992): Mebendazolo e composto benzimidazolico (81-470) riducono l'uptake di glucosio e alanina in Cysticercus (cestode). Non e nematode.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1116,10 +1116,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/1459601/"
               },
-              "prova": "La forma causale della negativa regge: nessun lavoro trovato misura insieme perdita di microtubuli e blocco del glucosio nei nematodi intestinali. Pero la negativa NON e confermata in pieno: (a) il blocco dell'uptake del glucosio da benzimidazoli e documentato in vitro in Trichuris globulosa (2343538, 1563924) e Nippostrongylus (2345031, 2633984), studi del 1989-1992 che non misurano i microtubuli"
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti su PubMed."
             },
             {
-              "testo": "Controllo del giro 3 (N5a, esito RIBALTATA). Efficacy and mechanism of energy metabolism dual-regulated nanoparticles (atovaquone-albendazole nanoparticles) against cystic echinococcosis. (2024): Protoscolici di Echinococcus granulosus trattati con nanoparticelle ABZ-ATO (albendazolo, benzimidazolo): ATP ridotto nelle larve. Cestode, non nematode, ma e un verme trattato con benzimidazolo con ATP misurato..",
+              "testo": "Controllo del giro 3 (N5a, esito RIBALTATA). Efficacy and mechanism of energy metabolism dual-regulated nanoparticles (atovaquone-albendazole nanoparticles) against cystic echinococcosis. (2024): Protoscolici di Echinococcus granulosus trattati con nanoparticelle ABZ-ATO (albendazolo, benzimidazolo): ATP ridotto nelle larve. Cestode, non nematode, ma e un verme trattato con benzimidazolo con ATP misurato.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1127,10 +1127,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/39097707/"
               },
-              "prova": "Con 'vermi' intesi in senso ampio (incluse i cestodi) la negativa e RIBALTATA dai lavori su Echinococcus (39097707, 37820499) e Cysticercus (1459601). Limitatamente ai nematodi la negativa regge: nessun lavoro trovato misura l'ATP in un nematode trattato con benzimidazolo (i casi nematodi trovati sono levamisolo 7232038 o ceppi non trattati 6427605). Le nanoparticelle di Echinococcus sono lavori r"
+              "prova": "Esito del controllo indipendente: RIBALTATA. Ricerche rifatte con termini diversi; record riletti su PubMed."
             },
             {
-              "testo": "Controllo del giro 3 (N5a, esito RIBALTATA). Tirapazamine combined with photodynamic therapy improves the efficacy of ABZSO nanoparticles on Echinococcosis granulosus via further enhancing breaking-then-curing. (2023): Egs trattati con ABZSO (albendazolo solfossido, benzimidazolo) in nanoparticelle: misurati ROS, LDH e ATP; ATP ridotto nel gruppo combinato. Cestode..",
+              "testo": "Controllo del giro 3 (N5a, esito RIBALTATA). Tirapazamine combined with photodynamic therapy improves the efficacy of ABZSO nanoparticles on Echinococcosis granulosus via further enhancing breaking-then-curing. (2023): Egs trattati con ABZSO (albendazolo solfossido, benzimidazolo) in nanoparticelle: misurati ROS, LDH e ATP; ATP ridotto nel gruppo combinato. Cestode.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1138,10 +1138,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/37820499/"
               },
-              "prova": "Con 'vermi' intesi in senso ampio (incluse i cestodi) la negativa e RIBALTATA dai lavori su Echinococcus (39097707, 37820499) e Cysticercus (1459601). Limitatamente ai nematodi la negativa regge: nessun lavoro trovato misura l'ATP in un nematode trattato con benzimidazolo (i casi nematodi trovati sono levamisolo 7232038 o ceppi non trattati 6427605). Le nanoparticelle di Echinococcus sono lavori r"
+              "prova": "Esito del controllo indipendente: RIBALTATA. Ricerche rifatte con termini diversi; record riletti su PubMed."
             },
             {
-              "testo": "Controllo del giro 3 (N5a, esito RIBALTATA). Energy metabolism of adult Haemonchus contortus in vitro: a comparison of benzimidazole-susceptible and -resistant strains. (1984): Nucleotidi adeninici misurati in H. contortus adulti di ceppi sensibili e resistenti ai benzimidazoli, senza differenze nei pool. Dall'abstract non risulta un trattamento con benzimidazolo: adiacente, non è un verme trattato..",
+              "testo": "Controllo del giro 3 (N5a, esito RIBALTATA). Energy metabolism of adult Haemonchus contortus in vitro: a comparison of benzimidazole-susceptible and -resistant strains. (1984): Nucleotidi adeninici misurati in H. contortus adulti di ceppi sensibili e resistenti ai benzimidazoli, senza differenze nei pool. Dall'abstract non risulta un trattamento con benzimidazolo: adiacente, non è un verme trattato.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1149,10 +1149,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/6427605/"
               },
-              "prova": "Con 'vermi' intesi in senso ampio (incluse i cestodi) la negativa e RIBALTATA dai lavori su Echinococcus (39097707, 37820499) e Cysticercus (1459601). Limitatamente ai nematodi la negativa regge: nessun lavoro trovato misura l'ATP in un nematode trattato con benzimidazolo (i casi nematodi trovati sono levamisolo 7232038 o ceppi non trattati 6427605). Le nanoparticelle di Echinococcus sono lavori r"
+              "prova": "Esito del controllo indipendente: RIBALTATA. Ricerche rifatte con termini diversi; record riletti su PubMed."
             },
             {
-              "testo": "Controllo del giro 3 (N5b, esito RIBALTATA). A comparative study of the succinate dehydrogenase-fumarate reductase complex in the genus Trichinella. (1985): Effetto in vitro di tiabendazolo, mebendazolo e ivermectina sulle attivita di succinato deidrogenasi e fumarato reduttasi in 4 isolati di Trichinella..",
+              "testo": "Controllo del giro 3 (N5b, esito RIBALTATA). A comparative study of the succinate dehydrogenase-fumarate reductase complex in the genus Trichinella. (1985): Effetto in vitro di tiabendazolo, mebendazolo e ivermectina sulle attivita di succinato deidrogenasi e fumarato reduttasi in 4 isolati di Trichinella.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1160,10 +1160,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/3841199/"
               },
-              "prova": "La negativa, cosi come scritta, e RIBALTATA: 3670899 misura la FR in Trichinella (nematode) dopo mebendazolo in vivo e in vitro. Per le specie elencate: Ascaris (6518278) e Haemonchus (6877276) hanno FR misurata con benzimidazoli ma su enzima o su ceppi, non su vermi trattati: parziale. Moniezia non ha risultati specifici; Hymenolepis compare solo per il metabolismo, non per la FR. Se si restringe"
+              "prova": "Esito del controllo indipendente: RIBALTATA. Ricerche rifatte con termini diversi; record riletti su PubMed."
             },
             {
-              "testo": "Controllo del giro 3 (N5b, esito RIBALTATA). Effects of mebendazole, albendazole, and praziquantel on succinate dehydrogenase, fumarate reductase, and malate dehydrogenase in Echinococcus granulosus cysts harbored in mice. (1993): versione corretta dopo la rilettura: In vivo, in topi infetti, nessun effetto apparente su succinato deidrogenasi (SD) e fumarato reduttasi (FR) nella cisti. La malato deidrogenasi (MD) è soppressa da tutti e tre i farmaci, con inibizione del 34.6-61.6% per il mebendazolo, 59.8% per l'albendazolo e 50.6% per il praziquantel. Gli autori concludono che MD non è un bersaglio importante..",
+              "testo": "Controllo del giro 3 (N5b, esito RIBALTATA). Effects of mebendazole, albendazole, and praziquantel on succinate dehydrogenase, fumarate reductase, and malate dehydrogenase in Echinococcus granulosus cysts harbored in mice. (1993): versione corretta dopo la rilettura: In vivo, in topi infetti, nessun effetto apparente su succinato deidrogenasi (SD) e fumarato reduttasi (FR) nella cisti. La malato deidrogenasi (MD) è soppressa da tutti e tre i farmaci, con inibizione del 34.6-61.6% per il mebendazolo, 59.8% per l'albendazolo e 50.6% per il praziquantel. Gli autori concludono che MD non è un bersaglio importante.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1171,10 +1171,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/8352009/"
               },
-              "prova": "La negativa, cosi come scritta, e RIBALTATA: 3670899 misura la FR in Trichinella (nematode) dopo mebendazolo in vivo e in vitro. Per le specie elencate: Ascaris (6518278) e Haemonchus (6877276) hanno FR misurata con benzimidazoli ma su enzima o su ceppi, non su vermi trattati: parziale. Moniezia non ha risultati specifici; Hymenolepis compare solo per il metabolismo, non per la FR. Se si restringe"
+              "prova": "Esito del controllo indipendente: RIBALTATA. Ricerche rifatte con termini diversi; record riletti su PubMed."
             },
             {
-              "testo": "Controllo del giro 3 (N6, esito RIBALTATA). Comparative in vitro effect of artemether and albendazole on adult Toxocara canis. (2009): Microscopia ottica e SEM: l'albendazolo solfossido (forma attiva) in vitro causa disruzione della cuticola di Toxocara canis adulto..",
+              "testo": "Controllo del giro 3 (N6, esito RIBALTATA). Comparative in vitro effect of artemether and albendazole on adult Toxocara canis. (2009): Microscopia ottica e SEM: l'albendazolo solfossido (forma attiva) in vitro causa disruzione della cuticola di Toxocara canis adulto.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1182,10 +1182,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/19468753/"
               },
-              "prova": "La negativa e RIBALTATA in modo netto: almeno 9 lavori primari con microscopia ottica o elettronica documentano danno a cuticola, ipoderma o intestino da benzimidazoli in nematodi diversi da Ascaris (Toxocara canis, H. contortus, C. elegans, Capillaria hepatica, Trichinella spiralis, Anguillicola crassus). Contro-esempi parziali che la nota deve riportare: 20585805 (Litomosoides chagasfilhoi, albe"
+              "prova": "Esito del controllo indipendente: RIBALTATA. Ricerche rifatte con termini diversi; record riletti su PubMed."
             },
             {
-              "testo": "Controllo del giro 3 (N6, esito RIBALTATA). Synergistic effects of pyrantel and the febantel metabolite fenbendazole on adult Toxocara canis. (2003): versione corretta dopo la rilettura: In vitro, fenbendazolo 50, 100 o 200 µg e pirantel 12.2, 25 o 50 µg su vermi adulti di Toxocara canis, incubazione di 8 h con osservazioni fino a 56 h; l'abstract descrive il disegno (motilità e danno tissutale a microscopia ottica ed elettronica) ma non riporta i risultati. Il danno dose- e tempo-dipendente non è quindi verificabile dall'abstract..",
+              "testo": "Controllo del giro 3 (N6, esito RIBALTATA). Synergistic effects of pyrantel and the febantel metabolite fenbendazole on adult Toxocara canis. (2003): versione corretta dopo la rilettura: In vitro, fenbendazolo 50, 100 o 200 µg e pirantel 12.2, 25 o 50 µg su vermi adulti di Toxocara canis, incubazione di 8 h con osservazioni fino a 56 h; l'abstract descrive il disegno (motilità e danno tissutale a microscopia ottica ed elettronica) ma non riporta i risultati. Il danno dose- e tempo-dipendente non è quindi verificabile dall'abstract.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1193,10 +1193,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/12928887/"
               },
-              "prova": "La negativa e RIBALTATA in modo netto: almeno 9 lavori primari con microscopia ottica o elettronica documentano danno a cuticola, ipoderma o intestino da benzimidazoli in nematodi diversi da Ascaris (Toxocara canis, H. contortus, C. elegans, Capillaria hepatica, Trichinella spiralis, Anguillicola crassus). Contro-esempi parziali che la nota deve riportare: 20585805 (Litomosoides chagasfilhoi, albe"
+              "prova": "Esito del controllo indipendente: RIBALTATA. Ricerche rifatte con termini diversi; record riletti su PubMed."
             },
             {
-              "testo": "Controllo del giro 3 (N6, esito RIBALTATA). A light and electron microscopic study on the synergistic effect of pyrantel and the febantel metabolite fenbendazole on adult Toxocara canis in vitro. (2003): Microscopia ottica ed elettronica: danno irreversibile a ipoderma, muscolo longitudinale, intestino, cordoni nervosi e organi genitali di T. canis con fenbendazolo più pirantel. L'effetto del solo fenbendazolo e confrontato ma il combinato e il dato principale..",
+              "testo": "Controllo del giro 3 (N6, esito RIBALTATA). A light and electron microscopic study on the synergistic effect of pyrantel and the febantel metabolite fenbendazole on adult Toxocara canis in vitro. (2003): Microscopia ottica ed elettronica: danno irreversibile a ipoderma, muscolo longitudinale, intestino, cordoni nervosi e organi genitali di T. canis con fenbendazolo più pirantel. L'effetto del solo fenbendazolo e confrontato ma il combinato e il dato principale.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1204,10 +1204,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/12684883/"
               },
-              "prova": "La negativa e RIBALTATA in modo netto: almeno 9 lavori primari con microscopia ottica o elettronica documentano danno a cuticola, ipoderma o intestino da benzimidazoli in nematodi diversi da Ascaris (Toxocara canis, H. contortus, C. elegans, Capillaria hepatica, Trichinella spiralis, Anguillicola crassus). Contro-esempi parziali che la nota deve riportare: 20585805 (Litomosoides chagasfilhoi, albe"
+              "prova": "Esito del controllo indipendente: RIBALTATA. Ricerche rifatte con termini diversi; record riletti su PubMed."
             },
             {
-              "testo": "Controllo del giro 3 (N6, esito RIBALTATA). In vitro studies on the effects of flubendazole against Toxocara canis and Ascaris suum. (2003): Flubendazolo in vitro su T. canis (e Ascaris): distruzione completa di ipoderma, strato muscolare e intestino. Il metodo (ottico o EM) non è dettagliato nell'abstract..",
+              "testo": "Controllo del giro 3 (N6, esito RIBALTATA). In vitro studies on the effects of flubendazole against Toxocara canis and Ascaris suum. (2003): Flubendazolo in vitro su T. canis (e Ascaris): distruzione completa di ipoderma, strato muscolare e intestino. Il metodo (ottico o EM) non è dettagliato nell'abstract.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1215,10 +1215,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/12474046/"
               },
-              "prova": "La negativa e RIBALTATA in modo netto: almeno 9 lavori primari con microscopia ottica o elettronica documentano danno a cuticola, ipoderma o intestino da benzimidazoli in nematodi diversi da Ascaris (Toxocara canis, H. contortus, C. elegans, Capillaria hepatica, Trichinella spiralis, Anguillicola crassus). Contro-esempi parziali che la nota deve riportare: 20585805 (Litomosoides chagasfilhoi, albe"
+              "prova": "Esito del controllo indipendente: RIBALTATA. Ricerche rifatte con termini diversi; record riletti su PubMed."
             },
             {
-              "testo": "Controllo del giro 3 (N6, esito RIBALTATA). Caenorhabditis elegans as a model for the screening of anthelminthic compounds: ultrastructural study of the effects of albendazole. (2013): Microscopia ottica ed elettronica (TEM e SEM): albendazolo in C. elegans causa danno alla parete del corpo degli adulti e delle larve, desquamazione della cuticola e degenerazione dei mitocondri nel muscolo..",
+              "testo": "Controllo del giro 3 (N6, esito RIBALTATA). Caenorhabditis elegans as a model for the screening of anthelminthic compounds: ultrastructural study of the effects of albendazole. (2013): Microscopia ottica ed elettronica (TEM e SEM): albendazolo in C. elegans causa danno alla parete del corpo degli adulti e delle larve, desquamazione della cuticola e degenerazione dei mitocondri nel muscolo.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1226,10 +1226,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/23727123/"
               },
-              "prova": "La negativa e RIBALTATA in modo netto: almeno 9 lavori primari con microscopia ottica o elettronica documentano danno a cuticola, ipoderma o intestino da benzimidazoli in nematodi diversi da Ascaris (Toxocara canis, H. contortus, C. elegans, Capillaria hepatica, Trichinella spiralis, Anguillicola crassus). Contro-esempi parziali che la nota deve riportare: 20585805 (Litomosoides chagasfilhoi, albe"
+              "prova": "Esito del controllo indipendente: RIBALTATA. Ricerche rifatte con termini diversi; record riletti su PubMed."
             },
             {
-              "testo": "Controllo del giro 3 (N6, esito RIBALTATA). Effect of mebendazole and ivermectin in experimental hepatic capillariasis: parasitological, scanning electron microscopy and immunological studies. (1996): versione corretta dopo la rilettura: Dopo il trattamento con mebendazolo e ivermectina (non separati nel risultato) la cuticola dei vermi appare disorganizzata e priva di uniformità superficiale; le uova presentano irregolarità e solchi longitudinali del guscio, con restringimento del guscio. Entrambi i farmaci riducono il numero medio di uova..",
+              "testo": "Controllo del giro 3 (N6, esito RIBALTATA). Effect of mebendazole and ivermectin in experimental hepatic capillariasis: parasitological, scanning electron microscopy and immunological studies. (1996): versione corretta dopo la rilettura: Dopo il trattamento con mebendazolo e ivermectina (non separati nel risultato) la cuticola dei vermi appare disorganizzata e priva di uniformità superficiale; le uova presentano irregolarità e solchi longitudinali del guscio, con restringimento del guscio. Entrambi i farmaci riducono il numero medio di uova.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1237,10 +1237,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/8721247/"
               },
-              "prova": "La negativa e RIBALTATA in modo netto: almeno 9 lavori primari con microscopia ottica o elettronica documentano danno a cuticola, ipoderma o intestino da benzimidazoli in nematodi diversi da Ascaris (Toxocara canis, H. contortus, C. elegans, Capillaria hepatica, Trichinella spiralis, Anguillicola crassus). Contro-esempi parziali che la nota deve riportare: 20585805 (Litomosoides chagasfilhoi, albe"
+              "prova": "Esito del controllo indipendente: RIBALTATA. Ricerche rifatte con termini diversi; record riletti su PubMed."
             },
             {
-              "testo": "Controllo del giro 3 (N6, esito RIBALTATA). Analysis of the effect of a 2-(trifluoromethyl)-1H-benzimidazole derivative on Trichinella spiralis muscle larvae. (2013): Derivato benzimidazolico su larve muscolari di T. spiralis: cambiamenti ultrastrutturali estesi di cuticola, ipoderma e intestino medio..",
+              "testo": "Controllo del giro 3 (N6, esito RIBALTATA). Analysis of the effect of a 2-(trifluoromethyl)-1H-benzimidazole derivative on Trichinella spiralis muscle larvae. (2013): Derivato benzimidazolico su larve muscolari di T. spiralis: cambiamenti ultrastrutturali estesi di cuticola, ipoderma e intestino medio.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1248,10 +1248,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/23462252/"
               },
-              "prova": "La negativa e RIBALTATA in modo netto: almeno 9 lavori primari con microscopia ottica o elettronica documentano danno a cuticola, ipoderma o intestino da benzimidazoli in nematodi diversi da Ascaris (Toxocara canis, H. contortus, C. elegans, Capillaria hepatica, Trichinella spiralis, Anguillicola crassus). Contro-esempi parziali che la nota deve riportare: 20585805 (Litomosoides chagasfilhoi, albe"
+              "prova": "Esito del controllo indipendente: RIBALTATA. Ricerche rifatte con termini diversi; record riletti su PubMed."
             },
             {
-              "testo": "Controllo del giro 3 (N6, esito RIBALTATA). Treatment of fish parasites. 3. Effects of levamisole HCl, metrifonate, fenbendazole, mebendazole, and ivermectin on Anguillicola crassus (nematodes). (1988): LM ed EM: fenbendazolo e mebendazolo in vivo su Anguillicola crassus producono danni a ipoderma, muscolo e parete intestinale. Gli autori rilevano che il danno non è specifico del farmaco (identico con levamisolo e ivermectina)..",
+              "testo": "Controllo del giro 3 (N6, esito RIBALTATA). Treatment of fish parasites. 3. Effects of levamisole HCl, metrifonate, fenbendazole, mebendazole, and ivermectin on Anguillicola crassus (nematodes). (1988): LM ed EM: fenbendazolo e mebendazolo in vivo su Anguillicola crassus producono danni a ipoderma, muscolo e parete intestinale. Gli autori rilevano che il danno non è specifico del farmaco (identico con levamisolo e ivermectina).",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1259,10 +1259,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/3362833/"
               },
-              "prova": "La negativa e RIBALTATA in modo netto: almeno 9 lavori primari con microscopia ottica o elettronica documentano danno a cuticola, ipoderma o intestino da benzimidazoli in nematodi diversi da Ascaris (Toxocara canis, H. contortus, C. elegans, Capillaria hepatica, Trichinella spiralis, Anguillicola crassus). Contro-esempi parziali che la nota deve riportare: 20585805 (Litomosoides chagasfilhoi, albe"
+              "prova": "Esito del controllo indipendente: RIBALTATA. Ricerche rifatte con termini diversi; record riletti su PubMed."
             },
             {
-              "testo": "Controllo del giro 3 (N7, esito PARZIALE). Current status of the efficacy and effectiveness of albendazole and mebendazole for the treatment of Ascaris lumbricoides in North-Western Indonesia (2012): versione corretta dopo la rilettura: Su 229 bambini con Ascaris, dose singola: albendazolo 400 mg (n=123) e mebendazolo 500 mg (n=106). Cure rate 96.7% vs 100% ed ERR 99.3% vs 100.0%, differenza non significativa (P>0.05). In coltura in vitro, le uova embrionate passano da 7.3% a 13.8% con albendazolo e da 7.5% a 28.3% con mebendazolo (P<0.01); gli autori concludono che la dose singola di albendazolo è migliore nello sterilizzare le uova. Il disegno randomizzato (RCT) non è dichiarato nell'abstract..",
+              "testo": "Controllo del giro 3 (N7, esito PARZIALE). Current status of the efficacy and effectiveness of albendazole and mebendazole for the treatment of Ascaris lumbricoides in North-Western Indonesia (2012): versione corretta dopo la rilettura: Su 229 bambini con Ascaris, dose singola: albendazolo 400 mg (n=123) e mebendazolo 500 mg (n=106). Cure rate 96.7% vs 100% ed ERR 99.3% vs 100.0%, differenza non significativa (P>0.05). In coltura in vitro, le uova embrionate passano da 7.3% a 13.8% con albendazolo e da 7.5% a 28.3% con mebendazolo (P<0.01); gli autori concludono che la dose singola di albendazolo è migliore nello sterilizzare le uova. Il disegno randomizzato (RCT) non è dichiarato nell'abstract.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1270,10 +1270,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/22840447/"
               },
-              "prova": "Per l'ascaridiasi nessuno dei 9 RCT/meta-analisi letti mostra differenza clinica (cure rate o ERR) tra ABZ e MBZ in monoterapia. L'unica differenza su Ascaris è ovicida in vitro (PMID 22840447, P<0.01), non clinica, quindi il negativo regge per l'efficacia clinica ma va riformulato: 'nessun RCT mostra differenza clinica su Ascaris; esiste una differenza ovicida in vitro a favore di ABZ'. Il numer"
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti su PubMed."
             },
             {
-              "testo": "Controllo del giro 3 (N7, esito PARZIALE). Comparative efficacy of albendazole and three brands of mebendazole in the treatment of ascariasis and trichuriasis (2004): RCT (Wondo-Genet, Etiopia). Per l'ascaridiasi cure rate e ERR di ABZ e delle tre marche di MBZ non differiscono significativamente..",
+              "testo": "Controllo del giro 3 (N7, esito PARZIALE). Comparative efficacy of albendazole and three brands of mebendazole in the treatment of ascariasis and trichuriasis (2004): RCT (Wondo-Genet, Etiopia). Per l'ascaridiasi cure rate e ERR di ABZ e delle tre marche di MBZ non differiscono significativamente.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1281,10 +1281,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/15293971/"
               },
-              "prova": "Per l'ascaridiasi nessuno dei 9 RCT/meta-analisi letti mostra differenza clinica (cure rate o ERR) tra ABZ e MBZ in monoterapia. L'unica differenza su Ascaris è ovicida in vitro (PMID 22840447, P<0.01), non clinica, quindi il negativo regge per l'efficacia clinica ma va riformulato: 'nessun RCT mostra differenza clinica su Ascaris; esiste una differenza ovicida in vitro a favore di ABZ'. Il numer"
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti su PubMed."
             },
             {
-              "testo": "Controllo del giro 3 (N7, esito PARZIALE). Comparative efficacy of a single 400 mg dose of albendazole or mebendazole in the treatment of nematode infections in children (1993): RCT (Bolivia). Ascaris: entrambi 100% di cure rate, 'equally very effective'. Differenze solo su uncinaria (ABZ migliore) e Trichuris (MBZ migliore cure rate 60% vs 33.3%)..",
+              "testo": "Controllo del giro 3 (N7, esito PARZIALE). Comparative efficacy of a single 400 mg dose of albendazole or mebendazole in the treatment of nematode infections in children (1993): RCT (Bolivia). Ascaris: entrambi 100% di cure rate, 'equally very effective'. Differenze solo su uncinaria (ABZ migliore) e Trichuris (MBZ migliore cure rate 60% vs 33.3%).",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1292,10 +1292,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/8362451/"
               },
-              "prova": "Per l'ascaridiasi nessuno dei 9 RCT/meta-analisi letti mostra differenza clinica (cure rate o ERR) tra ABZ e MBZ in monoterapia. L'unica differenza su Ascaris è ovicida in vitro (PMID 22840447, P<0.01), non clinica, quindi il negativo regge per l'efficacia clinica ma va riformulato: 'nessun RCT mostra differenza clinica su Ascaris; esiste una differenza ovicida in vitro a favore di ABZ'. Il numer"
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti su PubMed."
             },
             {
-              "testo": "Controllo del giro 3 (N7, esito PARZIALE). A comparative study on the efficacy of albendazole and mebendazole in the treatment of ascariasis, hookworm infection and trichuriasis (1993): Ascaris: 100% cure rate e 100% ERR per entrambi i farmaci. Uncinaria: ABZ 84.3% vs MBZ 30.2% cure rate. Trichuris: MBZ 70.3% vs ABZ 67.4% cure rate..",
+              "testo": "Controllo del giro 3 (N7, esito PARZIALE). A comparative study on the efficacy of albendazole and mebendazole in the treatment of ascariasis, hookworm infection and trichuriasis (1993): Ascaris: 100% cure rate e 100% ERR per entrambi i farmaci. Uncinaria: ABZ 84.3% vs MBZ 30.2% cure rate. Trichuris: MBZ 70.3% vs ABZ 67.4% cure rate.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1303,10 +1303,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/7939948/"
               },
-              "prova": "Per l'ascaridiasi nessuno dei 9 RCT/meta-analisi letti mostra differenza clinica (cure rate o ERR) tra ABZ e MBZ in monoterapia. L'unica differenza su Ascaris è ovicida in vitro (PMID 22840447, P<0.01), non clinica, quindi il negativo regge per l'efficacia clinica ma va riformulato: 'nessun RCT mostra differenza clinica su Ascaris; esiste una differenza ovicida in vitro a favore di ABZ'. Il numer"
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti su PubMed."
             },
             {
-              "testo": "Controllo del giro 3 (N7, esito PARZIALE). A randomized controlled trial comparing mebendazole and albendazole against Ascaris, Trichuris and hookworm infections (1994): RCT. Ascaris: entrambi efficaci con cure rate >97%, nessuna differenza dichiarata. Trichuris: MBZ significativamente migliore. Uncinaria: ABZ migliore..",
+              "testo": "Controllo del giro 3 (N7, esito PARZIALE). A randomized controlled trial comparing mebendazole and albendazole against Ascaris, Trichuris and hookworm infections (1994): RCT. Ascaris: entrambi efficaci con cure rate >97%, nessuna differenza dichiarata. Trichuris: MBZ significativamente migliore. Uncinaria: ABZ migliore.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1314,10 +1314,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/7992348/"
               },
-              "prova": "Per l'ascaridiasi nessuno dei 9 RCT/meta-analisi letti mostra differenza clinica (cure rate o ERR) tra ABZ e MBZ in monoterapia. L'unica differenza su Ascaris è ovicida in vitro (PMID 22840447, P<0.01), non clinica, quindi il negativo regge per l'efficacia clinica ma va riformulato: 'nessun RCT mostra differenza clinica su Ascaris; esiste una differenza ovicida in vitro a favore di ABZ'. Il numer"
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti su PubMed."
             },
             {
-              "testo": "Controllo del giro 3 (N7, esito PARZIALE). Comparative trials using albendazole and mebendazole in the treatment of soil-transmitted helminths in schoolchildren on Penang, Malaysia (1996): Trial a singola dose 400 mg. 'Both drugs were equally effective in treating trichuriasis and ascariasis' in entrambe le fasce d'età e ambienti. Uncinaria: MBZ meno efficace..",
+              "testo": "Controllo del giro 3 (N7, esito PARZIALE). Comparative trials using albendazole and mebendazole in the treatment of soil-transmitted helminths in schoolchildren on Penang, Malaysia (1996): Trial a singola dose 400 mg. 'Both drugs were equally effective in treating trichuriasis and ascariasis' in entrambe le fasce d'età e ambienti. Uncinaria: MBZ meno efficace.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1325,10 +1325,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/9253881/"
               },
-              "prova": "Per l'ascaridiasi nessuno dei 9 RCT/meta-analisi letti mostra differenza clinica (cure rate o ERR) tra ABZ e MBZ in monoterapia. L'unica differenza su Ascaris è ovicida in vitro (PMID 22840447, P<0.01), non clinica, quindi il negativo regge per l'efficacia clinica ma va riformulato: 'nessun RCT mostra differenza clinica su Ascaris; esiste una differenza ovicida in vitro a favore di ABZ'. Il numer"
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti su PubMed."
             },
             {
-              "testo": "Controllo del giro 3 (N7, esito PARZIALE). Efficacy of alebendazole and mebendazole in the treatment of Ascaris and Trichuris infections (2002): RCT (MBZ 100 mg x3 die vs ABZ 400 mg singola dose). Ascaris: entrambi >96% cure rate, ERR >99.8%. Trichuris: MBZ cure 34.7% vs ABZ 13.9%, differenza a favore di MBZ..",
+              "testo": "Controllo del giro 3 (N7, esito PARZIALE). Efficacy of alebendazole and mebendazole in the treatment of Ascaris and Trichuris infections (2002): RCT (MBZ 100 mg x3 die vs ABZ 400 mg singola dose). Ascaris: entrambi >96% cure rate, ERR >99.8%. Trichuris: MBZ cure 34.7% vs ABZ 13.9%, differenza a favore di MBZ.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1336,10 +1336,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/12596653/"
               },
-              "prova": "Per l'ascaridiasi nessuno dei 9 RCT/meta-analisi letti mostra differenza clinica (cure rate o ERR) tra ABZ e MBZ in monoterapia. L'unica differenza su Ascaris è ovicida in vitro (PMID 22840447, P<0.01), non clinica, quindi il negativo regge per l'efficacia clinica ma va riformulato: 'nessun RCT mostra differenza clinica su Ascaris; esiste una differenza ovicida in vitro a favore di ABZ'. Il numer"
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti su PubMed."
             },
             {
-              "testo": "Controllo del giro 3 (N7, esito PARZIALE). Efficacy of single-dose and triple-dose albendazole and mebendazole against soil-transmitted helminths and Taenia spp.: a randomized controlled trial (2011): RCT Cina, n=314. Uncinaria singola dose: ABZ CR 69% (IC95% 55-81) vs MBZ 29% (IC95% 20-45) - NUMERO CONFERMATO. Ascaris singola dose: CR 93-97% per tutti i regimi, nessuna differenza dichiarata..",
+              "testo": "Controllo del giro 3 (N7, esito PARZIALE). Efficacy of single-dose and triple-dose albendazole and mebendazole against soil-transmitted helminths and Taenia spp.: a randomized controlled trial (2011): RCT Cina, n=314. Uncinaria singola dose: ABZ CR 69% (IC95% 55-81) vs MBZ 29% (IC95% 20-45) - NUMERO CONFERMATO. Ascaris singola dose: CR 93-97% per tutti i regimi, nessuna differenza dichiarata.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1347,10 +1347,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/21980373/"
               },
-              "prova": "Per l'ascaridiasi nessuno dei 9 RCT/meta-analisi letti mostra differenza clinica (cure rate o ERR) tra ABZ e MBZ in monoterapia. L'unica differenza su Ascaris è ovicida in vitro (PMID 22840447, P<0.01), non clinica, quindi il negativo regge per l'efficacia clinica ma va riformulato: 'nessun RCT mostra differenza clinica su Ascaris; esiste una differenza ovicida in vitro a favore di ABZ'. Il numer"
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti su PubMed."
             },
             {
-              "testo": "Controllo del giro 3 (N7, esito PARZIALE). Anthelmintic drugs for treating ascariasis (Cochrane) (2020): Revisione sistematica. Conclusione degli autori: singola dose di ABZ, MBZ e ivermectina tutte efficaci contro Ascaris, 'no differences detected between them'..",
+              "testo": "Controllo del giro 3 (N7, esito PARZIALE). Anthelmintic drugs for treating ascariasis (Cochrane) (2020): Revisione sistematica. Conclusione degli autori: singola dose di ABZ, MBZ e ivermectina tutte efficaci contro Ascaris, 'no differences detected between them'.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1358,10 +1358,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/32289194/"
               },
-              "prova": "Per l'ascaridiasi nessuno dei 9 RCT/meta-analisi letti mostra differenza clinica (cure rate o ERR) tra ABZ e MBZ in monoterapia. L'unica differenza su Ascaris è ovicida in vitro (PMID 22840447, P<0.01), non clinica, quindi il negativo regge per l'efficacia clinica ma va riformulato: 'nessun RCT mostra differenza clinica su Ascaris; esiste una differenza ovicida in vitro a favore di ABZ'. Il numer"
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti su PubMed."
             },
             {
-              "testo": "Controllo del giro 3 (N7, esito PARZIALE). Oxantel pamoate-albendazole for Trichuris trichiura infection (2014): RCT a 4 bracci (Pemba). Trichuris: cure rate ABZ 2.6% vs MBZ 11.8% (P=0.02); ERR ABZ 45.0% vs MBZ 75.0%. Differenza significativa a favore di MBZ su Trichuris, fuori dallo scopo del negativo (ascaridiasi) ma da segnalare nella pagina. Ascaris non riportato come differenza..",
+              "testo": "Controllo del giro 3 (N7, esito PARZIALE). Oxantel pamoate-albendazole for Trichuris trichiura infection (2014): RCT a 4 bracci (Pemba). Trichuris: cure rate ABZ 2.6% vs MBZ 11.8% (P=0.02); ERR ABZ 45.0% vs MBZ 75.0%. Differenza significativa a favore di MBZ su Trichuris, fuori dallo scopo del negativo (ascaridiasi). Ascaris non riportato come differenza.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1369,10 +1369,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/24521107/"
               },
-              "prova": "Per l'ascaridiasi nessuno dei 9 RCT/meta-analisi letti mostra differenza clinica (cure rate o ERR) tra ABZ e MBZ in monoterapia. L'unica differenza su Ascaris è ovicida in vitro (PMID 22840447, P<0.01), non clinica, quindi il negativo regge per l'efficacia clinica ma va riformulato: 'nessun RCT mostra differenza clinica su Ascaris; esiste una differenza ovicida in vitro a favore di ABZ'. Il numer"
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti su PubMed."
             },
             {
-              "testo": "Controllo del giro 3 (N7, esito PARZIALE). Rate of reinfection with intestinal nematodes after treatment of children with mebendazole or albendazole in a highly endemic area (1995): RCT Pemba, n=731. 'Differences in the efficacies were apparent with some nematodes 21 d after treatment', non specificato quali nematodi; differenze non più evidenti a 4 e 6 mesi. Non si può escludere un differenza per Ascaris senza il testo completo..",
+              "testo": "Controllo del giro 3 (N7, esito PARZIALE). Rate of reinfection with intestinal nematodes after treatment of children with mebendazole or albendazole in a highly endemic area (1995): RCT Pemba, n=731. 'Differences in the efficacies were apparent with some nematodes 21 d after treatment', non specificato quali nematodi; differenze non più evidenti a 4 e 6 mesi. Non si può escludere un differenza per Ascaris senza il testo completo.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1380,10 +1380,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/8560535/"
               },
-              "prova": "Per l'ascaridiasi nessuno dei 9 RCT/meta-analisi letti mostra differenza clinica (cure rate o ERR) tra ABZ e MBZ in monoterapia. L'unica differenza su Ascaris è ovicida in vitro (PMID 22840447, P<0.01), non clinica, quindi il negativo regge per l'efficacia clinica ma va riformulato: 'nessun RCT mostra differenza clinica su Ascaris; esiste una differenza ovicida in vitro a favore di ABZ'. Il numer"
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti su PubMed."
             },
             {
-              "testo": "Controllo del giro 3 (N8, esito PARZIALE). Unraveling the mechanisms of benzimidazole resistance in hookworms: A molecular docking and dynamics study (2025): Docking e dinamica molecolare su beta-tubulina di Ancylostoma spp. e Necator americanus con ABZ, FBZ, MBZ, OBZ, wild-type e mutanti. Affinità variabili con le mutazioni E198K e Q134H. Solo in silico, nessun dato di binding sperimentale..",
+              "testo": "Controllo del giro 3 (N8, esito PARZIALE). Unraveling the mechanisms of benzimidazole resistance in hookworms: A molecular docking and dynamics study (2025): Docking e dinamica molecolare su beta-tubulina di Ancylostoma spp. e Necator americanus con ABZ, FBZ, MBZ, OBZ, wild-type e mutanti. Affinità variabili con le mutazioni E198K e Q134H. Solo in silico, nessun dato di binding sperimentale.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1391,10 +1391,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/40074446/"
               },
-              "prova": "Il negativo come formulato ('nessuno studio misura nello stesso saggio l'affinità... su tubulina umana o di uncinaria/Trichuris') è contraddetto solo in parte. Per uncinaria e Trichuris esistono docking in silico nello stesso protocollo per ABZ/MBZ (PMID 40074446; PMID 43038298, dove però il metabolita è albendazole oxide e non l'ABZ parentale). Per la tubulina umana esiste docking in silico s"
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti su PubMed."
             },
             {
-              "testo": "Controllo del giro 3 (N8, esito PARZIALE). Treatment of breast and colon cancer cell lines with anti-helmintic benzimidazoles mebendazole or albendazole results in selective apoptotic cell death (2021): Stesso studio su linee cellulari umane (MDA-MB-231, MCF-7, HT-29) con MBZ e ABZ entrambi a IC50 <1 uM a 48 h. 'Tubulin polymerisation was disrupted' con entrambi. Effetto cellulare qualitativo, nessuna misura di affinità di legame..",
+              "testo": "Controllo del giro 3 (N8, esito PARZIALE). Treatment of breast and colon cancer cell lines with anti-helmintic benzimidazoles mebendazole or albendazole results in selective apoptotic cell death (2021): Stesso studio su linee cellulari umane (MDA-MB-231, MCF-7, HT-29) con MBZ e ABZ entrambi a IC50 <1 uM a 48 h. 'Tubulin polymerisation was disrupted' con entrambi. Effetto cellulare qualitativo, nessuna misura di affinità di legame.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1402,10 +1402,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/34148157/"
               },
-              "prova": "Il negativo come formulato ('nessuno studio misura nello stesso saggio l'affinità... su tubulina umana o di uncinaria/Trichuris') è contraddetto solo in parte. Per uncinaria e Trichuris esistono docking in silico nello stesso protocollo per ABZ/MBZ (PMID 40074446; PMID 43038298, dove però il metabolita è albendazole oxide e non l'ABZ parentale). Per la tubulina umana esiste docking in silico s"
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti su PubMed."
             },
             {
-              "testo": "Controllo del giro 3 (N8, esito PARZIALE). Secretory cholinesterase of Ancylostoma ceylanicum: effect of tubulin binding agents and benzimidazole anthelmintics (1992): Uncinaria (A. ceylanicum): MBZ e ABZ riducono la secrezione di colinesterasi. Non misura affinità di legame alla tubulina; esito funzionale indiretto..",
+              "testo": "Controllo del giro 3 (N8, esito PARZIALE). Secretory cholinesterase of Ancylostoma ceylanicum: effect of tubulin binding agents and benzimidazole anthelmintics (1992): Uncinaria (A. ceylanicum): MBZ e ABZ riducono la secrezione di colinesterasi. Non misura affinità di legame alla tubulina; esito funzionale indiretto.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1413,10 +1413,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/1738300/"
               },
-              "prova": "Il negativo come formulato ('nessuno studio misura nello stesso saggio l'affinità... su tubulina umana o di uncinaria/Trichuris') è contraddetto solo in parte. Per uncinaria e Trichuris esistono docking in silico nello stesso protocollo per ABZ/MBZ (PMID 40074446; PMID 43038298, dove però il metabolita è albendazole oxide e non l'ABZ parentale). Per la tubulina umana esiste docking in silico s"
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti su PubMed."
             },
             {
-              "testo": "Controllo del giro 3 (N9, esito CONFERMATA). Exposure of Heligmosomoides polygyrus and Trichuris muris to albendazole, albendazole sulfoxide, mebendazole and oxantel pamoate in vitro and in vivo to elucidate the pathway of drug entry into these gastrointestinal nematodes (2017): Studio su topo con T. muris e H. polygyrus. Dosaggi di ABZ, ABZ-sulfoxide, MBZ e oxantel nel tratto GI, plasma e vermi. Conclusione testuale: 'No relationship between concentrations measured in helminths and concentrations in plasma, intestinal content and mucosa of mice, or drug efficacy was noted for any of the drugs studied.' Lo studio non attribuisce la differenza MBZ-ABZ alla PK. Il dato va contro l'ipotesi PK per l'efficacia, ma solo su topo e su T. muris..",
+              "testo": "Controllo del giro 3 (N9, esito CONFERMATA). Exposure of Heligmosomoides polygyrus and Trichuris muris to albendazole, albendazole sulfoxide, mebendazole and oxantel pamoate in vitro and in vivo to elucidate the pathway of drug entry into these gastrointestinal nematodes (2017): Studio su topo con T. muris e H. polygyrus. Dosaggi di ABZ, ABZ-sulfoxide, MBZ e oxantel nel tratto GI, plasma e vermi. Conclusione testuale: 'No relationship between concentrations measured in helminths and concentrations in plasma, intestinal content and mucosa of mice, or drug efficacy was noted for any of the drugs studied.' Lo studio non attribuisce la differenza MBZ-ABZ alla PK. Il dato va contro l'ipotesi PK per l'efficacia, ma solo su topo e su T. muris.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1424,10 +1424,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/28371660/"
               },
-              "prova": "Non trovato alcuno studio che attribuisca la differenza clinica MBZ-ABZ alla farmacocinetica. Il dato più vicino (PMID 28371660) afferma che l'esposizione non correla con l'efficacia per nessuno dei farmaci testati, ma è uno studio su topo con T. muris. Il negativo regge, con questa nota: l'evidenza PK disponibile riguarda ABZ o ivermectina, non il confronto MBZ-ABZ. La formulazione 'esposizione"
+              "prova": "Esito del controllo indipendente: CONFERMATA. Ricerche rifatte con termini diversi; record riletti su PubMed."
             },
             {
-              "testo": "Controllo del giro 3 (N9, esito CONFERMATA). Pharmacokinetic modelling and simulation to optimize albendazole dosing in hookworm- or Trichuris trichiura-infected infants to adults (2022): versione corretta dopo la rilettura: Modello PK di popolazione di albendazolo e dei metaboliti sulfossido e solfone in 252 pazienti di 2-65 anni con anchilostomi o Trichuris trichiura, dosi 200-800 mg. Analisi esposizione-risposta che collega albendazolo e metaboliti a cure rate ed ERR; per il metabolita attivo sulfossido la dose-proporzionalità è osservata solo negli infetti da anchilostomi, con esposizione crescente associata a ERR crescente. Le simulazioni indicano che 800 mg potrebbero aumentare l'efficacia negli adulti infetti da anchilostomi. Non confronta il mebendazolo..",
+              "testo": "Controllo del giro 3 (N9, esito CONFERMATA). Pharmacokinetic modelling and simulation to optimize albendazole dosing in hookworm- or Trichuris trichiura-infected infants to adults (2022): versione corretta dopo la rilettura: Modello PK di popolazione di albendazolo e dei metaboliti sulfossido e solfone in 252 pazienti di 2-65 anni con anchilostomi o Trichuris trichiura, dosi 200-800 mg. Analisi esposizione-risposta che collega albendazolo e metaboliti a cure rate ed ERR; per il metabolita attivo sulfossido la dose-proporzionalità è osservata solo negli infetti da anchilostomi, con esposizione crescente associata a ERR crescente. Le simulazioni indicano che 800 mg potrebbero aumentare l'efficacia negli adulti infetti da anchilostomi. Non confronta il mebendazolo.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1435,10 +1435,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/35152279/"
               },
-              "prova": "Non trovato alcuno studio che attribuisca la differenza clinica MBZ-ABZ alla farmacocinetica. Il dato più vicino (PMID 28371660) afferma che l'esposizione non correla con l'efficacia per nessuno dei farmaci testati, ma è uno studio su topo con T. muris. Il negativo regge, con questa nota: l'evidenza PK disponibile riguarda ABZ o ivermectina, non il confronto MBZ-ABZ. La formulazione 'esposizione"
+              "prova": "Esito del controllo indipendente: CONFERMATA. Ricerche rifatte con termini diversi; record riletti su PubMed."
             },
             {
-              "testo": "Controllo del giro 3 (N9, esito CONFERMATA). Understanding Drug Exposure and Trichuris trichiura Cure Rates: A Pharmacometric Approach for Albendazole-Ivermectin Co-medication in Tanzania (2024): versione corretta dopo la rilettura: Analisi farmacometrica di popolazione su adolescenti di 12-19 anni (Tanzania e Côte d'Ivoire) trattati con albendazolo 400 mg da solo o con ivermectina 200 µg/kg. La co-somministrazione con ivermectina non modifica la clearance dei metaboliti; la popolazione sì: in Tanzania la clearance del sulfossido è più alta del 75% e quella del solfone del 46%. L'analisi esposizione-efficacia esplorativa associa picco di concentrazione e tempo sopra soglia all'egg reduction rate (ERR), non al cure rate. La differenza di esposizione non spiega le diverse risposte tra i due Paesi..",
+              "testo": "Controllo del giro 3 (N9, esito CONFERMATA). Understanding Drug Exposure and Trichuris trichiura Cure Rates: A Pharmacometric Approach for Albendazole-Ivermectin Co-medication in Tanzania (2024): versione corretta dopo la rilettura: Analisi farmacometrica di popolazione su adolescenti di 12-19 anni (Tanzania e Côte d'Ivoire) trattati con albendazolo 400 mg da solo o con ivermectina 200 µg/kg. La co-somministrazione con ivermectina non modifica la clearance dei metaboliti; la popolazione sì: in Tanzania la clearance del sulfossido è più alta del 75% e quella del solfone del 46%. L'analisi esposizione-efficacia esplorativa associa picco di concentrazione e tempo sopra soglia all'egg reduction rate (ERR), non al cure rate. La differenza di esposizione non spiega le diverse risposte tra i due Paesi.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1446,10 +1446,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/39034337/"
               },
-              "prova": "Non trovato alcuno studio che attribuisca la differenza clinica MBZ-ABZ alla farmacocinetica. Il dato più vicino (PMID 28371660) afferma che l'esposizione non correla con l'efficacia per nessuno dei farmaci testati, ma è uno studio su topo con T. muris. Il negativo regge, con questa nota: l'evidenza PK disponibile riguarda ABZ o ivermectina, non il confronto MBZ-ABZ. La formulazione 'esposizione"
+              "prova": "Esito del controllo indipendente: CONFERMATA. Ricerche rifatte con termini diversi; record riletti su PubMed."
             },
             {
-              "testo": "Controllo del giro 3 (N9, esito CONFERMATA). Pharmacometric Analysis to Describe Pharmacokinetics and Exposure-Efficacy Response of Ivermectin in Adolescents Infected with Trichuris trichiura (2025): Analisi esposizione-efficacia per ivermectina con ABZ. Non include MBZ e non confronta i due farmaci..",
+              "testo": "Controllo del giro 3 (N9, esito CONFERMATA). Pharmacometric Analysis to Describe Pharmacokinetics and Exposure-Efficacy Response of Ivermectin in Adolescents Infected with Trichuris trichiura (2025): Analisi esposizione-efficacia per ivermectina con ABZ. Non include MBZ e non confronta i due farmaci.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1457,7 +1457,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/39506211/"
               },
-              "prova": "Non trovato alcuno studio che attribuisca la differenza clinica MBZ-ABZ alla farmacocinetica. Il dato più vicino (PMID 28371660) afferma che l'esposizione non correla con l'efficacia per nessuno dei farmaci testati, ma è uno studio su topo con T. muris. Il negativo regge, con questa nota: l'evidenza PK disponibile riguarda ABZ o ivermectina, non il confronto MBZ-ABZ. La formulazione 'esposizione"
+              "prova": "Esito del controllo indipendente: CONFERMATA. Ricerche rifatte con termini diversi; record riletti su PubMed."
             }
           ]
         }
@@ -1466,7 +1466,7 @@
         {
           "cosa": "studio clinico randomizzato (tipo di pubblicazione: RCT): albendazolo (abstract scritto 'abendazole'); uomo; Echinococcus granulosus (cisti epatica): scoleci vitali dopo terapia",
           "esito": "inconcludente",
-          "ragione": "gruppo III (albendazolo 3 mesi preoperatori) 2 pazienti con scoleci vitali su circa 21 (2/21 = 9,5%) vs controllo 17 (80%), p<0,05. L'abstract riporta 0,9%, incoerente con 2/21; segnalare come discrepanza dell'abstract, non come dato. n non esplicito nell'abstract; 21 per gruppo ricavato dalle percentuali (10/21 = 47,6%, 7/21 = 33,3%). Limite: esito surrogato (scoleci), non meccanismo; incoerenza numerica nell'abstract",
+          "ragione": "gruppo III (albendazolo per 3 mesi prima dell'intervento): 2 pazienti con scoleci vitali su circa 21 (2/21 = 9,5%) contro 17 (80%) nel gruppo di controllo, p<0,05. L'abstract riporta 0,9%, incoerente con 2/21: la discrepanza è dell'abstract e la percentuale non è utilizzabile. Il numero per gruppo (21) è ricavato dalle percentuali (10/21 = 47,6%; 7/21 = 33,3%) e non è dichiarato nell'abstract Limite: esito surrogato (scoleci), non meccanismo; incoerenza numerica nell'abstract",
           "fonte": {
             "tipo": "PMID",
             "id": "17426473",
@@ -1543,7 +1543,7 @@
         {
           "cosa": "studio clinico di sicurezza ed efficacia (registro): mebendazole; uomo: cancro gastrointestinale o di origine ignota: non letto",
           "esito": "inconcludente",
-          "ragione": "Studio TERMINATED (registro ClinicalTrials.gov, API v2). Motivo di interruzione registrato: \"Lack of effect\" (mancanza di effetto). Data di inizio 2018-05-25 (ACTUAL). Nessun risultato pubblicato sul registro (resultsSection assente). Lo studio non è antiparassitario: va descritto come studio anticancro con mebendazolo. Limite: terminato: non si può dedurre nulla sull'esito; registro riletto solo per titolo e stato",
+          "ragione": "studio terminato (registro ClinicalTrials.gov) con motivo registrato «Lack of effect» (mancanza di effetto); inizio 2018-05-25; nessun risultato pubblicato nel registro. È uno studio anticancro con mebendazolo, non antiparassitario Limite: terminato: non si può dedurre nulla sull'esito; registro riletto solo per titolo e stato",
           "fonte": {
             "tipo": "NCT",
             "id": "NCT03628079",
@@ -1670,12 +1670,6 @@
               "id": "11162384",
               "verificata": true,
               "url": "https://pubmed.ncbi.nlm.nih.gov/11162384/"
-            },
-            {
-              "tipo": "PMID",
-              "id": "39031999",
-              "verificata": false,
-              "url": "https://pubmed.ncbi.nlm.nih.gov/39031999/"
             }
           ]
         },
@@ -1955,12 +1949,6 @@
               "id": "30790573",
               "verificata": true,
               "url": "https://pubmed.ncbi.nlm.nih.gov/30790573/"
-            },
-            {
-              "tipo": "PMID",
-              "id": "41774999",
-              "verificata": false,
-              "url": "https://pubmed.ncbi.nlm.nih.gov/41774999/"
             }
           ]
         },
