@@ -1,6 +1,12 @@
 {
   "categorie": [
     {
+      "nome": "Farmacologia",
+      "sottocategorie": [
+        "Antielmintici"
+      ]
+    },
+    {
       "nome": "Medicina complementare",
       "sottocategorie": [
         "Pratiche energetiche"
@@ -9,7 +15,8 @@
     {
       "nome": "Neuroscienze",
       "sottocategorie": [
-        "Cervello e fisica quantistica"
+        "Cervello e fisica quantistica",
+        "Effetto placebo"
       ]
     },
     {
