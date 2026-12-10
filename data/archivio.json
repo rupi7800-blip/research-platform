@@ -39,6 +39,1728 @@
   },
   "ricerche": [
     {
+      "id": "benzimidazoli-tossicita-epatica",
+      "argomento": "Mebendazolo e albendazolo: tossicità epatica, meccanismi e come contrastarla nell'uso prolungato",
+      "categoria": "Farmacologia",
+      "sottocategoria": "Antielmintici",
+      "data": "2026-12-10",
+      "sommario": "Mebendazolo e albendazolo possono danneggiare il fegato: casi gravi (con trapianto) soprattutto con albendazolo, aumenti di transaminasi in molte serie, danno di grado 3 con mebendazolo a dosi oncologiche. Una frequenza con criteri standard non esiste; i meccanismi (stress ossidativo, citotossicità cellulare, induzione enzimatica, possibile componente immunitaria) sono dimostrati solo su ratti, cellule o singoli pazienti; pasto grasso e alcuni farmaci aumentano l'esposizione, ma senza un legame provato con il danno. Per contrastarlo non c'è alcun rimedio dimostrato nell'uomo: restano esami periodici, sospensione o riduzione di dose e, in casi isolati, il cambio di farmaco. Rassegna della letteratura, non una indicazione di cura: dose, durata e controlli di un uso prolungato spettano al medico.",
+      "affermazione_iniziale": {
+        "testo": "Mebendazolo e albendazolo hanno una tossicità epatica nota, i cui meccanismi sono chiari e che si può contrastare per assumerli a lungo.",
+        "esito": "parziale",
+        "motivo": "Le premesse implicite della domanda reggono solo in parte. Il danno epatico da albendazolo e mebendazolo è documentato (aumenti di transaminasi in molte serie, casi gravi con insufficienza e trapianto, epatiti ricorrenti alla riesposizione), ma la frequenza con criteri standard non è nota; i meccanismi nell'uomo non sono dimostrati (solo ratti, cellule e ipotesi immunitarie su un caso); e per contrastare la tossicità non esiste alcun rimedio dimostrato nell'uomo: restano il monitoraggio degli esami, la riduzione di dose o la sospensione e, in casi singoli, il cambio di farmaco, con prove deboli."
+      },
+      "sezioni": [
+        {
+          "titolo": "Le tre domande, una per una",
+          "voci": [
+            {
+              "testo": "Domanda 1, il danno al fegato. Verdetto: CONFERMATO come fatto, NON QUANTIFICATO come frequenza. Albendazolo e mebendazolo possono danneggiare il fegato: esistono casi con insufficienza epatica e trapianto (albendazolo: 27228108), epatiti ricorrenti alla riesposizione (albendazolo: 35498906, 29560698, RUCAM 10), un caso di epatite grave da mebendazolo a dosi standard in un paziente con sindrome di Gilbert (31423600) e aumenti di transaminasi di grado 3 con mebendazolo a dosi oncologiche (33506200). Manca invece una stima di incidenza con denominatore e criteri standard (ALT oltre 3 o 5 volte il limite superiore, criteri di Hy, RUCAM): i numeri disponibili (da 3 su 23 a 10 su 12 con transaminasi alte, secondo la serie e la dose) usano definizioni diverse e popolazioni piccole.",
+              "livello": "documentato",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "27228108",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/27228108/"
+              },
+              "prova": "Caso singolo: dimostra che l'evento grave esiste, non quanto sia frequente. Le serie con denominatore (8482455, 2311336, 18700464, 33506200) non riportano soglie standard nell'abstract."
+            },
+            {
+              "testo": "Domanda 1, albendazolo o mebendazolo? Verdetto: PARZIALE. I segnali di farmacovigilanza per il fegato sono soprattutto per l'albendazolo (VigiBase: segnale epatico grave per i benzimidazoli, ROR aggiustato 3,10, riportato «soprattutto con albendazolo»), ma senza frequenza e con dosi e indicazioni diverse (albendazolo 15-25 mg/kg contro mebendazolo fino a 200 mg/kg in oncologia). Nell'uomo non esiste un confronto diretto; nel ratto, a 40 mg/kg, l'albendazolo genera uno stress ossidativo epatico forte e il mebendazolo uno basso e transitorio (15231063).",
+              "livello": "documentato",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "39504320",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/39504320/"
+              },
+              "prova": "Analisi di disproporzione su segnalazioni spontanee: indica un segnale, non un rischio. Il confronto nel ratto non ha un equivalente nell'uomo."
+            },
+            {
+              "testo": "Domanda 1, con quali meccanismi? Verdetto: NON DIMOSTRATI NELL'UOMO. Sono state descritte: citotossicità dose-dipendente su linee cellulari epatiche (mebendazolo: 1497489; albendazolo: 2563953 e 29978089, con metaboliti solfossido e solfone meno tossici del farmaco), stress ossidativo nel ratto (15231063), induzione di enzimi epatici (3341022, 12801464) e, per i casi umani, una possibile componente immunitaria o genetica (HLA-B*15:02 e HLA-B*13:01 in un solo paziente, 38027017). Non sono stati trovati studi su epatociti umani primari, HepaRG o organoidi con glutatione, legame covalente o funzione mitocondriale, né metaboliti reattivi identificati per albendazolo o mebendazolo.",
+              "livello": "ipotesi",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "15231063",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/15231063/"
+              },
+              "prova": "Dati su ratto e linee cellulari, concentrazioni non confrontate con quelle plasmatiche umane; i casi umani sono singoli. Ciascun meccanismo resta un'ipotesi."
+            },
+            {
+              "testo": "Domanda 1, che cosa aumenta l'esposizione? Verdetto: CONFERMATO per la farmacocinetica, NON per la tossicità. Il pasto ricco di grassi raddoppia AUC e Cmax di albendazolo e solfossido in volontari sani (33935787); in altri studi l'aumento del solfossido è maggiore (AUC 4,5 volte in 3396623, Cmax 6,5 volte in 12139218, AUC 8 volte in 7979646); praziquantel e desametasone ne ritardano o aumentano l'esposizione. Non esiste uno studio che colleghi la concentrazione di solfossido a transaminasi o danno epatico nell'uomo, né un intervallo terapeutico validato (l'unico legame è un caso di mebendazolo, 3692093).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "33935787",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/33935787/"
+              },
+              "prova": "Volontari sani, dose singola, nessun endpoint di sicurezza. L'ampiezza dell'effetto del cibo varia fra studi (da circa 2 a circa 8 volte)."
+            },
+            {
+              "testo": "Domanda 2, il rischio di tossicità con l'uso prolungato. Verdetto: PARZIALE. L'unico confronto sul regime continuo ad alte dosi contro i cicli (albendazolo 4-6 mesi continui contro cicli di 28 giorni) riporta transaminasi elevate nel 35,7% contro il 25%, ma i due gruppi differiscono per dose e interventi (18700464). Con il mebendazolo oncologico a 200 mg/kg, quattro pazienti su quindici hanno avuto ALT o AST di grado 3 dopo un mese, reversibili con riduzione o sospensione (33506200).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "18700464",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/18700464/"
+              },
+              "prova": "Gruppi non confrontabili e nessun criterio standard di danno epatico clinico; il dato è utile per segnalare un problema, non per stimare il rischio dei due schemi."
+            },
+            {
+              "testo": "Domanda 3, come contrastare: i controlli. Verdetto: RACCOMANDAZIONE, NON STUDIO. Il monitoraggio della funzione epatica a intervalli di due settimane o più frequenti compare nelle indicazioni per l'albendazolo (31933226) e lo si ritrova nelle serie di casi; il consenso WHO-IWGE 2010 sulla gestione dell'echinococcosi (19931502) non dà, nell'abstract, né frequenza né soglie. Nessuno studio ha misurato se un programma di esami riduca gli eventi gravi.",
+              "livello": "documentato",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "31933226",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/31933226/"
+              },
+              "prova": "Raccomandazione descritta in un'analisi di rimborsi assicurativi: indica la pratica, non ne dimostra l'efficacia. Le etichette ufficiali (FDA, OMS) e LiverTox non erano raggiungibili: non verificate."
+            },
+            {
+              "testo": "Domanda 3, come contrastare: pause, riduzione di dose, cambio di farmaco. Verdetto: PROVE DEBOLI. La riduzione di dose o la sospensione hanno normalizzato gli esami in diversi casi (33506200; 29560698 in due mesi), ma in un caso l'insufficienza epatica è peggiorata nonostante la sospensione (27228108). Dopo epatite da albendazolo, il passaggio a mebendazolo ha avuto esito favorevole in due casi (35498906 dopo splenectomia; 39313604), mentre un caso di epatite grave da mebendazolo dimostra che non è privo di rischio (31423600). La riesposizione ad albendazolo ha riprodotto il danno (35498906, 29560698).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "35498906",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/35498906/"
+              },
+              "prova": "Casi singoli, senza gruppo di confronto, con scelta del farmaco di sostituzione dipendente dal curante: non permettono di stimare né il beneficio né la sicurezza dello scambio."
+            },
+            {
+              "testo": "Domanda 3, come contrastare: sostanze epatoprotettive. Verdetto: NELL'UOMO NESSUNO STUDIO; NEGLI ANIMALI SÌ, CON LIMITI. Non è stato trovato alcuno studio sull'uomo di un epatoprotettore (silimarina, N-acetilcisteina, acido ursodesossicolico, vitamina E, glutatione) contro il danno da albendazolo o mebendazolo. Negli animali alcuni preparati hanno ridotto gli enzimi epatici in presenza di albendazolo: Zataria multiflora in topi (29196023), alcaloidi di Sophora nei ratti (29785189), nanoparticelle di ossido di zinco nei topi (41824136), un estratto immunomodulatore (30316073). I due studi sulla silimarina e sulla silibinina trovati misurano l'efficacia antiparassitaria, non il fegato.",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "29196023",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/29196023/"
+              },
+              "prova": "Esiti su enzimi epatici in piccoli gruppi di animali, con modelli e dosi diversi, per lo più in presenza di infezione e senza prova che l'agente non riduca l'efficacia antiparassitaria; l'effetto nell'uomo non è dimostrato."
+            },
+            {
+              "testo": "Avvertenza sul fenbendazolo. Il fenbendazolo, assunto da alcune persone come rimedio contro il cancro, è un'altra molecola: per esso esistono casi di epatite (RUCAM fino a 9) e di colestasi (41097960). Non si deve trasferire quel rischio, né le conclusioni, ad albendazolo o mebendazolo, che hanno dati propri.",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "41097960",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/41097960/"
+              },
+              "prova": "Casi singoli di un'altra molecola, riportati qui solo per evitare confusioni."
+            }
+          ]
+        },
+        {
+          "titolo": "Frequenza e gravità del danno epatico",
+          "voci": [
+            {
+              "testo": "albendazolo; pazienti con echinococcosi, 42 nel gruppo studio: eventi avversi ed elevazione delle transaminasi. Risultato (versione corretta dopo la rilettura): albendazolo in 42 pazienti con echinococcosi, trattamento continuo di 4-6 mesi a 15-25 mg/kg/die, contro un gruppo di confronto di 24 pazienti (18 con chirurgia, 6 con drenaggio) trattati a cicli di 28 giorni a 800 mg/die (meno di 15 mg/kg). Transaminasi elevate nel 35,7% contro il 25% (p<0,05 secondo gli autori), ALT più alta al secondo e al terzo mese, sospensione per eventi avversi in 3 pazienti (7,1%). I due gruppi differiscono per dose, durata e interventi associati: la differenza non può essere attribuita al solo schema continuo o a cicli. L'abstract non dice che lo studio sia randomizzato (2008).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "18700464",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/18700464/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: Aumento di transaminasi, non danno epatico clinico; gruppo di controllo diverso per tipo di trattamento; non randomizzato; mancano i valori di soglia ALT nell'abstract."
+            },
+            {
+              "testo": "albendazolo; pazienti con danno epatico dopo dose singola o uso prolungato: danno epatico e decorso dopo sospensione. Risultato: tutti i casi con transaminasi alte; remissione dopo sospensione; sintomi: ittero, anoressia, vomito; nell'abstract non ci sono percentuali ne denominatore (2021).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "33590990",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/33590990/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: Solo casi segnalati: selezione per pubblicazione; nessuna frequenza; nessuna valutazione di causalita standardizzata nell'abstract."
+            },
+            {
+              "testo": "albendazolo; pazienti con idatidosi epatica: aumento delle transaminasi e decisione chirurgica. Risultato: in 3 pazienti aumento delle transaminasi oltre 10 volte, farmaco sospeso; in 1 paziente epatite autoimmune concomitante (2019).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "31511139",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/31511139/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: Quattro casi; l'albendazolo e stato usato come motivo per scegliere la resezione."
+            },
+            {
+              "testo": "albendazolo; donna di 38 anni con echinococcosi: insufficienza epatica acuta. Risultato: insufficienza epatica 6 settimane dopo l'inizio; biopsia compatibile con danno epatico grave da farmaco; trapianto ortotopico di fegato nonostante la sospensione (2018).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "27228108",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/27228108/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: Caso singolo; il deterioramento ha continuato dopo la sospensione."
+            },
+            {
+              "testo": "albendazolo; donna di 47 anni: epatite tossica acuta ricorrente. Risultato: epatite acuta con ittero dopo singola assunzione nel 2010 e nel 2014; RUCAM 10 (highly probable) (2017).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "29560698",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/29560698/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: Caso singolo; valutazione di causalita favorevole ma su un solo paziente."
+            },
+            {
+              "testo": "albendazolo; paziente pediatrico: epatite acuta: DILI immuno-mediata o epatite autoimmune. Risultato (versione corretta dopo la rilettura): Caso singolo pediatrico: transaminasi, colestasi, bilirubina, GGT e IgG molto aumentate; istologia compatibile con malattia epatica tossica; prednisolone con normalizzazione completa della funzione epatica e delle IgG. Alla sospensione del cortisone transaminasi, bilirubina e GGT restano nella norma (nessun peggioramento riportato); dopo un anno aumentano gli anticorpi anti-muscolo liscio. Numeri non nell'abstract. Diagnosi differenziale DILI immunomediata vs epatite autoimmune indotta da albendazolo, non risolta. (2022).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "36332223",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/36332223/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: neutro. Limite: Caso singolo; la causa non è stabilita; rischio di attribuzione errata."
+            },
+            {
+              "testo": "albendazolo (con o senza praziquantel); pazienti con cisti idatidea sottoposti a chirurgia: eventi avversi, epatotossicità e recidiva. Risultato (versione corretta dopo la rilettura): Coorte retrospettiva monocentrica: 60 pazienti con ABZ e 30 con ABZ+PZQ. Follow-up mediano 24 mesi nel braccio ABZ e 10 mesi nel braccio ABZ+PZQ. Eventi avversi 43,3% vs 50,0%. Nessuna epatotossicità aggiuntiva dopo aggiustamento (OR 1,45; IC95% 0,49-4,37). Due recidive, entrambe nel braccio ABZ. Forte sbilanciamento basale (14/15 covariate con |SMD|>0,10). Segnale descrittivo, non conclusivo. (2026).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "42652117",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/42652117/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: ridimensiona. Limite: Forte squilibrio basale; follow-up diverso; eventi troppo pochi; l'abstract dichiara il risultato generatore di ipotesi."
+            },
+            {
+              "testo": "albendazolo; uomini con loiasi microfilaremica, Benin: sicurezza epatica e attivita filaricida. Risultato: nessuna epatotossicità osservata attribuibile al farmaco; microfilaremia in calo dal giorno 14, a 6 mesi al 20% del valore basale (media geometrica) (1993).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "8515109",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/8515109/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: ridimensiona. Limite: Ciclo breve (21 giorni) e infezione diversa dall'echinococcosi; campione piccolo; nessuna dose oncologica."
+            },
+            {
+              "testo": "albendazolo; Zataria multiflora (acqua aromatica); topi BALB/c con echinococcosi cistica: danno epatico da albendazolo a lungo termine. Risultato: combinazione con Zataria 100 significativa (p<0,007) e superiore alla combinazione con 200; non differenze significative per lo stress ossidativo (2018).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "29196023",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/29196023/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: Topo, non uomo; estratto erboristico; la protezione epatica non è stata testata nell'uomo."
+            },
+            {
+              "testo": "albendazolo; Allium sativum (estratto metanolico); topi BALB/c con idatidosi: efficacia antiidatidica ed enzimi epatici. Risultato (versione corretta dopo la rilettura): Topi con idatidosi (40 topi, 4 gruppi). ALT e bilirubina significativamente più basse nei gruppi aglio 10 mL/L e aglio + ABZ50 rispetto al controllo. La bilirubina è anche significativamente più bassa nei gruppi aglio 10 mL/L e aglio + ABZ50 rispetto al gruppo albendazolo (100 mg/kg). Per l'ALT l'abstract riporta solo il confronto con il controllo. Gli autori concludono meno epatotossicità a parità di effetto antiparassitario (dichiarazione degli autori). Estratto non standardizzato. (2019).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "29693456",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/29693456/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: Topo; l'estratto non è standardizzato; l'effetto protettivo e dichiarato dagli autori, non misurato contro un controllo con albendazolo 100 sullo stesso endpoint epatico nell'abstract."
+            },
+            {
+              "testo": "albendazolo; topi Kunming femmine: funzione epatica e ultrastruttura. Risultato: ALT, AST e ALP significativamente più alte a 12 settimane (ALT 55,2 vs 35,5; AST 176,4 vs 108,2; ALP 141,1 vs 84,0); nessuna differenza per bilirubine e albumina (2013).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "24812856",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/24812856/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: Topo; dose non confrontabile con quella umana; ALT e AST sono marcatori di aumento e non di danno clinico."
+            },
+            {
+              "testo": "albendazolo con estratto leucocitario dializzabile (IMMODIN); topi con infezione da Mesocestoides vogae: fibrosi epatica e perossidi lipidici. Risultato: adiuvante riduce fibrosi e perossidi lipidici nel fegato; gruppo solo albendazolo con idrossiprolina più alta; numero di campioni non nell'abstract (2018).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "30316073",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/30316073/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: Topo e infezione diversa; adiuvante non testato nell'uomo; ruolo protettivo non dimostrato su danno da albendazolo a parita di parassitosi."
+            },
+            {
+              "testo": "mebendazolo; uomo con sindrome di Gilbert e ossiuriasi: epatite grave. Risultato: dose standard per breve periodo; dopo 18 giorni epatomegalia e aumento di enzimi epatici e bilirubina; normalizzazione in 5 settimane (2019).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "31423600",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/31423600/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: Caso singolo; ipotesi di ridotta glucuronidazione non dimostrata; dato non trasferibile all'idatidosi a dosi alte."
+            },
+            {
+              "testo": "mebendazolo; cani Irish Setter, Toy Poodle e meticci, anche con fegato compromesso sperimentalmente: funzione epatica. Risultato: nessun effetto epatico nelle dosi indicate; nessun meccanismo epatotossico identificato (1983).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "6874531",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/6874531/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: ridimensiona. Limite: Cane, non uomo; dose espressa in multipli della dose terapeutica; l'abstract stesso dice che i casi umani rari restano non spiegati."
+            },
+            {
+              "testo": "mebendazolo; pazienti con echinococcosi alveolare non resecabile: tossicità e risposta clinica. Risultato: nessuna tossicità o reazione avversa osservata; concentrazioni plasmatiche rilevabili; regressione di metastasi in 2 pazienti; miglioramento sintomatico in 4 (1978).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "707895",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/707895/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: ridimensiona. Limite: Quattro pazienti, 1978, dato di sicurezza a lungo termine raro; nessun esame epatico numerico nell'abstract."
+            },
+            {
+              "testo": "mebendazolo; linee cellulari epatiche umane (Chang), di ratto e di topo: citotossicità diretta. Risultato (versione corretta dopo la rilettura): il mebendazolo è citotossico per linee cellulari epatiche umane, di ratto e di topo; le cellule umane Chang sono le più sensibili; la tossicità cresce con la concentrazione oltre una soglia di circa 0,25-0,50 mg/l a 42 ore, mentre l'inibizione della proliferazione compare già a concentrazioni molto più basse (0,008 mg/l) (1992).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "1497489",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/1497489/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: In vitro; concentrazioni non confrontabili con quelle plasmatiche; non è un dato clinico."
+            },
+            {
+              "testo": "mebendazolo (dosi oncologiche) con temozolomide; pazienti con glioma ad alto grado di nuova diagnosi: sicurezza epatica, sopravvivenza. Risultato: 4 pazienti a 200 mg/kg con ALT o AST di grado 3 dopo 1 mese, reversibili con riduzione o sospensione; mediana OS 21 mesi; PFS 13,1 mesi (>1 mese di MBZ) vs 9,2 mesi (<1 mese), non confrontabili (2021).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "33506200",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/33506200/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: Dose 200 mg/kg molto superiore alla dose antiparassitaria; numeri su trattamento in gruppi non randomizzati; la PFS e confrontata tra gruppi che differiscono per durata di trattamento."
+            },
+            {
+              "testo": "mebendazolo con radioterapia e chemioterapia; pazienti con glioblastoma ricorrente: dose massima tollerata e tossicità. Risultato: MTD non raggiunta nei bracci A1 e C1 (1600 mg tre volte al giorno); con CCNU MTD 1600 mg, dose di fase 2 800 mg tre volte al giorno; eventi più frequenti anemia 81,8%, nausea 63,6%, astenia 55,5%; ALT/AST non tra i primi tre eventi nell'abstract (2020).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "32400117",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/32400117/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: neutro. Limite: Undici pazienti; le transaminasi non sono descritte nell'abstract; dato di tollerabilita e non di efficacia."
+            },
+            {
+              "testo": "mebendazolo; pazienti pediatrici con tumori cerebrali refrattari o progressivi: sicurezza e PFS. Risultato: 121 eventi avversi, di cui 69 possibilmente o probabilmente correlati; grado 3: anoressia, disidratazione, ipokaliemia, GGT, bilirubina, AST aumentati; grado 4: vomito (1); PFS media 7,6 settimane (2025).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "41458919",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/41458919/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: neutro. Limite: Fase 1, 17 pazienti; l'AST aumentato di grado 3 e riportato senza frequenza per dose; la PFS e secondaria e non interpretabile."
+            },
+            {
+              "testo": "mebendazolo con vincristina, carboplatino, temozolomide o bevacizumab e irinotecan; pazienti pediatrici con gliomi: dose massima tollerata. Risultato (versione corretta dopo la rilettura): Studio di fase 1/2 (PHASE1, PHASE2), stato ACTIVE_NOT_RECRUITING, inizio 2013-10-22 (ACTUAL), 10 partecipanti (ACTUAL). Endpoint primari: dose massima tollerata di mebendazolo con vincristina, carboplatino e temozolomide, e con bevacizumab e irinotecan. Nessun risultato pubblicato (hasResults: false). Nessun outcome di sicurezza epatica; la funzionalità epatica compare solo come criterio di eleggibilita.",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "NCT",
+                "id": "NCT01837862",
+                "verificata": true,
+                "url": "https://clinicaltrials.gov/study/NCT01837862"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: neutro. Limite: Nessun risultato pubblicato nel registro; data di inizio non letta nel record; l'abstract PubMed 38234020 riporta il regime con bevacizumab e irinotecan."
+            },
+            {
+              "testo": "mebendazolo (ReposMBZ); pazienti con cancro gastrointestinale avanzato o di origine ignota: eventi avversi, albumina, PCR (primari dal registro). Risultato (versione corretta dopo la rilettura): Rilettura diretta del registro (ClinicalTrials.gov API v2, 2026-12-10): stato TERMINATED, motivo dichiarato 'Lack of effect'; 11 arruolati (ACTUAL); start 2018-05-25, completamento 2019-01-16; nessun risultato pubblicato nel registro. Gli endpoint primari NON sono solo eventi avversi, albumina e PCR: comprendono anche variazioni nel tempo di ALAT, ASAT, LDH, fosfatasi alcalina e bilirubina, oltre a emoglobina, conte ematiche, PT/INR, aPTT, elettroliti, pressione, frequenza cardiaca, temperatura e risposta tumorale RECIST 1.1 con TTP. La sicurezza epatica e quindi un endpoint primario, insieme a molti altri. Gli endpoint secondari includono PK (Cmax, AUC) e marcatori immunitari.",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "NCT",
+                "id": "NCT03628079",
+                "verificata": true,
+                "url": "https://clinicaltrials.gov/study/NCT03628079"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: ridimensiona. Limite: Interrotto per inefficacia dichiarata, senza dati di efficacia nel registro; la sicurezza epatica non è un endpoint primario nel record letto."
+            },
+            {
+              "testo": "mebendazolo con lenvatinib; pazienti cirrotici con carcinoma epatocellulare avanzato: sopravvivenza globale, morte, progressione. Risultato (versione corretta dopo la rilettura): Trial controllato con placebo, stato UNKNOWN, 170 previsti (ESTIMATED), inizio 2020-07-10. Mebendazole 100 mg due volte al giorno più lenvatinib vs placebo più lenvatinib. Esiti primari: sopravvivenza globale, morte, progressione che richiede cambio di terapia. Esiti secondari includono eventi avversi correlati alla terapia e scompenso della cirrosi (sicurezza epatica indiretta). Nessun risultato pubblicato.",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "NCT",
+                "id": "NCT04443049",
+                "verificata": true,
+                "url": "https://clinicaltrials.gov/study/NCT04443049"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: neutro. Limite: Cirrosi e rischio epatico di base: la popolazione e quella in cui un danno epatico aggiuntivo sarebbe più rilevante; stato del registro non aggiornato."
+            }
+          ]
+        },
+        {
+          "titolo": "Meccanismi: che cosa è stato testato, e dove",
+          "voci": [
+            {
+              "testo": "DSP-0640 (composto principale); albendazolo (in vitro); tacrina; ratto in vivo (4 settimane); saggi enzimatici CYP1A1 e reporter AhR, ratto e umano: inibizione di CYP1A1 e attivazione AhR. Risultato (versione corretta dopo la rilettura): Il meccanismo (inibizione di CYP1A1 e attivazione di AhR) e dimostrato per DSP-0640 in vitro e nel ratto. Per albendazolo l'abstract dice solo che il coinvolgimento di CYP1A1 nell'attivazione di AhR e stato dimostrato anche con albendazolo e tacrina, senza specificare il sistema (in vitro o ratto), senza numeri e senza ruolo di comparatore. (2022).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "36047110",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/36047110/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: per ABZ il dato è solo in vitro; il composto principale non è ABZ."
+            },
+            {
+              "testo": "MBZ, ABZ, fenbendazolo, ossibendazolo; ABZ solfossido e praziquantel come controlli negativi; cellule THP-1 (monociti umani): rilascio di IL-8 e TNF-alfa; fosforilazione di ERK1/2 e JNK1/2. Risultato: MBZ, ABZ, FBZ, OBZ aumentano IL-8 e TNF-alfa; ABZ solfossido e praziquantel no; U0126 blocca l'effetto, SB203580 e SP600125 no (concentrazioni non nell'abstract) (2011).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "20848085",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/20848085/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: in vitro; non si sa se le concentrazioni siano confrontabili con quelle plasmatiche umane (non riportate)"
+            },
+            {
+              "testo": "ABZ (e i suoi metaboliti solfossido e solfone); epatociti isolati di ratto; HepG2; FaO; Balb/c 3T3: citotossicità (EC50 a 72 h) e metabolismo. Risultato: EC50 a 72 h: 3T3 0,2 ug/mL; FaO 1,0 ug/mL; HepG2 6,4 ug/mL; negli epatociti isolati non raggiunta fino a 100 ug/mL; metabolismo epatocitario decine di volte maggiore che in HepG2 e FaO (2017).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "29978089",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/29978089/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: ridimensiona. Limite: i metaboliti sono meno citotossici: il metabolismo appare detossificante in questo sistema; linee cellulari non rappresentano il fegato umano."
+            },
+            {
+              "testo": "ABZ (solfossido ABZSO) e FBZ (oxfendazolo OFZ); microsomi epatici di pecora, controllo e trattate con desametasone (3 mg/kg/die per 7 giorni): produzione enantioselettiva dei solfossidi. Risultato: desametasone induce CYP3A (TAO 3,5 volte; ERTM 4,8 volte); la produzione FMO di (+)ABZSO scende del 61%; la produzione CYP di (-)ABZSO sale di 2,5 volte (2025).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "40014966",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/40014966/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: neutro. Limite: pecora, non uomo; mostra vie metaboliche distinte per i due enantiomeri, senza esito di tossicità."
+            },
+            {
+              "testo": "ABZ (8,5 mg/kg ogni 48 h) e flubendazolo (10 mg/kg); pecore con echinococcosi cistica naturale, 12 animali in 3 gruppi: tossicità epatica (enzimi sierici), EROD (CYP1A), concentrazioni plasmatiche. Risultato: tossicità epatica non osservata con trattamento continuato; EROD circa 3 volte più alta con ABZ; ABZ non rilevato nel plasma, solo solfossido e solfone (valori numerici non nell'abstract) (2013).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "23692888",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/23692888/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: ridimensiona. Limite: pecora, dose antiparassitaria; valori enzimatici non riportati nell'abstract."
+            },
+            {
+              "testo": "MBZ; paziente di 47 anni con cisti idatidee epatiche: citolisi epatica. Risultato: correlazione tra concentrazioni sieriche di MBZ e grado di citolisi; nessun segno di ipersensibilita (1987).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "3692093",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/3692093/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: un solo paziente; l'autore interpreta come compatibile con un effetto diretto; nessun valore numerico nell'abstract."
+            },
+            {
+              "testo": "ABZ, poi MBZ; paziente con cisti idatidea splenica e diabete tipo 2: danno epatocellulare acuto. Risultato: danno epatocellulare dopo 8 settimane di ABZ, confermato con riesposizione; MBZ dopo splenectomia senza reazioni avverse (2022).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "35498906",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/35498906/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: un paziente; la riesposizione rafforza la causalita ma non è un dato di popolazione; non è stata valutata con RUCAM."
+            },
+            {
+              "testo": "ABZ; uomo di 30 anni: insufficienza epatica. Risultato: eterozigosi HLA-B*15:02 e HLA-B*13:01; insufficienza epatica dopo ABZ (2023).",
+              "livello": "ipotesi",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "38027017",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/38027017/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: un caso; l'associazione HLA è un'ipotesi, non dimostrata."
+            },
+            {
+              "testo": "fenbendazolo (non ABZ) e paracetamolo; topi C57BL: danno da paracetamolo, GSH epatico, CYP1A2. Risultato: il fenbendazolo aumenta il danno da paracetamolo e la mortalita (63% in 24 ore); deplezione prolungata di GSH; CYP1A2 soppresso; il fenbendazolo da solo non altera fegato o transaminasi (2012).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "22048645",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/22048645/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: altro benzimidazolo e interazione; non si può trasferire a ABZ o MBZ."
+            },
+            {
+              "testo": "tiabendazolo (TBZ) e 5-idrossi-TBZ (non ABZ); microsomi epatici con P450; perossidasi; trapping con GSH: bioattivazione. Risultato: 5-idrossi-TBZ ossidato dal P450 a chinone-imina, con addotto GSH; stesso addotto con perossidasi (2006).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "16434547",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/16434547/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: altro benzimidazolo, in vitro; non dimostra un meccanismo per ABZ o MBZ."
+            },
+            {
+              "testo": "carbendazim (non ABZ); microsomi epatici umani e di ratto; epatociti di ratto; ratti trattati: attivazione metabolica e citotossicità. Risultato: CYP1A2 è il principale enzima per l'attivazione; addotti GSH e NAC in bile e urina del ratto; adduzione proteica negli epatociti; citotossicità correlata alla dose (2022).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "35316061",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/35316061/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: altro benzimidazolo (fungicida); non trasferibile a ABZ o MBZ senza dati diretti."
+            },
+            {
+              "testo": "MBZ (sospensione oleosa vs 1% tragacanth); topi con echinococcosi cistica: danno epatico. Risultato: il danno epatico non è alterato in modo significativo rispetto al controllo non trattato (valori non nell'abstract) (2014).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "25491386",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/25491386/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: ridimensiona. Limite: 14 giorni, topo, formulazione diversa; non valuta esposizioni lunghe."
+            },
+            {
+              "testo": "fenbendazolo (veterinario) con ivermectina (non ABZ); uomo di 65 anni con cancro della prostata: danno epatico acuto. Risultato: ALT 1764 U/L, AST 1132 U/L, bilirubina 12,9 mg/dL; R = 37,5; RUCAM 9 ('altamente probabile'); recupero in 6 settimane dopo sospensione (2026).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "42299164",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/42299164/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: co-esposizione a ivermectina; autosomministrazione; non ABZ."
+            },
+            {
+              "testo": "fenbendazolo (non ABZ), con nivolumab/relatlimab; donna di 47 anni con cancro del colon metastatico: lesione epatocellulare. Risultato: RUCAM 8 (probabile); miglioramento rapido alla sospensione, reintroduzione sicura dell'immunoterapia (2026).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "41608149",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/41608149/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: confondente: immunoterapia concomitante; non ABZ."
+            },
+            {
+              "testo": "fenbendazolo (non ABZ); donna di 67 anni: lesione epatica grave. Risultato: danno epatocellulare istologicamente confermato; normalizzazione degli esami in 3 mesi dopo la sospensione (2024).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "38706451",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/38706451/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: un caso; autosomministrazione; non ABZ."
+            },
+            {
+              "testo": "fenbendazolo (non ABZ) e aflatossina B1; suini (piglets) con trattamento in mangime per 9 giorni: induzione di CYP1A e metabolismo dell'AFB1. Risultato: EROD +19 volte e MROD +14 volte; il metabolismo dell'AFB1 è aumentato del 93% (2024).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "38141570",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/38141570/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: suino, non uomo; il collegamento con l'epossido epatotossico dell'AFB1 è un'ipotesi degli autori."
+            }
+          ]
+        },
+        {
+          "titolo": "Esposizione al farmaco, farmacocinetica e interazioni",
+          "voci": [
+            {
+              "testo": "albendazolo, poi mebendazolo; paziente con echinococcosi alveolare non operabile: epatite da albendazolo ed esito dopo cambio a mebendazolo. Risultato: epatite da albendazolo con esito favorevole dopo passaggio a mebendazolo (2025).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "39313604",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/39313604/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: un caso; l'esito favorevole non prova che il mebendazolo sia più sicuro."
+            },
+            {
+              "testo": "albendazolo; 12 pazienti con idatidosi in trattamento: enzimi microsomiali, ASOX plasmatico, transaminasi ed effetti avversi. Risultato (versione corretta dopo la rilettura): Albendazolo, 12 pazienti con idatidosi, studio prospettico: transaminasi aumentate in 10/12 durante il trattamento prolungato; solfossido di albendazolo in calo di 0,84 +/- 0,76 umol/L nella seconda meta del ciclo in 9/12 (p<0,02); effetti avversi maggiori (epatotossicità, neutropenia, alopecia) in 3 pazienti su 12. (1990).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "2311336",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/2311336/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: transaminasi elevate non equivalgono a danno clinico; ciclo di 4 settimane; abstract troncato."
+            },
+            {
+              "testo": "albendazolo e mebendazolo; studi su uomo e altri: PK con farmaci interagenti. Risultato (versione corretta dopo la rilettura): Anno di pubblicazione: 2015 (non 2016). Completare le interazioni: cimetidina aumenta Cmax del mebendazolo oltre a t1/2 dell'albendazolo; levamisolo riduce Cmax dell'albendazolo. Nessuna interazione maggiore con ivermectina, azitromicina, dietilcarbamazina. (2016).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "25691367",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/25691367/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: dati riportati dalla revisione; le fonti primarie di ritonavir e anticonvulsivanti non sono state rilette."
+            },
+            {
+              "testo": "albendazolo 400 mg e praziquantel 1500 mg; volontari sani: PK e metabolismo, enantioselettivita. Risultato: praziquantel aumenta ASOX (+)-enantiomero del 264%, (-)-enantiomero del 358% e albendazolo solfone del 187%; albendazolo aumenta (-)-(R)-PZQ del 64,8% (2011).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "21395645",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/21395645/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: n=9; l'aumento di esposizione potrebbe aumentare gli effetti avversi, non dimostrato."
+            },
+            {
+              "testo": "albendazolo 400 mg e praziquantel 40 mg/kg; uomini sudanesi, con e senza cibo: AUC di albendazolo solfossido e praziquantel. Risultato: AUC di ASOX aumentata 4,5 volte con praziquantel, 8 volte con cibo, 12 volte con entrambi; AUC del praziquantel 2,6 volte con cibo (1994).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "7979646",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/7979646/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: n non riportato nell'abstract; la sicurezza non è valutata."
+            },
+            {
+              "testo": "albendazolo con desametasone; non nell'abstract (contesto: terapia della neurocisticercosi): livelli plasmatici di albendazolo. Risultato: desametasone aumenta i livelli plasmatici di albendazolo di circa il 50% (p<0,002) (1990).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "2230841",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/2230841/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: n e disegno non nell'abstract; dato sull'albendazolo parentale, non sul solfossido."
+            },
+            {
+              "testo": "albendazolo solfossido con desametasone +/- cimetidina; 24 pazienti con cisticercosi cerebrale parenchimale attiva: parametri PK di ASOX. Risultato: Cmax e Tmax invariati; AUC, clearance orale, t1/2 e costante di eliminazione modificati: desametasone (con o senza cimetidina) riduce l'eliminazione dell'ASOX (1997).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "9029747",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/9029747/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: nessun outcome di tossicità; il dato riguarda il solfossido."
+            },
+            {
+              "testo": "albendazolo; 6 pazienti con echinococcosi: concentrazioni plasmatiche e AUC di ASOX (HPLC). Risultato: concentrazioni e AUC di ASOX 4,5 volte più alte con colazione (1988).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "3396623",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/3396623/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: n=6; non valuta la tossicità."
+            },
+            {
+              "testo": "albendazolo 400 mg, due formulazioni; 12 volontari sani: AUC e Cmax di albendazolo e ASOX. Risultato: colazione ad alto contenuto di grassi: AUC e Cmax circa doppie rispetto a bassa quantita di grassi; variabilita intra-individuale dell'albendazolo circa 60% (2021).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "33935787",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/33935787/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: campione insufficiente per la bioequivalenza; dato di biodisponibilita, non di tossicità."
+            },
+            {
+              "testo": "albendazolo 10 mg/kg con succo di pompelmo, cimetidina, cibo grasso; non nell'abstract: Cmax e AUC di ASOX. Risultato: Cmax di ASOX 6,5 volte con pasto grasso (0,24 vs 1,55 mg/l) e 3,2 volte con pompelmo (0,76 mg/l); pompelmo + cimetidina riduce la Cmax rispetto al solo pompelmo (0,41 vs 0,76 mg/l) (2002).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "12139218",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/12139218/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: dato di assorbimento; la riduzione con cimetidina non è un dato di tossicità e non va trasferita al mebendazolo."
+            },
+            {
+              "testo": "albendazolo (livelli di ASOX al giorno 7); pazienti con neurocisticercosi parenchimale: efficacia (cisti risolte, guarigione completa). Risultato: nei pazienti con 3 o più cisti, quartile più alto vs più basso: RR 1,98 (IC95% 1,01-3,89) per cisti risolte; nessuna associazione in pazienti con 1-2 cisti (2019).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "30715265",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/30715265/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: neutro. Limite: esito di efficacia, non di tossicità; associazione non causalita; aggiustata per praziquantel."
+            },
+            {
+              "testo": "albendazolo e ASOX; dati di singola dose in più gruppi; eta, peso, sesso, infezione, cibo, co-farmaci: parametri PK di ASOX associati a caratteristiche dei gruppi. Risultato (versione corretta dopo la rilettura): Fattori associati alla variazione PK del solfossido dopo dose singola, evidenziati nell'abstract: eta (biodisponibilita, picco e clearance), pasto grasso (biodisponibilita, quindi picco ed esposizione) e infezione parassitaria (in particolare echinococcosi, che altera i parametri PK). I co-farmaci sono tra le caratteristiche esaminate ma non tra i fattori evidenziati. L'abstract non riporta outcome di tossicità. (2022).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "36306320",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/36306320/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: non riporta outcome di tossicità; numeri degli studi non nell'abstract riletto."
+            }
+          ]
+        },
+        {
+          "titolo": "Monitoraggio, sospensione, cambio di farmaco, epatoprotettori",
+          "voci": [
+            {
+              "testo": "albendazolo; uomo di 68 anni con cirrosi Child-Pugh B e cisti polmonare da echinococco: pancitopenia prolungata, morte. Risultato: pancitopenia alla terza settimana; morte dopo 10 giorni; l'abstract riporta che la malattia epatica prolunga il picco e l'emivita del solfossido (2005).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "15772324",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/15772324/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: la tossicità e ematologica, non epatica in senso stretto; la cirrosi e un fattore di rischio plausibile."
+            },
+            {
+              "testo": "albendazolo; 2 pazienti con echinococcosi alveolare trattati prima dell'intervento: vitalità del parassita; epatotossicità. Risultato (versione corretta dopo la rilettura): Il test di vitalità del parassita e stato fatto in arvicole dal dorso rosso (red-backed voles), non in topi. Dati: 2 pazienti, durate 58 e 84 giorni, nessuna proliferazione del cestode larvale a 3 mesi; transaminasi alterate ma reversibili; l'abstract raccomanda monitoraggio della funzionalità epatica ed ematologica. (1987).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "3605498",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/3605498/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: neutro. Limite: due pazienti; durate di 58-84 giorni, quindi non un ciclo breve; l'abstract non dice quanto la tossicità sia stata frequente."
+            },
+            {
+              "testo": "albendazolo; 7 pazienti con epatocarcinoma o carcinoma colorettale con metastasi epatiche (uso oncologico): esami di funzionalità epatica, midollo, marcatori tumorali. Risultato: nessuna variazione significativa degli esami di funzionalità epatica nei 7 completati; 3 ritirati per neutropenia grave (2001).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "11474247",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/11474247/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: ridimensiona. Limite: dose oncologica, non antiparassitaria; numerosita minima; la tossicità limitante e ematologica."
+            },
+            {
+              "testo": "albendazolo (solfossido misurato); 90 pazienti con neurocisticercosi: parametri farmacocinetici e variabilita. Risultato: sottogruppo del 27% con biodisponibilita del 28%; l'abstract dice che il monitoraggio 'may be warranted' (2009).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "19840532",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/19840532/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: neutro. Limite: non misura tossicità ne esiti; suggerisce ma non dimostra il valore del monitoraggio."
+            },
+            {
+              "testo": "albendazolo, solfossido e solfone; plasma umano; un paziente con echinococcosi: misura del solfossido. Risultato: limiti di rilevazione e linearita riportati; nessun esito clinico (1990).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "2315975",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/2315975/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: neutro. Limite: solo metodo; il dato sul paziente e farmacocinetico."
+            },
+            {
+              "testo": "albendazolo, solfossido e solfone; plasma e liquido cerebrospinale in neurocisticercosi, 7 giorni a 30 mg/kg/die: concentrazioni di solfossido e solfone. Risultato (versione corretta dopo la rilettura): Metodo LC-MS/MS validato per solfossido e solfone di albendazolo in plasma e liquor di pazienti con neurocisticercosi subaracnoidea trattati con albendazolo 30 mg/kg/die per 7 giorni. Intervalli lineari 20-5000 ng/mL (solfossido) e 10-1500 ng/mL (solfone); precisione RSD <12%, recupero >90%. Solo metodo analitico, nessun esito clinico. (2012).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "21721022",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/21721022/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: neutro. Limite: solo metodo; nessun esito clinico."
+            },
+            {
+              "testo": "albendazolo, solfossido e solfone; plasma umano; 10 pazienti con echinococcosi alveolare: monitoraggio delle concentrazioni. Risultato: metodo validato; applicato a 10 pazienti (nessun dato di tossicità riportato nell'abstract) (2025).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "40700820",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/40700820/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: neutro. Limite: l'introduzione dice che il solfossido contribuisce a effetti avversi, ma e una premessa, non un risultato dello studio."
+            },
+            {
+              "testo": "generico per DILI (NAC, UDCA, silimarina, glicirrizina, corticosteroidi); pazienti con DILI, non benzimidazoli: efficacia dei trattamenti per DILI. Risultato: UDCA, silimarina e glicirrizina con successo 'aneddotico'; NAC possibile beneficio in DILI non da paracetamolo negli adulti; monitoraggio ALT definito inefficace fuori dagli studi (2016).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "26633044",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/26633044/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: ridimensiona. Limite: non specifica per i benzimidazoli; utile come quadro generale dei limiti delle prove."
+            }
+          ]
+        },
+        {
+          "titolo": "Uso prolungato, altre molecole e studi registrati",
+          "voci": [
+            {
+              "testo": "albendazole; non nell'abstract (abstract non disponibile): epatite tossica. Risultato: Non nell'abstract: solo il titolo 'Albendazole-induced toxic hepatitis' e stato letto. (2015). (Abstract non disponibile: letto solo il titolo.)",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "25179365",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/25179365/"
+              },
+              "prova": "Riletto solo il record PubMed (titolo e termini indicizzati), non il dato. Direzione rispetto all'affermazione di partenza: supporta. Limite: solo titolo letto; contenuto non verificato."
+            },
+            {
+              "testo": "albendazole; paziente con echinococcosi in trattamento medico: tossicità midollare: leucopenia e trombocitopenia. Risultato: Leucopenia e trombocitopenia da albendazole, descritte come non ancora riportate in letteratura secondo gli autori. Non nell'abstract: durata e dose. (2008).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "27264150",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/27264150/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: singolo caso; tossicità ematologica, non epatica."
+            },
+            {
+              "testo": "albendazole; ratti; fegato e microsomi: enzimi microsomiali epatici e metaboliti. Risultato (versione corretta dopo la rilettura): Ratto, ABZ 40 micromol/kg/die per 10 giorni: induzione microsomiale epatica con 4-nitroanisolo O-demetilasi 6 volte, benzo[a]pirene idrossilasi 7 volte, 7-etossicumarina O-deetilasi 8 volte, 7-etossiresorufina O-deetilasi 30 volte; citocromo P-448 aumentato per immunoblotting; UDP-glucuronosiltransferasi tipo 1 3-4 volte; epossido idrolasi 2 volte. Il livello plasmatico di SO-ABZ diminuisce quando quello di SO2-ABZ aumenta. SO-ABZ attivo ed embriotossico nel ratto. (1988).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "3341022",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/3341022/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: neutro. Limite: animale; il dato riguarda un metabolita e non il composto d'origine."
+            },
+            {
+              "testo": "ALTRA MOLECOLA (non albendazolo né mebendazolo; il dato non si trasferisce): fenbendazole; ratti: tossicità epatica e renale. Risultato: Degenerazione granulare epatocellulare a 500 e 3000 mg/kg/die, con anche aumento della creatinina sierica e calo del peso. Confronto con la dose antiparassitaria non nell'abstract. (1992).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "1455606",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/1455606/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: dosi molto superiori a quelle antiparassitarie; fenbendazole, non mebendazole o albendazole."
+            },
+            {
+              "testo": "ALTRA MOLECOLA (non albendazolo né mebendazolo; il dato non si trasferisce): fenbendazole; ratti maschi con iniziazione con dietilnitrosammina (DEN) o solo veicolo: lesioni proliferative e tumorali epatiche. Risultato: Effetto promotore nel fegato dopo iniziazione con DEN, studiato a diverse dosi dietetiche. Dati quantitativi non nell'abstract letto. (1999).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "10528635",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/10528635/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: modello di cancerogenesi chimica con dosi alte; nessuna relazione diretta con l'uso antiparassitario."
+            },
+            {
+              "testo": "ALTRA MOLECOLA (non albendazolo né mebendazolo; il dato non si trasferisce): fenbendazole (in uso come terapia alternativa del cancro); 1 paziente oncologico, in trattamento con immunoterapia: colestasi / colangite. Risultato: Aumento di circa dieci volte dei parametri colestatici. Transaminasi, bilirubina e INR normali. Il background riporta colangite e insufficienza epatica segnalate con il fenbendazole. (2025).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "41097960",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/41097960/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: fattore di confondimento forte: immunoterapia (possibile causa alternativa)"
+            },
+            {
+              "testo": "ALTRA MOLECOLA (non albendazolo né mebendazolo; il dato non si trasferisce): fenbendazole (con diisopropilammonio dicloroacetato, DADA); topi BALB/c nudi con xenotrapianto A549: effetto antitumorale; danno epatico. Risultato: Il background dichiara che il DADA, epatoprotettore, potrebbe ridurre il danno epatico del fenbendazole. Il risultato sul fegato non è stato letto nell'estratto. (2025).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "40799435",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/40799435/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: neutro. Limite: unico spunto di contrasto, animale e non verificato nel risultato; non è uno studio sull'uomo."
+            },
+            {
+              "testo": "albendazole (ogni 3 mesi per 2 anni) con praziquantel; adulti HIV-positivi non in terapia antiretrovirale, Kenya: CD4 e HIV-RNA (sicurezza epatica nel registro non letta). Risultato (versione corretta dopo la rilettura): Trial randomizzato (braccio intensivo vs standard di cura in Kenya), 948 arruolati (ACTUAL), stato COMPLETED, nessun risultato pubblicato sul registro. Braccio intensivo: albendazolo 400 mg/die per 3 giorni ogni 3 mesi per 24 mesi (8 cicli); praziquantel 25 mg/kg all'arruolamento e a 12 mesi. Esiti primari: CD4 e HIV-RNA (tempo all'eleggibilità ART, CD4 <200 e <350 cellule/mm3). Nessun esito di sicurezza epatica tra quelli primari; tra i secondari letti c'è la progressione OMS. (2008).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "NCT",
+                "id": "NCT00507221",
+                "verificata": true,
+                "url": "https://clinicaltrials.gov/study/NCT00507221"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: neutro. Limite: dati di sicurezza non letti; l'esposizione prolungata e pianificata ma non documentata."
+            },
+            {
+              "testo": "mebendazole; bambini con tumori cerebrali recidivanti o progressivi: sicurezza e tossicità. Risultato: Completato. Eventi avversi e tossicità epatica non letti (solo il riassunto del registro). (2016).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "NCT",
+                "id": "NCT02644291",
+                "verificata": true,
+                "url": "https://clinicaltrials.gov/study/NCT02644291"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: neutro. Limite: risultati non letti; popolazione pediatrica oncologica, dosi oncologiche e non antiparassitarie."
+            },
+            {
+              "testo": "mebendazole 100 mg una volta al giorno, in combinazione con metformina, atorvastatina e doxiciclina; pazienti oncologici; esclusi malattia epatica attiva e transaminasi oltre 3 volte il limite superiore: sopravvivenza globale. Risultato (versione corretta dopo la rilettura): Studio di fase 3 non randomizzato, WITHDRAWN per 'prospective recruitment not possible', 0 arruolati (ACTUAL). Trattamento metabolico con mebendazolo, metformina, atorvastatina e doxiciclina; dose non riportata nel record. Esclusi: malattia epatica attiva e transaminasi oltre 3 volte il limite superiore. Sostituire '100 mg una volta al giorno' con 'dose non riportata nel record'. (2022).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "NCT",
+                "id": "NCT02201381",
+                "verificata": true,
+                "url": "https://clinicaltrials.gov/study/NCT02201381"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: neutro. Limite: nessun dato; combinazione con altri farmaci; esclusione per malattia epatica che limita l'applicabilita."
+            },
+            {
+              "testo": "mebendazole e albendazole (confronto diretto); linee di carcinoma mammario (MDA-MB-231, MCF-7) e colorettale (HT-29); cellule mesenchimali stromali non tumorali: morte selettiva delle cellule tumorali. Risultato: Mebendazole e albendazole uccidono selettivamente le cellule tumorali con apoptosi e arresto in G2/M. IC50 < 1 micromolare a 48 ore per entrambi in HT-29. (2021).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "34148157",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/34148157/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: neutro. Limite: in vitro: concentrazioni non confrontabili con i livelli plasmatici dell'uomo."
+            }
+          ]
+        },
+        {
+          "titolo": "Controesempi e ribaltamenti trovati dal giro 3",
+          "voci": [
+            {
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Nessuno studio ha testato albendazolo o mebendazolo su epatociti umani primari, HepaRG, organoidi o sferoidi epatici umani misurando tossicità, glutatione, legame covalente, funzione mitocondriale o steatosi.» Esito: parziale. Study of the in vitro bioactivation of albendazole in human liver microsomes and hepatoma cell lines. (1989): versione corretta dopo la rilettura: microsomi di biopsie epatiche umane e linee HepG2 e Hep3B ossidano l'albendazolo a solfossido (SK-HEP-1 no). Lo studio misura anche la citotossicità su HepG2: l'albendazolo causa blocco della divisione cellulare ed è più citotossico dei suoi metaboliti solfossido e solfone.",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "2563953",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/2563953/"
+              },
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti."
+            },
+            {
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Nessuno studio ha testato albendazolo o mebendazolo su epatociti umani primari, HepaRG, organoidi o sferoidi epatici umani misurando tossicità, glutatione, legame covalente, funzione mitocondriale o steatosi.» Esito: parziale. The effects of benzimidazole anthelmintics on P4501A in rat hepatocytes and HepG2 cells. (2003): Albendazolo, fenbendazolo e mebendazolo testati (0.1-50 uM, 24-72 h) su epatociti di ratto primari e su HepG2; si misurano attivita P4501A1/2. Endpoint di induzione enzimatica, non di tossicità: fuori dalla negativa per endpoint e per specie (ratto).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "12801464",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/12801464/"
+              },
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti."
+            },
+            {
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Nessuno studio ha testato albendazolo o mebendazolo su epatociti umani primari, HepaRG, organoidi o sferoidi epatici umani misurando tossicità, glutatione, legame covalente, funzione mitocondriale o steatosi.» Esito: parziale. The effects of mebendazole on P4501A activity in rat hepatocytes and HepG2 cells. Comparison with tiabendazole and omeprazole. (2003): Mebendazolo su epatociti di ratto primari e su HepG2: effetto sull'attivita P4501A, confronto con tiabendazolo e omeprazolo. Endpoint di induzione enzimatica, non di tossicità.",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "12841937",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/12841937/"
+              },
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti."
+            },
+            {
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Nessun metabolita reattivo e nessun meccanismo mitocondriale e descritto per albendazolo o mebendazolo.» Esito: ribaltata. A comparative study of albendazole and mebendazole-induced, time-dependent oxidative stress. (2004): Ratti Wistar maschi trattati con ABZ o MBZ a 40 mg/kg per 2, 4, 8 e 10 giorni. Entrambi i farmaci provocano stress ossidativo epatico: TBARS aumentati e difese antiossidanti ridotte (SOD, catalasi, GR, GST, GSH). ABZ e un forte generatore di ROS e RNS; MBZ ha effetto basso e transitorio. Smentisce il lato 'meccanismo ossidativo' della negativa per il fegato di ratto.",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "15231063",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/15231063/"
+              },
+              "prova": "Esito del controllo indipendente: RIBALTATA. Ricerche rifatte con termini diversi; record riletti."
+            },
+            {
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Nessun metabolita reattivo e nessun meccanismo mitocondriale e descritto per albendazolo o mebendazolo.» Esito: ribaltata. Metabolic mechanism and pharmacological study of albendazole in secondary hepatic alveolar echinococcosis (HAE) model rats. (2024): Nei ratti con HAE l'attivita epatica dei enzimi di metabolismo dei farmaci e alterata: aumentano i livelli di ABZ e si riduce la produzione di ABZ-SO, con possibile aumento di tossicità. Metabolismo epatico alterato, non metabolita reattivo identificato.",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "38501660",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/38501660/"
+              },
+              "prova": "Esito del controllo indipendente: RIBALTATA. Ricerche rifatte con termini diversi; record riletti."
+            },
+            {
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Nessun confronto diretto albendazolo contro mebendazolo con un endpoint epatico nello stesso studio (RCT, coorti, farmacovigilanza con confronto di disproporzionalita, studi su animali con entrambi).» Esito: ribaltata. Adverse drug reactions to anthelmintics. (2004): Farmacovigilanza francese (1985-1999): 243 casi e 291 ADR per nove antelmintici, tra cui ABZ e MBZ. Le ADR gravi (ematologiche o epatiche) con l'albendazolo sono le più frequenti quando usato per echinococcosi o cisticercosi. Stessa banca dati con endpoint epatico, ma nell'abstract non c'e una disproporzionalita ABZ vs MBZ quantificata: parziale.",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "14749518",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/14749518/"
+              },
+              "prova": "Esito del controllo indipendente: RIBALTATA. Ricerche rifatte con termini diversi; record riletti."
+            },
+            {
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Non esiste una stima di incidenza con denominatore del danno epatico clinico (ALT >3x o >5x ULN, criteri di Hy, RUCAM) per albendazolo/mebendazolo in studi controllati o coorti.» Esito: parziale. Percutaneous drainage versus albendazole therapy in hepatic hydatidosis: a prospective, randomized study (DOI 10.1016/0016-5085(93)90355-g) (1993): RCT con 33 pazienti (drenaggio 10, albendazolo+drenaggio 12, albendazolo 11). Tre pazienti che hanno ricevuto albendazolo hanno presentato elevazione reversibile degli enzimi epatici. Denominatore presente (23 trattati con albendazolo) ma soglia ALT non riportata e nessun criterio di Hy/RUCAM.",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "8482455",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/8482455/"
+              },
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti."
+            },
+            {
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Non esiste una stima di incidenza con denominatore del danno epatico clinico (ALT >3x o >5x ULN, criteri di Hy, RUCAM) per albendazolo/mebendazolo in studi controllati o coorti.» Esito: parziale. [Treatment of strongyloidiasis with mebendazole--long-term eradication and new trials] (DOI 10.11150/kansenshogakuzasshi1970.65.433) (1991): Mebendazole 100 mg x2/die per 5 giorni, ripetuto a 1, 3, 4 settimane in 47 pazienti: lesione epatica nel 48,9% (23/47); nel gruppo 2 (13 pazienti) 30,8% (4/13). Denominatore presente. Definizione di lesione epatica non riportata nell'abstract troncato.",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "2071960",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/2071960/"
+              },
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti."
+            },
+            {
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Non esiste una stima di incidenza con denominatore del danno epatico clinico (ALT >3x o >5x ULN, criteri di Hy, RUCAM) per albendazolo/mebendazolo in studi controllati o coorti.» Esito: parziale. [Comparison of efficacy of powder and tablet of mebendazole in the treatment of strongyloidiasis] (DOI 10.11150/kansenshogakuzasshi1970.65.681) (1991): Lesione epatica all'11,1% (5/45) nel gruppo polvere e al 13,3% (6/45) nel gruppo compresse, 10 giorni dopo il trattamento iniziale. Denominatore presente; definizione non riportata nell'abstract troncato.",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "1919097",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/1919097/"
+              },
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti."
+            },
+            {
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Non esiste una stima di incidenza con denominatore del danno epatico clinico (ALT >3x o >5x ULN, criteri di Hy, RUCAM) per albendazolo/mebendazolo in studi controllati o coorti.» Esito: parziale. A randomised controlled clinical trial on the safety of co-administration of albendazole, ivermectin and praziquantel in infected schoolchildren in Uganda (DOI 10.1016/j.trstmh.2010.11.012) (2011): RCT controllato (235 bambini). Dichiara che la funzionalità epatica e stata valutata in tutti i bambini del braccio combinato, ma l'abstract non riporta alcun dato di transaminasi. Non fornisce quindi il denominatore epatico richiesto.",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "21353271",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/21353271/"
+              },
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti."
+            },
+            {
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Non esiste una stima di incidenza con denominatore del danno epatico clinico (ALT >3x o >5x ULN, criteri di Hy, RUCAM) per albendazolo/mebendazolo in studi controllati o coorti.» Esito: parziale. Serious adverse events reported with benzimidazole derivatives: a disproportionality analysis from the WHO pharmacovigilance database (DOI 10.1371/journal.pntd.0012634) (2024): VigiBase 2000-2023, analisi di sproporzionalita (ROR). Segnale per eventi epatici gravi ROR 3,10 (2,59-3,71) e epatite ROR 2,88, prevalentemente con albendazolo. Non e uno studio di incidenza: non esiste denominatore di esposizione.",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "39504320",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/39504320/"
+              },
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti."
+            },
+            {
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Non esiste una stima di incidenza con denominatore del danno epatico clinico (ALT >3x o >5x ULN, criteri di Hy, RUCAM) per albendazolo/mebendazolo in studi controllati o coorti.» Esito: parziale. High mebendazole doses in pulmonary and hepatic hydatid disease (1991): 39 bambini con 71 cisti, mebendazole 100-200 mg/kg/die per 12 settimane. Riportato assenza di effetti collaterali gravi. Nessun dato epatico quantitativo nell'abstract.",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "2031617",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/2031617/"
+              },
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti."
+            },
+            {
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Non esistono linee guida o consensi di esperti che indichino un protocollo di monitoraggio epatico (frequenza degli esami, soglie di sospensione) per albendazolo o mebendazole nell'uso prolungato.» Esito: parziale. Liver Test Monitoring: Real-World Compliance for Drugs with Monitoring Requirements at 2-Week Intervals or More Frequently (DOI 10.1007/s40290-019-00294-z) (2019): versione corretta dopo la rilettura: l'albendazolo figura fra i farmaci per i quali è raccomandato un controllo della funzione epatica a intervalli di due settimane o più frequenti; nell'analisi di rimborsi assicurativi statunitensi 2015-2018 l'adesione a tale monitoraggio è risultata superiore al 60%. L'abstract non indica per quali durate di trattamento valga la raccomandazione né da quale documento derivi: non va letto come «ogni due settimane nei cicli prolungati secondo l'etichetta».",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "31933226",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/31933226/"
+              },
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti."
+            },
+            {
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Non esistono linee guida o consensi di esperti che indichino un protocollo di monitoraggio epatico (frequenza degli esami, soglie di sospensione) per albendazolo o mebendazole nell'uso prolungato.» Esito: parziale. Expert consensus for the diagnosis and treatment of cystic and alveolar echinococcosis in humans (DOI 10.1016/j.actatropica.2009.11.001) (2010): Consenso di esperti WHO-IWGE (Acta Trop 2010;114:1-16). Abstract: classificazione per imaging, opzioni terapeutiche, follow-up, ma nessuna frequenza di esami epatici ne soglia di sospensione nell'abstract. Testo completo non riletto: monitoraggio epatico del consenso non verificato.",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "19931502",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/19931502/"
+              },
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti."
+            },
+            {
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Non esistono linee guida o consensi di esperti che indichino un protocollo di monitoraggio epatico (frequenza degli esami, soglie di sospensione) per albendazolo o mebendazole nell'uso prolungato.» Esito: parziale. Guidelines for treatment of cystic and alveolar echinococcosis in humans. WHO Informal Working Group on Echinococcosis (1996): Linee guida WHO-IWGE (Bull WHO 1996;74:231-42). Descrive schemi terapeutici e durata della chemioterapia con benzimidazoli (AE: almeno 2 anni dopo resezione radicale, cronica se non operabile). Non riporta nell'abstract un protocollo di esami epatici con frequenza o soglie.",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "8789923",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/8789923/"
+              },
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti."
+            },
+            {
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Non esistono linee guida o consensi di esperti che indichino un protocollo di monitoraggio epatico (frequenza degli esami, soglie di sospensione) per albendazolo o mebendazole nell'uso prolungato.» Esito: parziale. Albendazole and Praziquantel: Review and Safety Monitoring in Korea (DOI 10.3947/ic.2018.50.1.1) (2018): Revisione: eventi avversi gravi con dosi alte e trattamenti prolungati per echinococcosi o neurocisticercosi, soprattutto con funzionalità epatica compromessa. Raccomanda cautela in questi pazienti, senza indicare frequenza ne soglie.",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "29637747",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/29637747/"
+              },
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti."
+            },
+            {
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Non esiste un monitoraggio terapeutico del farmaco validato per albendazolo (solfossido).» Esito: parziale. Clinical pharmacokinetics of albendazole in patients with brain cysticercosis (1992): 8 pazienti: picchi plasmatici di ABZSO 0,45-2,96 microg/mL, con grande variabilita allo steady state.",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "1740534",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/1740534/"
+              },
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti."
+            },
+            {
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Non esiste un monitoraggio terapeutico del farmaco validato per albendazolo (solfossido).» Esito: parziale. Time dependent pharmacokinetics of albendazole in human (DOI 10.1002/bdd.355) (2003): 12 volontari sani, 800 mg/die per 15 giorni: AUC e AUMC di ABZSO ridotte in dosaggio multiplo, con clearance aumentata (induzione enzimatica). Rilevante per interpretare un singolo prelievo.",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "12784319",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/12784319/"
+              },
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti."
+            },
+            {
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Nessuno studio su ANIMALI ha testato rimedi contro il danno epatico di albendazole, mebendazole o fenbendazole oltre a quelli già noti (PMID 29196023 Zataria multiflora, 30316073 IMMODIN).» Esito: ribaltata. The Investigation of the Effect and Mechanism of Sophora moorcroftiana Alkaloids in Combination with Albendazole on Echinococcosis in an Experimental Model (2018): Ratti con echinococcosi sperimentale. Trattati con ABZ da sola, alcaloidi da soli, o combinazione. La combinazione inibisce l'infezione e 'alleviated liver injury'; ABZ da sola causa 'serious liver problem'. Nell'abstract non ci sono valori numerici di ALT/AST (esito riportato in forma qualitativa).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "29785189",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/29785189/"
+              },
+              "prova": "Esito del controllo indipendente: RIBALTATA. Ricerche rifatte con termini diversi; record riletti."
+            },
+            {
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Nessuno studio su ANIMALI ha testato rimedi contro il danno epatico di albendazole, mebendazole o fenbendazole oltre a quelli già noti (PMID 29196023 Zataria multiflora, 30316073 IMMODIN).» Esito: ribaltata. Green Synthesized Zinc Oxide Nanoparticles as a Promising Adjuvant to Albendazole in the Management of Hydatid Cyst Disease: Molecular and Biochemical Insights (2026): Topi infettati con E. granulosus; gruppi con ZNOP 5 o 10 mg/kg, ALZ 100 o 200 mg/kg, o combinazione. La combinazione ZNOP 5 o 10 mg/kg + ALZ 100 mg/kg 'moderated the level of liver enzymes, provided liver protection (p < 0.001)'. Nell'abstract non ci sono i valori di ALT/AST. Limite: il danno epatico non è isolato come effetto della sola ABZ (il modello include l'infezione), quindi il dato è di protezione epatica in presenza di ABZ, non di prova che ABZ causi il danno.",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "41824136",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/41824136/"
+              },
+              "prova": "Esito del controllo indipendente: RIBALTATA. Ricerche rifatte con termini diversi; record riletti."
+            },
+            {
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Nessuno studio su ANIMALI ha testato rimedi contro il danno epatico di albendazole, mebendazole o fenbendazole oltre a quelli già noti (PMID 29196023 Zataria multiflora, 30316073 IMMODIN).» Esito: ribaltata. Therapeutic effects of IL-33/ST-2 pathway inhibition combined with albendazole on hepatic fibrosis and immune regulation in alveolar echinococcosis (2026): versione corretta dopo la rilettura: in topi con echinococcosi alveolare, l'inibizione di IL-33/ST-2 associata ad albendazolo, rispetto al solo albendazolo, migliora la funzione epatica e riduce danno e fibrosi. Il danno misurato è quello della malattia, non una tossicità dell'albendazolo.",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "41933369",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/41933369/"
+              },
+              "prova": "Esito del controllo indipendente: RIBALTATA. Ricerche rifatte con termini diversi; record riletti."
+            },
+            {
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Non esiste uno studio che mostri che pause fra i cicli, riduzione di dose o cambio farmaco riducano le recidive di danno epatico, né sulla ripresa dopo normalizzazione (rechallenge).» Esito: parziale. Is a shortened postoperative albendazole duration after curative surgery for alveolar echinococcosis possible? Results from a prospective multicenter study (2025): Studio prospettico su 15 pazienti: ABZ sospesa in anticipo (mediana 14 mesi) in 10 pazienti guidati da PET-CT/RM; nessuna recidiva in follow-up medio di 47 mesi. L'endpoint è la recidiva parassitaria, non il danno epatico; non c'è gruppo di confronto.",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "41250088",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/41250088/"
+              },
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti."
+            },
+            {
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Non esiste uno studio che mostri che pause fra i cicli, riduzione di dose o cambio farmaco riducano le recidive di danno epatico, né sulla ripresa dopo normalizzazione (rechallenge).» Esito: parziale. Alveolar Echinococcosis: Parasite Viability and Innovative Markers for the Follow-up of Patients Treated With Albendazole (2012): versione corretta dopo la rilettura: studio EchinoVISTA nell'echinococcosi, completato (inizio 2012-06, completamento 2021-08, nessun risultato pubblicato nel registro). Esito primario: quota di pazienti non operati con marcatori di vitalità negativi dopo 4 anni di benzimidazolo; la recidiva dopo sospensione è un esito secondario. Nessun esito epatico.",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "NCT",
+                "id": "NCT02876146",
+                "verificata": true,
+                "url": "https://clinicaltrials.gov/study/NCT02876146"
+              },
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti."
+            },
+            {
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Non esiste uno studio che mostri che pause fra i cicli, riduzione di dose o cambio farmaco riducano le recidive di danno epatico, né sulla ripresa dopo normalizzazione (rechallenge).» Esito: parziale. Should possible recurrence of disease contraindicate liver transplantation in patients with end-stage alveolar echinococcosis? A 20-year follow-up study (2011): Coorte di 23 pazienti sottoposti a trapianto di fegato: 'withdrawal [of benzimidazoles] due to side effects' associata a prognosi peggiore. Osservazionale, non testa la riduzione delle recidive di danno epatico.",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "21455928",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/21455928/"
+              },
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti."
+            }
+          ]
+        }
+      ],
+      "tentativi": [
+        {
+          "cosa": "Schema a cicli di 28 giorni di albendazolo invece della somministrazione continua",
+          "esito": "inconcludente",
+          "ragione": "Un confronto non randomizzato fra gruppi diversi: transaminasi elevate nel 35,7% con il trattamento continuo contro il 25% con i cicli, ma con dosi, durata e interventi associati differenti; nessun criterio standard di danno clinico.",
+          "fonte": {
+            "tipo": "PMID",
+            "id": "18700464",
+            "verificata": true,
+            "url": "https://pubmed.ncbi.nlm.nih.gov/18700464/"
+          }
+        },
+        {
+          "cosa": "Riduzione della dose o sospensione di mebendazolo a dosi oncologiche dopo ALT/AST di grado 3",
+          "esito": "riuscito",
+          "ragione": "Nello studio di dose-escalation quattro pazienti a 200 mg/kg hanno avuto ALT o AST di grado 3 dopo un mese, reversibili con riduzione o sospensione. Numero piccolo, nessun gruppo di confronto.",
+          "fonte": {
+            "tipo": "PMID",
+            "id": "33506200",
+            "verificata": true,
+            "url": "https://pubmed.ncbi.nlm.nih.gov/33506200/"
+          }
+        },
+        {
+          "cosa": "Sospensione dell'albendazolo nell'insufficienza epatica acuta",
+          "esito": "fallito",
+          "ragione": "In un caso l'insufficienza epatica è comparsa dopo sei settimane e ha richiesto un trapianto di fegato nonostante la sospensione del farmaco.",
+          "fonte": {
+            "tipo": "PMID",
+            "id": "27228108",
+            "verificata": true,
+            "url": "https://pubmed.ncbi.nlm.nih.gov/27228108/"
+          }
+        },
+        {
+          "cosa": "Riesposizione ad albendazolo dopo normalizzazione degli esami",
+          "esito": "fallito",
+          "ragione": "Epatite ricorrente dopo una singola assunzione nel 2010 e nel 2014 (RUCAM 10): la riesposizione ha riprodotto il danno; normalizzazione in due mesi.",
+          "fonte": {
+            "tipo": "PMID",
+            "id": "29560698",
+            "verificata": true,
+            "url": "https://pubmed.ncbi.nlm.nih.gov/29560698/"
+          }
+        },
+        {
+          "cosa": "Passaggio da albendazolo a mebendazolo dopo epatite",
+          "esito": "inconcludente",
+          "ragione": "Dopo danno epatocellulare da albendazolo, confermato dalla riesposizione, il mebendazolo non ha dato reazioni in un paziente splenectomizzato (35498906); un altro caso con esito favorevole (39313604). Casi singoli, senza gruppo di confronto.",
+          "fonte": {
+            "tipo": "PMID",
+            "id": "35498906",
+            "verificata": true,
+            "url": "https://pubmed.ncbi.nlm.nih.gov/35498906/"
+          }
+        },
+        {
+          "cosa": "Passaggio da albendazolo a mebendazolo: il nuovo farmaco può danneggiare a sua volta il fegato",
+          "esito": "fallito",
+          "ragione": "Epatite grave dopo 18 giorni di mebendazolo a dosi standard in un paziente con sindrome di Gilbert, con normalizzazione in cinque settimane; gli autori ipotizzano una ridotta glucuronidazione.",
+          "fonte": {
+            "tipo": "PMID",
+            "id": "31423600",
+            "verificata": true,
+            "url": "https://pubmed.ncbi.nlm.nih.gov/31423600/"
+          }
+        },
+        {
+          "cosa": "Prednisolone nel danno epatico immunomediato da albendazolo in un bambino",
+          "esito": "inconcludente",
+          "ragione": "Caso pediatrico con transaminasi e colestasi molto elevate e IgG aumentate: normalizzazione con prednisolone; resta difficile distinguere il danno immunomediato dall'epatite autoimmune indotta dal farmaco. Caso singolo.",
+          "fonte": {
+            "tipo": "PMID",
+            "id": "36332223",
+            "verificata": true,
+            "url": "https://pubmed.ncbi.nlm.nih.gov/36332223/"
+          }
+        },
+        {
+          "cosa": "Monitoraggio della funzione epatica ogni due settimane",
+          "esito": "inconcludente",
+          "ragione": "È una raccomandazione con adesione misurata in rimborsi assicurativi; non è stato trovato nessuno studio che misuri se riduca gli eventi gravi.",
+          "fonte": {
+            "tipo": "PMID",
+            "id": "31933226",
+            "verificata": true,
+            "url": "https://pubmed.ncbi.nlm.nih.gov/31933226/"
+          }
+        },
+        {
+          "cosa": "Epatoprotettore vegetale (Zataria multiflora) con albendazolo nel topo",
+          "esito": "riuscito",
+          "ragione": "Enzimi epatici ridotti nei gruppi trattati, soprattutto con albendazolo 100 mg/kg (p<0,007); nessuna differenza nei marcatori di stress ossidativo; la combinazione con 200 mg/kg è risultata meno efficace. Modello animale con infezione.",
+          "fonte": {
+            "tipo": "PMID",
+            "id": "29196023",
+            "verificata": true,
+            "url": "https://pubmed.ncbi.nlm.nih.gov/29196023/"
+          }
+        },
+        {
+          "cosa": "Estratto immunomodulatore (IMMODIN) come adiuvante dell'albendazolo nel topo",
+          "esito": "riuscito",
+          "ragione": "L'adiuvante riduce fibrosi e perossidi lipidici nel fegato; il gruppo con solo albendazolo ha più idrossiprolina. Modello animale; non misura la tossicità in assenza di infezione.",
+          "fonte": {
+            "tipo": "PMID",
+            "id": "30316073",
+            "verificata": true,
+            "url": "https://pubmed.ncbi.nlm.nih.gov/30316073/"
+          }
+        },
+        {
+          "cosa": "Alcaloidi di Sophora con albendazolo nel ratto",
+          "esito": "riuscito",
+          "ragione": "Studio sugli animali; effetto su enzimi epatici e istologia secondo l'abstract: Ratti con echinococcosi sperimentale. Trattati con ABZ da sola, alcaloidi da soli, o combinazione. La combinazione inibisce l'infezione e 'alleviated liver injury'; ABZ da sola causa 'serious liver problem'. Nell'abstract non ci sono valori numerici di ALT/AST (esito riportato in forma qualitativa).",
+          "fonte": {
+            "tipo": "PMID",
+            "id": "29785189",
+            "verificata": true,
+            "url": "https://pubmed.ncbi.nlm.nih.gov/29785189/"
+          }
+        },
+        {
+          "cosa": "Nanoparticelle di ossido di zinco con albendazolo nel topo",
+          "esito": "inconcludente",
+          "ragione": "L'abstract dichiara una moderazione degli enzimi epatici e una protezione del fegato (p<0,001), senza riportare i valori di ALT e AST.",
+          "fonte": {
+            "tipo": "PMID",
+            "id": "41824136",
+            "verificata": true,
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41824136/"
+          }
+        },
+        {
+          "cosa": "Epatoprotettori contro il danno da albendazolo o mebendazolo nell'uomo",
+          "esito": "inconcludente",
+          "ragione": "Nessuno studio trovato sull'uomo per albendazolo o mebendazolo. La revisione sistematica sulle sostanze usate nel danno epatico da farmaci in generale (acetilcisteina, acido ursodesossicolico, silimarina, glicirrizina) riporta per UDCA, silimarina e glicirrizina successi «aneddotici» e per l'acetilcisteina un possibile beneficio nel danno non da paracetamolo: non riguarda i benzimidazoli e non si trasferisce.",
+          "fonte": {
+            "tipo": "PMID",
+            "id": "26633044",
+            "verificata": true,
+            "url": "https://pubmed.ncbi.nlm.nih.gov/26633044/"
+          }
+        }
+      ],
+      "buchi": [
+        {
+          "domanda": "Q1. Esiste uno studio con denominatore (coorte, registro, meta-analisi di trial) che stimi la frequenza del danno epatico CLINICAMENTE rilevante (non solo transaminasi) con albendazolo o mebendazole, per cicli brevi e per cicli lunghi (settimane-mesi)? Quali definizioni (ALT >3x o >5x ULN, criteri di Hy, RUCAM) e quali stime? [Riformulata: Domanda parzialmente mal posta: 'clinicamente rilevante' non è definito, 'cicli brevi/lunghi' non ha soglie, e le due molecole sono unite in un'unica domanda con dosi e indicazioni molto diverse (ABZ 15-25 mg/kg in echinococcosi; MBZ fino a 200 mg/kg in oncologia). Riformulazione: quale e l'incidenza per 100 persone-mese di danno epatico definito come Hy's law candidate (ALT o AST >3x ULN più bilirubina totale >2x ULN, senza altra causa, RUCAM >=6) e come ALT >5x ULN persistente >=2 settimane, separatamente per ABZ e per MBZ, e per regime continuo vs ciclico? Motivo: senza una definizione di evento non si può fare un denominatore; le transaminasi sono un evento diverso dal danno clinico.]",
+          "verdetto": "PARZIALMENTE FATTO",
+          "verifica": "Esiste solo un denominatore parziale. (a) PMID 18700464 (2008, confronto fra gruppi con trattamenti diversi, non descritto come randomizzato nell'abstract; 42 pazienti in regime continuo ad alte dosi 15-25 mg/kg per 4-6 mesi vs 24 controlli con 800 mg/die in cicli di 28 giorni più 14 di pausa): transaminasi elevate 35,7% vs 25% (p<0,05), nessuna definizione ULN, nessun criterio di Hy, nessun RUCAM; le dosi e la durata sono confuse tra i bracci. (b) PMID 42652117 (2026, coorte retrospettiva su echinococcosi cistica, 60 pazienti ABZ, 30 ABZ+PZQ): nessun danno epatico aggiuntivo dopo aggiustamento (OR 1,45; IC95% 0,49-4,37); solo 2 recidive; durata dell'osservazione diversa nei due bracci (10 e 24 mesi); SMD fortemente sbilanciate; non stima il danno clinico. (c) PMID 39504320 (2024, VigiBase, disproporzionalita): epatopatie gravi ROR aggiustato 3,10 (IC95% 2,59-3,71) per benzimidazoli rispetto agli altri antelmintici, segnale soprattutto ABZ; nessun denominatore, nessuna frequenza. (d) PMID 14749518 (2004, registro farmacovigilanza francese 1985-1999, 243 casi): nessun denominatore, sottosegnalazione dichiarata. (e) PMID 33506200 (2021, MBZ con temozolomide, dose-escalation fino a 200 mg/kg/die): ALT/AST grado 3 in 4 pazienti, tutti a 200 mg/kg (su 15 arruolati a quella dose; su 24 nel trial complessivo), reversibili con riduzione o sospensione. Correzione alla sintesi precedente: il denominatore corretto per il dato 4 su 24 e 4 su 15 a 200 mg/kg. (f) PMID 41458919 (2025, MBZ pediatrico monoterapia, 17 pazienti): sei eventi di grado 3, fra cui aumento di AST, GGT e bilirubina; nessun denominatore per evento epatico. Case report con RUCAM o rechallenge: PMID 29560698 (RUCAM 10, ABZ, ricorrenze 2010 e 2014), PMID 24892458 (ABZ, RUCAM 'probabile'), PMID 18955802 (ABZ, epatite acuta ricorrente), PMID 35498906 (ABZ, rechallenge positivo, poi MBZ senza eventi). Non trovati: coorti prospettiche o meta-analisi che stimino Hy's law o ALT >5x ULN per ABZ o MBZ con denominatore e per regime ciclico vs continuo. Registro ClinicalTrials.gov: nessun trial con endpoint epatico definito per ABZ o MBZ come prevenzione o confronto di regime. NCT06483880 (ABZ adiuvante vs controllo, AST/ALT secondari, polmone) e NCT07074444 (ABZ vs tribendimidina vs PZQ, clonorchiasi, 'anomalie epatiche' secondarie) non stimano il danno clinico.",
+          "disegno": "Coorte prospettiva multicentrica con due bracci, adulti con echinococcosi cistica o neurocisticercosi trattati con ABZ 15 mg/kg/die: (1) regime continuo (es. 6 mesi); (2) cicli di 28 giorni con 14 giorni di pausa, stessa dose giornaliera. Controllo di confondenti per dose cumulativa, eta, funzione epatica basale e co-somministrazione di cibo grasso (aumenta l'esposizione al solfossido di albendazolo da circa 2 a circa 8 volte secondo lo studio). Misure: ALT, AST, bilirubina, fosfatasi alcalina ogni 2 settimane nei primi 3 mesi, poi mensili. Endpoint primario: incidenza per 100 persone-mese di Hy's law candidate in ciascun braccio. Endpoint secondario: ALT >3x ULN persistente. Dimensione: per distinguere 2% da 1% per braccio con alfa bilaterale 0,05 e potenza 80% servono circa 2300 pazienti per braccio (stima normale approssimata su proporzioni; illustrativa, da ricalcolare con l'incidenza basale reale). Per MBZ lo stesso disegno con dosi oncologiche 25-200 mg/kg/die, con endpoint di segnale di Hy e mai confronto con ABZ senza aggiustamento per dose.",
+          "falsificazione": "Ipotesi: il regime ciclico riduce l'incidenza di danno epatico clinico rispetto al continuo (RR continuo/ciclico maggiore di 1). Sostenuta: RR puntuale >=2,0 con limite inferiore IC95% >1,0. Smentita: IC95% del RR contenuto in [0,8; 1,2] con almeno 50 eventi complessivi (ampiezza sufficiente per escludere un beneficio rilevante), oppure RR puntuale <1,0 con limite superiore IC95% <1,0 (il ciclico e peggiore). Inconcludente: tutti gli altri casi, incluso un IC95% molto ampio per pochi eventi. Regola: 'non significativo' non significa assenza di effetto; si decide sull'IC95%. Per 0 eventi su N in un braccio, il limite superiore Clopper-Pearson e circa 3/N (es. N=2300 -> <=0,13%).",
+          "fonti": [
+            {
+              "tipo": "PMID",
+              "id": "18700464",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/18700464/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "42652117",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/42652117/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "39504320",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/39504320/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "14749518",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/14749518/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "33506200",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/33506200/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "41458919",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/41458919/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "29560698",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/29560698/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "24892458",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/24892458/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "18955802",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/18955802/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "35498906",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/35498906/"
+            },
+            {
+              "tipo": "NCT",
+              "id": "NCT06483880",
+              "verificata": true,
+              "url": "https://clinicaltrials.gov/study/NCT06483880"
+            },
+            {
+              "tipo": "NCT",
+              "id": "NCT07074444",
+              "verificata": true,
+              "url": "https://clinicaltrials.gov/study/NCT07074444"
+            }
+          ]
+        },
+        {
+          "domanda": "Q2. Esiste un confronto diretto fra mebendazole e albendazole sull'epatotossicità (stesso studio, stessa popolazione, stessa durata)? [Riformulata: La domanda e ben posta nella forma (confronto diretto, stesso studio), ma va aggiunta una condizione: le dosi devono essere scelte per indicazione clinica ed espresse come esposizione plasmatica (AUC del farmaco e dei metaboliti), perché un confronto a dosi non equivalenti (es. MBZ 200 mg/kg vs ABZ 15 mg/kg) non isola la molecola. Endpoint: Hy's law candidate come in Q1.]",
+          "verdetto": "PARZIALMENTE FATTO",
+          "verifica": "Nell'uomo nessun confronto diretto. Nel ratto esiste un confronto diretto: PMID 15231063 (2004), albendazolo e mebendazolo a 40 mg/kg, endpoint di stress ossidativo epatico, con produzione forte di specie reattive dell'ossigeno e dell'azoto per l'albendazolo e un effetto basso e transitorio per il mebendazolo; non è un endpoint di danno epatico clinico né istologico definito nell'abstract. Per il resto: Nessuno studio con confronto diretto MBZ vs ABZ sull'epatotossicità nello stesso studio e nella stessa popolazione. Ricerche effettuate (almeno 6 combinazioni): 'albendazole AND mebendazole AND liver/hepatic' (176 risultati, letti i primi 20 titoli); 'mebendazole versus albendazole adverse events' (5, nessuno sull'epatotossicità comparativa); 'albendazole mebendazole comparison echinococcosis liver enzymes' (1, PMID 23692888: ABZ vs flubendazolo in pecore, non MBZ); 'benzimidazole hepatotoxicity mebendazole albendazole comparison' (1, stesso PMID); 'mebendazole albendazole randomized hydatid/echinococcosis/cysticercosis' (32.104 risultati, nessuno con endpoint epatico comparativo tra i titoli letti); 'mebendazole hepatotoxicity' (13, nessun confronto con ABZ). Registro ClinicalTrials.gov 'albendazole AND mebendazole' (20 record, sono quasi tutti trial di tricocefalosi o anchilostomiasi con MBZ o ABZ in bracci diversi, senza endpoint epatico comparativo) e 'mebendazole AND liver/hepatotoxicity' (NCT04443049 MBZ+lenvatinib in cirrosi, endpoint di sopravvivenza ed eventi avversi generici; NCT03628079 MBZ in GI cancer, endpoint AE generici e albumina; nessun confronto con ABZ). Parziali (non sono un confronto diretto): PMID 14749518 (registro francese 1985-1999, ABZ e MBZ nella stessa banca dati; eventi epatici gravi attribuiti soprattutto a ABZ in echinococcosi e cisticercosi, nessun denominatore, sottosegnalazione); PMID 39504320 (VigiBase 2024, segnale epatico grave per benzimidazoli ROR 3,10, 'soprattutto ABZ': il ROR separato per molecola non è riletto nell'abstract); PMID 38563751 (2024, tricocefalosi, ABZ alone vs ABZ+MBZ vs ABZ+pirantel, endpoint di sicurezza: il dato epatico non è riletto nell'abstract). Case report: PMID 35498906 (ABZ epatite dopo 8 settimane, poi MBZ senza reazioni, n=1, non randomizzato); PMID 39313604 (2025, ABZ epatite in echinococcosi alveolare, cambio a MBZ con esito favorevole, n=1). PMID 14523772 (meta-analisi PAIR più ABZ o MBZ): i due farmaci sono riuniti, non confrontati. Verdetto NON TROVATO per il disegno richiesto.",
+          "disegno": "Trial randomizzato in aperto o controllato con osservatore cieco in echinococcosi cistica (o neurocisticercosi), due bracci: ABZ 15 mg/kg/die in cicli 28+14 giorni vs MBZ con dose scelta per AUC equivalente all'esposizione ABZ (da stabilire con farmacocinetica nella fase 1), stessa durata 6 mesi, stessi controlli di laboratorio di Q1. Endpoint primario: rapporto di incidenza dell'Hy's law candidate MBZ/ABZ. Endpoint secondari: ALT >3x ULN, interruzione per eventi avversi, fallimento terapeutico. Dimensione: per rilevare un rapporto 0,5 con incidenza attesa dell'1% in ABZ, alfa bilaterale 0,05 e potenza 80%, servono circa 4700 pazienti per braccio (stima illustrativa); con incidenze più basse il numero cresce.",
+          "falsificazione": "Ipotesi: a dose equivalente per esposizione, MBZ ha incidenza di danno epatico clinico minore di ABZ (rapporto MBZ/ABZ minore di 1). Sostenuta: rapporto puntuale <=0,5 con limite superiore IC95% <1,0. Smentita: limite inferiore IC95% del rapporto >0,8 (MBZ non è meno epatotossico in modo rilevante), con almeno 50 eventi complessivi. Inconcludente: tutti gli altri casi. Per 0 eventi in un braccio su N, il limite superiore Clopper-Pearson e circa 3/N. Nota: un trial osservazionale o un registro di farmacovigilanza non può sostituire questo disegno, per via di confondimento per indicazione (MBZ spesso usato come sostituto dopo reazione ad ABZ, come in PMID 35498906 e 39313604).",
+          "fonti": [
+            {
+              "tipo": "PMID",
+              "id": "14749518",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/14749518/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "39504320",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/39504320/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "35498906",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/35498906/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "39313604",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/39313604/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "38563751",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/38563751/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "14523772",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/14523772/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "23692888",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/23692888/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "33506200",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/33506200/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "41458919",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/41458919/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "3692093",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/3692093/"
+            },
+            {
+              "tipo": "NCT",
+              "id": "NCT04443049",
+              "verificata": true,
+              "url": "https://clinicaltrials.gov/study/NCT04443049"
+            },
+            {
+              "tipo": "NCT",
+              "id": "NCT03628079",
+              "verificata": true,
+              "url": "https://clinicaltrials.gov/study/NCT03628079"
+            },
+            {
+              "tipo": "NCT",
+              "id": "NCT07074444",
+              "verificata": true,
+              "url": "https://clinicaltrials.gov/study/NCT07074444"
+            },
+            {
+              "tipo": "PMID",
+              "id": "15231063",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/15231063/"
+            }
+          ]
+        },
+        {
+          "domanda": "Q3. Il meccanismo del danno epatico (metaboliti reattivi/legame covalente, deplezione di glutatione, tossicità mitocondriale, via immunitaria/HLA, effetto sui microtubuli/colestasi) è stato testato con albendazolo o mebendazolo su epatociti umani primari o sistemi equivalenti (HepG2, HepaRG, organoidi), con concentrazioni confrontate con quelle plasmatiche umane? [Riformulata: Domanda composita (cinque meccanismi in un'unica domanda): non falsificabile come blocco, perché un risultato positivo su un meccanismo non dice nulla sugli altri. Riformulata come tre domande separate: (a) su epatociti umani primari, albendazolo/albendazolo solfossido vs. legame covalente e deplezione di GSH a concentrazioni rapportate alla Cmax umana; (b) stessa matrice, endpoint mitocondriale (potenziale di membrana, consumo di O2); (c) via immunitaria: attivazione di cellule presentanti l'antigene/HLA in sistema con epatociti umani o co-coltura, non già in monocitiche. La concentrazione di confronto va fissata da una fonte di farmacocinetica umana non ancora riletta in questo passo: il valore non è stato usato qui.]",
+          "verdetto": "PARZIALMENTE FATTO",
+          "verifica": "Esiste: (1) PMID 29978089 (Radko et al., J Vet Res 2017; 61(3):313-319): citotossicità di albendazolo in epatociti di ratto isolati, HepG2, FaO e Balb/c 3T3; EC50 a 72 h 6,4 ±0,1 µg/mL in HepG2 e non raggiunta a 100 µg/mL negli epatociti di ratto; il metabolismo porta a detossificazione, metaboliti solfossido e solfone meno citotossici. Non è umano e non è confrontato con la Cmax umana. (2) PMID 36047110 (Yoda et al., J Toxicol Sci 2022; 47(9):359-373): albendazolo inibisce CYP1A1 umano in vitro e attiva AhR; ruolo nell'epatotossicità proposto per un composto candidato, con albendazolo come comparatore; sistema enzimatico, non epatociti; nessuna concentrazione umana confrontata nell'abstract. (3) PMID 22785256 (Endo et al., Drug Metab Pharmacokinet 2012; 27(6):621-630): albendazolo, metabolicamente attivato da CYP3A4 (supersomi e microsomi epatici umani), aumenta l'espressione di CD86 in cellule THP-1 (il rilascio di IL-8 e TNF-alfa descritto nell'abstract è dovuto ad amiodarone, non ad albendazolo); sistema monocitico, non epatociti; concentrazioni non riportate nell'abstract. (4) PMID 12801464 (Baliharova et al., Res Vet Sci 2003; 75(1):61-69): induzione di CYP1A1/1A2 da albendazolo, fenbendazolo e mebendazolo (0,1-50 µM) in epatociti di ratto e HepG2; induzione, non tossicità. (5) PMID 2563953 (1989): citotossicità su HepG2, albendazolo più citotossico di solfossido e solfone, con blocco mitotico; la linea tumorale non sostituisce gli epatociti umani primari. (6) PMID 15231063 (2004): ratti, stress ossidativo epatico con albendazolo forte e mebendazolo debole. (7) PMID 38027017 (2023): un paziente con HLA-B*15:02 e HLA-B*13:01 e insufficienza epatica dopo albendazolo; gli autori scrivono «may have a pathogenic role». Non trovati: epatociti umani primari, HepaRG o organoidi trattati con albendazolo o mebendazolo, con misura di GSH, legame covalente o funzione mitocondriale. Ricerche PubMed eseguite: albendazole+hepatocytes; albendazole+HepG2; mebendazole+HepG2; albendazole+glutathione/mitochondrial/reactive metabolite; albendazole+human primary hepatocytes/microsomes; albendazole+HepaRG/organoid (ripetuta nel giro 3 con termini diversi, senza risultati su epatociti umani primari, HepaRG, organoidi o sferoidi). Una ricerca su mebendazole+liver+HepG2 non ha dato risultati.",
+          "disegno": "Epatociti umani primari (almeno 3 donatori indipendenti, 2 lotti per donatore), esposizione a 24 h e 72 h ad albendazolo, albendazolo solfossido e mebendazole a 0,1x, 1x, 3x e 10x della Cmax umana libera del principale metabolita (valore di riferimento provvisorio: il solfossido di albendazolo ha mostrato in 12139218 una Cmax di 0,24 mg/l contro 1,55 mg/l con pasto grasso, con albendazolo 10 mg/kg; il valore definitivo va fissato con la dose scelta). Controlli: veicolo, N-acetilcisteina come controllo di protezione da GSH, e un composto di riferimento epatotossico. Endpoint: GSH intracellulare (monoclorobimane), legame covalente con albendazolo marcato 14C, potenziale di membrana mitocondriale (TMRM), rilascio di LDH e ATP. Per l'asse immunitario: co-coltura di epatociti umani con cellule dendritiche o PBMC da donatori HLA tipizzati. Potenza: per rilevare una riduzione del GSH del 20% con DS 0,8, a alfa 0,05 e potenza 0,8, servono circa 26 pozzetti per gruppo, cioè 3 donatori con 9 replicati.",
+          "falsificazione": "Direzione del danno: ipotesi di tossicità. SMENTITA se, a concentrazioni fino a 3x la Cmax del metabolita, in tutti i donatori (N = 3 minimo, 9 pozzetti per gruppo) la riduzione di GSH è <10% e il legame covalente non supera il fondo, con limite superiore di confidenza al 95% della differenza media <20%. SOSTENUTA se a 1x-3x la Cmax si osserva riduzione di GSH o di potenziale mitocondriale ≥20% rispetto al veicolo in almeno 2 donatori su 3, con intervallo di confidenza che esclude 0 e che si riduce con N-acetilcisteina. INCONCLUDENTE in tutti gli altri casi. Nota: se su N esperimenti non si osserva alcun evento, il limite superiore di Clopper-Pearson per la frequenza è circa 3/N (regola del tre). Un risultato non significativo non va letto come assenza di effetto. Un risultato solo in HepG2 o solo a 10x Cmax è inconcludente per la domanda clinica.",
+          "fonti": [
+            {
+              "tipo": "PMID",
+              "id": "29978089",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/29978089/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "36047110",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/36047110/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "22785256",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/22785256/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "12801464",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/12801464/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "2563953",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/2563953/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "15231063",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/15231063/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "38027017",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/38027017/"
+            }
+          ]
+        },
+        {
+          "domanda": "Q4. L'aumento dell'esposizione al solfossido di albendazolo (cibo grasso, praziquantel, cimetidina) si traduce in più epatotossicità? Esiste una soglia di concentrazione o un monitoraggio terapeutico del farmaco validato che riduca gli eventi? [Riformulata: Domanda composta da due quesiti distinti: (a) l'esposizione più alta (cibo grasso, interazioni) aumenta l'epatotossicità? (b) esiste una soglia o un TDM validato che riduca gli eventi? Il quesito (b) presuppone che il TDM sia utile, ma la premessa non è verificata. Quesito (b) va separato come obiettivo di validazione: prima si dimostra la relazione concentrazione-danno, poi si valuta se il TDM la sfrutta. Non si può verificare la soglia con i dati letti.]",
+          "verdetto": "PARZIALMENTE FATTO",
+          "verifica": "Esiste: (1) PMID 33935787 (Ochoa et al., Front Pharmacol 2021; 12:664465): studio crossover randomizzato di bioequivalenza, 12 volontari sani, 400 mg di albendazolo a colazione ricca o povera di grassi; la colazione grassa raddoppia AUC e Cmax sia di albendazolo sia di albendazolo solfossido; variabilità intraindividuale ~60%; non è uno studio di tossicità. Altri studi riletti riportano aumenti maggiori del solfossido con il pasto grasso: AUC 4,5 volte (3396623, 6 pazienti), Cmax 6,5 volte (12139218), AUC 8 volte (7979646); l'ampiezza dipende dallo studio e dal pasto. Praziquantel aumenta l'esposizione del solfossido (21395645: +264% e +358% per i due enantiomeri) e il desametasone ne riduce l'eliminazione (9029747). (2) PMID 9646011 (Sotelo & Jung, Clin Pharmacokinet 1998; 34(6):503-515), revisione: il cibo grasso migliora l'assorbimento; desametasone e praziquantel aumentano l'esposizione al solfossido (secondo l'abstract la cimetidina aumenta il praziquantel, non il solfossido); l'ostruzione extraepatica prolunga l'eliminazione; nessuna relazione con l'epatotossicità né con soglie. Non trovati: studi che correlino concentrazione di albendazolo solfossido con transaminasi o danno epatico nell'uomo; studi di TDM validati per benzimidazoli. Ricerca PubMed eseguita su albendazole+TDM (249 risultati, solo la prima pagina non letta, quindi non verificato) e albendazole+hepatotoxicity+monitoring (9 risultati, nessuno che misuri concentrazioni; non letti in dettaglio). Registro ClinicalTrials.gov, query albendazole+liver: nessun trial di monitoraggio TDM o di esito epatico; trovati trial di altra natura non riletti nel record completo.",
+          "disegno": "Studio di coorte prospettico in pazienti con trattamento prolungato con albendazolo (≥6 mesi, es. echinococcosi alveolare), con livelli di albendazolo solfossido al trough a 4 settimane e poi ogni 3 mesi, prelievo di ALT/AST/bilirubina ogni 4 settimane, registrazione dei pasti e dei farmaci co-somministrati. Esposizione: tertili di concentrazione di solfossido. Esito primario: ALT >3 volte il limite superiore della norma. Dimensione: per rilevare un rischio relativo di 2 con incidenza di base del 10% a potenza 0,8 e alfa 0,05 servono circa 200 pazienti per braccio (calcolo approssimato per due proporzioni, 10% contro 20%); con incidenza più bassa servono più pazienti. Nota: studi di farmacocinetica in volontari sani non sono sufficienti per la domanda di sicurezza.",
+          "falsificazione": "Direzione del beneficio: il TDM è utile se riduce gli eventi. Ipotesi di relazione: più esposizione, più danno. SMENTITA se il rischio relativo di ALT >3×LSN nel tertile alto rispetto al basso è ≤1,2 con limite superiore di confidenza al 95% <1,5. SOSTENUTA se il limite inferiore di confidenza al 95% del rischio relativo è >1,5 e il gradiente è monotono sui tertili. INCONCLUDENTE in tutti gli altri casi. Per la soglia: si definisce una soglia solo se il gradiente è sostenuto e la soglia è trovata in una coorte separata di validazione. Se in un gruppo di N pazienti non si osserva alcun evento, il limite superiore di Clopper-Pearson è circa 3/N. Un risultato non significativo non è assenza di effetto. Per il TDM: utile solo se, nel gruppo con TDM guidato, gli eventi diminuiscono rispetto alla terapia standard con differenza che esclude 0 nell'intervallo di confidenza al 95%; altrimenti inconcludente.",
+          "fonti": [
+            {
+              "tipo": "PMID",
+              "id": "33935787",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/33935787/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "9646011",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/9646011/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "3396623",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/3396623/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "12139218",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/12139218/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "7979646",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/7979646/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "21395645",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/21395645/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "9029747",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/9029747/"
+            }
+          ]
+        },
+        {
+          "domanda": "Q5. Il monitoraggio degli esami epatici, le pause fra i cicli (es. 28 giorni di albendazolo e 14 di pausa), la riduzione di dose o il cambio di farmaco riducono gli eventi epatici gravi nell'uso prolungato? Esiste uno studio che confronti strategie, o solo raccomandazioni di linee guida? Vale anche per la ripresa dopo la normalizzazione (rechallenge)? [Riformulata: La domanda è mal posta in tre punti. (a) 'Eventi epatici gravi' non è definito e, a frequenza bassa, non è misurabile con piccoli campioni: si usa come endpoint primario ALT >=3 volte il limite superiore (ULN), e come endpoint secondario il criterio di Hy (ALT >=3 ULN con bilirubina >=2 ULN) come evento raro. (b) Le strategie (monitoraggio, pause, riduzione di dose, cambio farmaco) sono quattro confronti diversi e vanno separati; qui si mantiene il confronto cicli 28/14 contro somministrazione continua con monitoraggio, che è il solo disegno con un dato osservato. (c) Il rechallenge dopo normalizzazione è una sotto-domanda a parte: non è randomizzabile in modo etico con un esito epatico grave, quindi va trattato come coorte osservazionale. Riformulazione: negli adulti con echinococcosi cistica o alveolare in trattamento con albendazolo per almeno 3 mesi, la schedula a cicli 28/14 con controlli di ALT ogni 2 settimane nei primi 3 mesi riduce la quota di pazienti con ALT >=3 ULN rispetto alla somministrazione continua con gli stessi controlli?]",
+          "verdetto": "PARZIALMENTE FATTO",
+          "verifica": "Esiste un solo confronto non randomizzato con esito epatico: PMID 18700464 (2008, Vojnosanit Pregl, n=42 in braccio continuo ad alte dosi 15-25 mg/kg/die per 4-6 mesi, contro n=24 di controllo trattati a cicli di 28 giorni con pausa di 2 settimane a 800 mg/die; transaminasi elevate nel 35,7% contro 25%, p<0,05 secondo gli autori). Confondenti evidenti: dosi, popolazione e chirurgia diverse nel controllo; non è randomizzato. Serie osservazionali: PMID 32277859 (2020, 4 pazienti dopo trapianto di fegato per AE, la sospensione si associa a epatotossicità e a nuove lesioni in altri organi, la somministrazione continua contiene la progressione; non è un confronto formale). PMID 30721596 (2017, bambini con CE, 18 pazienti: l'epatotossicità è la complicanza più frequente; cicli di almeno 3 cure descritti come efficaci; sola lettura dell'abstract). PMID 31511139 (2019, 4 pazienti: in 3 l'ABZ ha causato aumenti di transaminasi >10 volte e il farmaco è stato sospeso; la scelta della resezione è motivata anche dall'epatotossicità attesa). Rechallenge: PubMed con 3 combinazioni di termini (rechallenge/re-treatment/readministration/resumed con liver/hepatotoxicity) non dà studi di rechallenge controllati; i casi riletti con ripresa e danno epatico sono PMID 29560698 (2017, tossicità epatica acuta ricorrente) e, solo dal titolo e dall'abstract iniziale, PMID 35498906 (2022, riletto in questa sessione: danno epatocellulare dopo 8 settimane di albendazolo, confermato dalla riesposizione; mebendazolo senza reazioni dopo splenectomia). Registro: NCT02876146 (EchinoVISTA, AE, 2012, COMPLETATO, outcome primario la negatività dei marcatori di vitalità dopo 4 anni di benzimidazolo; disegna la decisione di sospendere il trattamento, non un endpoint epatico); NCT06483880 (ABZ contro placebo dopo resezione polmonare, endpoint recidiva, non epatico); nessun record del registro con monitoraggio, pause o cambio di farmaco come intervento confrontato con esito epatico (interrogazione singola sui termini albendazole/mebendazole con liver, hepatotoxicity, hepatoprotect, silymarin, monitoring). Raccomandazioni: PMID 31933226 (2019) riporta che l'albendazolo è fra i farmaci con monitoraggio epatico raccomandato ogni due settimane o più spesso (non è un confronto di strategie); il consenso WHO-IWGE 2010 (19931502) non dà frequenza né soglie nell'abstract; le etichette ufficiali e LiverTox non erano raggiungibili e non sono state verificate. Manca: nessuna randomizzazione di strategie di monitoraggio o di schedula; nessun dato di rechallenge controllato.",
+          "disegno": "Studio randomizzato, aperto, a due bracci in pazienti adulti con CE o AE che assumono ABZ da almeno 3 mesi: (A) cicli 28 giorni di ABZ a 15 mg/kg/die con pausa di 14 giorni, con ALT, AST, bilirubina ogni 2 settimane per i primi 3 mesi e poi ogni mese; (B) somministrazione continua alla stessa dose con gli stessi controlli. Endpoint primario: quota di pazienti con ALT >=3 ULN in qualsiasi controllo entro 12 mesi. Endpoint secondari: criterio di Hy, sospensioni per tossicità, parassita attivo (marcatori di vitalità e imaging). Calcolo n (assunzioni dichiarate, da 25% a 10% di pazienti con ALT >=3 ULN, alfa 0,05 bilaterale, potenza 80%, con formula per proporzioni): circa 100 per braccio, circa 200 in totale, da aumentare del 15% per perdite al follow-up. Per l'endpoint Hy con 0 eventi su 100 per braccio, il limite superiore di Clopper-Pearson è 3,6% (regola del tre 3/N = 3%): l'endpoint raro non è dimostrabile con questo n e va solo descritto.",
+          "falsificazione": "Direzione del beneficio: il braccio a cicli riduce ALT >=3 ULN. Differenza assoluta = quota (B) meno quota (A). Sostenuta: IC95% inferiore della differenza >0 e differenza stimata >=10 punti percentuali. Smentita: IC95% superiore della differenza <3 punti (si esclude un beneficio >=3 punti). Inconcludente: qualunque altro esito, incluso un IC che contiene sia beneficio clinico sia assenza di effetto. Il risultato 'non significativo' non autorizza a concludere assenza di effetto: si decide solo con l'IC. Endpoint Hy: se il numero di eventi è 0 nel braccio A su N, il limite superiore di Clopper-Pearson è circa 3,69/N; un limite superiore >=3% in entrambi i bracci rende l'endpoint non informativo. Rechallenge: la domanda resta non verificabile con RCT; un'ipotesi osservazionale va smentita se la quota di epatotossicità dopo ripresa dopo normalizzazione è inferiore a quella del primo ciclo con un IC95% che esclude una differenza di 10 punti.",
+          "fonti": [
+            {
+              "tipo": "PMID",
+              "id": "18700464",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/18700464/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "32277859",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/32277859/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "30721596",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/30721596/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "31511139",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/31511139/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "29560698",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/29560698/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "35498906",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/35498906/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "36332223",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/36332223/"
+            },
+            {
+              "tipo": "NCT",
+              "id": "NCT02876146",
+              "verificata": true,
+              "url": "https://clinicaltrials.gov/study/NCT02876146"
+            },
+            {
+              "tipo": "NCT",
+              "id": "NCT06483880",
+              "verificata": true,
+              "url": "https://clinicaltrials.gov/study/NCT06483880"
+            },
+            {
+              "tipo": "PMID",
+              "id": "31933226",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/31933226/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "19931502",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/19931502/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "39313604",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/39313604/"
+            }
+          ]
+        },
+        {
+          "domanda": "Q6. Gli epatoprotettori (silimarina, N-acetilcisteina, acido ursodesossicolico, vitamina E, glutatione, altri) sono stati testati contro la tossicità epatica di albendazole o mebendazole (animali e uomo)? Con quali risultati? [Riformulata: La domanda raggruppa molti agenti con meccanismi diversi e non distingue l'effetto epatoprotettivo dall'efficacia antiparassitaria. Si riformula per agente e per specie, con un criterio aggiuntivo: l'agente non deve ridurre l'attività contro il parassita (la silibinina aumenta l'efficacia di ABZ in un modello di trichinellosi, PMID 40332448, quindi l'interazione va misurata, non presunta). Va anche dichiarato che il meccanismo dell'epatotossicità nell'uomo non è dimostrato (PMID 29978089, 36047110: dati in vitro), quindi un effetto negli animali non prova un beneficio nell'uomo.]",
+          "verdetto": "PARZIALMENTE FATTO",
+          "verifica": "Animali: PMID 29196023 (2018, topi BALB/c, n=50, 5 gruppi; acqua aromatica di Zataria multiflora 40 ml/l per 90 giorni con ABZ 100 mg/kg/die: enzimi epatici significativamente ridotti rispetto al controllo, p<0,007, la combinazione con ABZ 200 mg/kg è risultata meno efficace; nessuna differenza per i marcatori di stress ossidativo). Testato come epatoprotettore con ABZ, ma non fra gli agenti elencati. PMID 30316073 (2018, topi, adiuvante IMMODIN con ABZ: il titolo cita l'effetto epatoprotettivo; riletti solo titolo e abstract iniziale). Silimarina: PMID 39975605 (2025, silimarina in trichinellosi sperimentale, outcome di efficacia antiparassitaria, nessun endpoint epatico nell'abstract) e PMID 40332448 (2025, silibinina + ABZ, efficacia e via PD-1; nessun endpoint epatico nell'abstract). Non pertinenti: PMID 16151741 (silimarina in cani con giardiasi, ABZ come comparatore), PMID 38505087 (mebendazole nel carcinoma polmonare). Uomo: nessun trial trovato. PubMed con 4 query su albendazole/mebendazole con silymarin, N-acetylcysteine, ursodeoxycholic, vitamin E, glutathione, hepatoprotective: nessun trial clinico di epatoprotettore contro la tossicità da benzimidazoli; la query ampia 'benzimidazole AND hepatoprotect' ha dato 608 risultati non filtrati, non riletti per intero. Registro CT.gov: interrogazione singola (albendazole o mebendazole con liver, hepatotoxicity, hepatoprotect, silymarin, monitoring, 50 record), nessun record di epatoprotettore con ABZ/MBZ; il riscontro è parziale perché è una sola interrogazione. Mancano: trial umano randomizzato; studi animali con NAC, silimarina o acido ursodesossicolico contro la tossicità da ABZ con istologia epatica e dose-risposta; verifica che l'agente non riduca la mortalità del parassita. Fonte non reperita: nessuna verifica di basi dati non biomediche. AGGIORNAMENTO del giro 3: altri studi sugli animali con albendazolo e protezione epatica: alcaloidi di Sophora nei ratti (29785189), nanoparticelle di ossido di zinco nei topi (41824136, enzimi epatici «moderati» senza valori nell'abstract). Il record 41933369 riguarda il danno epatico della malattia (echinococcosi alveolare), non la tossicità del farmaco, e non va usato come prova di epatoprotezione. Per il fenbendazolo, un altro studio sul topo propone un epatoprotettore (40799435), ma è un'altra molecola.",
+          "disegno": "Passo 1 (animali, con un gruppo di controllo senza infezione per separare l'effetto del farmaco da quello della malattia, topi BALB/c, n=10-12 per gruppo): ABZ 100 mg/kg/die per 60 giorni con vettore, ABZ con silimarina (dose dichiarata per via orale), ABZ con NAC, ABZ con acido ursodesossicolico, e controlli senza ABZ. Endpoint primario: ALT sierica a 60 giorni. Endpoint secondari: istologia epatica, carica parassitaria (peso e vitalità delle cisti) per verificare che l'agente non peggiori l'efficacia. Passo 2 (uomo, solo se il passo 1 supera la soglia): RCT a due bracci, ABZ con agente o con placebo, endpoint ALT >=3 ULN; con 25% di base e riduzione attesa a 10%, circa 100 per braccio. Il dato di base 25% deriva dal braccio di controllo del PMID 18700464, quindi è un'assunzione di pianificazione non un dato sicuro.",
+          "falsificazione": "Direzione del beneficio: l'agente riduce l'ALT rispetto ad ABZ da solo. Animali. Sostenuta: riduzione dell'ALT a 60 giorni >=30% rispetto al solo ABZ, con IC95% che esclude 1 (rapporto di medie), e carica parassitaria non superiore al solo ABZ (IC95% superiore del rapporto <1,2). Smentita: IC95% superiore della riduzione <10% (esclude un effetto >=10%). Inconcludente: qualunque esito intermedio. Uomo: Sostenuta se la differenza di quote ALT >=3 ULN (ABZ solo meno ABZ con agente) ha IC95% inferiore >0 e stima >=10 punti. Smentita se IC95% superiore <3 punti. Inconcludente altrimenti. Un risultato 'non significativo' non prova assenza di effetto. Se un agente riduce l'ALT ma aumenta la carica parassitaria, il criterio è smentito per quell'agente, anche con ALT migliore. Eventi rari (Hy): se 0 su N per braccio, limite superiore Clopper-Pearson circa 3,69/N, da riportare accanto alla regola del tre.",
+          "fonti": [
+            {
+              "tipo": "PMID",
+              "id": "29196023",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/29196023/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "30316073",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/30316073/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "18700464",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/18700464/"
+            },
+            {
+              "tipo": "NCT",
+              "id": "NCT02876146",
+              "verificata": true,
+              "url": "https://clinicaltrials.gov/study/NCT02876146"
+            },
+            {
+              "tipo": "PMID",
+              "id": "29785189",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/29785189/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "41824136",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/41824136/"
+            }
+          ]
+        }
+      ],
+      "note": "Metodo. Cinque agenti hanno raccolto le fonti (frequenza e gravità; meccanismi; esposizione e interazioni; come contrastare; uso prolungato e storia); un secondo giro ha riletto ogni PMID e ogni record del registro confrontando titolo e abstract (101 identificativi) con numerose correzioni; sei domande residue sono state verificate una per una; un terzo giro ha provato a smentire le affermazioni negative e ne ha ribaltate diverse (stress ossidativo nel ratto, confronto diretto fra i due farmaci nel ratto, effetto del cibo, rimedi negli animali); 49 record nuovi sono stati riletti in un giro supplementare. Alcuni casi clinici (35498906, 29560698, 39313604, 31423600) sono stati riletti direttamente. Limiti. Sono stati riletti titoli e abstract, non i testi integrali. Una fonte è marcata «verificata» solo se riletta. Le etichette ufficiali (FDA, OMS), LiverTox e PubChem non erano raggiungibili e non sono state consultate. Non è stato trovato alcuno studio sull'uomo con endpoint epatico definito per albendazolo o mebendazolo come intervento di prevenzione. Questa scheda è una rassegna della letteratura, non una consulenza medica: non indica dosi, durate o controlli personali."
+    },
+    {
       "id": "benzimidazoli-abendazolo-tubulina",
       "argomento": "Abendazolo e mebendazolo: davvero lo stesso meccanismo sulla tubulina dei parassiti?",
       "categoria": "Farmacologia",
