@@ -1232,7 +1232,7 @@
       "id": "40074446",
       "verificata": true
      },
-     "prova": "Il negativo come formulato ('nessuno studio misura nello stesso saggio l'affinità... su tubulina umana o di uncinaria/Trichuris') è contraddetto solo in parte. Per uncinaria e Trichuris esistono docking in silico nello stesso protocollo per ABZ/MBZ (PMID 40074446; PMID 43038298, dove pero' il metabolita è albendazole oxide e non l'ABZ parentale). Per la tubulina umana esiste docking in silico s"
+     "prova": "Il negativo come formulato ('nessuno studio misura nello stesso saggio l'affinità... su tubulina umana o di uncinaria/Trichuris') è contraddetto solo in parte. Per uncinaria e Trichuris esistono docking in silico nello stesso protocollo per ABZ/MBZ (PMID 40074446; PMID 43038298, dove però il metabolita è albendazole oxide e non l'ABZ parentale). Per la tubulina umana esiste docking in silico s"
     },
     {
      "testo": "Controllo del giro 3 (N8, esito PARZIALE). Treatment of breast and colon cancer cell lines with anti-helmintic benzimidazoles mebendazole or albendazole results in selective apoptotic cell death (2021): Stesso studio su linee cellulari umane (MDA-MB-231, MCF-7, HT-29) con MBZ e ABZ entrambi a IC50 <1 uM a 48 h. 'Tubulin polymerisation was disrupted' con entrambi. Effetto cellulare qualitativo, nessuna misura di affinità di legame..",
@@ -1242,7 +1242,7 @@
       "id": "34148157",
       "verificata": true
      },
-     "prova": "Il negativo come formulato ('nessuno studio misura nello stesso saggio l'affinità... su tubulina umana o di uncinaria/Trichuris') è contraddetto solo in parte. Per uncinaria e Trichuris esistono docking in silico nello stesso protocollo per ABZ/MBZ (PMID 40074446; PMID 43038298, dove pero' il metabolita è albendazole oxide e non l'ABZ parentale). Per la tubulina umana esiste docking in silico s"
+     "prova": "Il negativo come formulato ('nessuno studio misura nello stesso saggio l'affinità... su tubulina umana o di uncinaria/Trichuris') è contraddetto solo in parte. Per uncinaria e Trichuris esistono docking in silico nello stesso protocollo per ABZ/MBZ (PMID 40074446; PMID 43038298, dove però il metabolita è albendazole oxide e non l'ABZ parentale). Per la tubulina umana esiste docking in silico s"
     },
     {
      "testo": "Controllo del giro 3 (N8, esito PARZIALE). Secretory cholinesterase of Ancylostoma ceylanicum: effect of tubulin binding agents and benzimidazole anthelmintics (1992): Uncinaria (A. ceylanicum): MBZ e ABZ riducono la secrezione di colinesterasi. Non misura affinità di legame alla tubulina; esito funzionale indiretto..",
@@ -1252,7 +1252,7 @@
       "id": "1738300",
       "verificata": true
      },
-     "prova": "Il negativo come formulato ('nessuno studio misura nello stesso saggio l'affinità... su tubulina umana o di uncinaria/Trichuris') è contraddetto solo in parte. Per uncinaria e Trichuris esistono docking in silico nello stesso protocollo per ABZ/MBZ (PMID 40074446; PMID 43038298, dove pero' il metabolita è albendazole oxide e non l'ABZ parentale). Per la tubulina umana esiste docking in silico s"
+     "prova": "Il negativo come formulato ('nessuno studio misura nello stesso saggio l'affinità... su tubulina umana o di uncinaria/Trichuris') è contraddetto solo in parte. Per uncinaria e Trichuris esistono docking in silico nello stesso protocollo per ABZ/MBZ (PMID 40074446; PMID 43038298, dove però il metabolita è albendazole oxide e non l'ABZ parentale). Per la tubulina umana esiste docking in silico s"
     },
     {
      "testo": "Controllo del giro 3 (N9, esito CONFERMATA). Exposure of Heligmosomoides polygyrus and Trichuris muris to albendazole, albendazole sulfoxide, mebendazole and oxantel pamoate in vitro and in vivo to elucidate the pathway of drug entry into these gastrointestinal nematodes (2017): Studio su topo con T. muris e H. polygyrus. Dosaggi di ABZ, ABZ-sulfoxide, MBZ e oxantel nel tratto GI, plasma e vermi. Conclusione testuale: 'No relationship between concentrations measured in helminths and concentrations in plasma, intestinal content and mucosa of mice, or drug efficacy was noted for any of the drugs studied.' Lo studio non attribuisce la differenza MBZ-ABZ alla PK. Il dato va contro l'ipotesi PK per l'efficacia, ma solo su topo e su T. muris..",
