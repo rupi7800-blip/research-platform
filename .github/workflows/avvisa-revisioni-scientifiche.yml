@@ -22,3 +22,4 @@ jobs:
             -d "{\"event_type\":\"piattaforma-aggiornata\",\"client_payload\":{\"piattaforma\":\"research-platform\",\"commit\":\"${GITHUB_SHA}\"}}")
           if [ "$codice" != "204" ]; then echo "::error::Avviso rifiutato da GitHub (codice $codice): $(head -c 200 risposta.txt)"; exit 1; fi
           echo "Avviso inviato (204)."
+# nuova prova 17:19
