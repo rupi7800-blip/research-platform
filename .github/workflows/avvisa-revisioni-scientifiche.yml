@@ -5,8 +5,8 @@ name: Avvisa Revisioni scientifiche
 # Questo flusso non modifica nulla in questa piattaforma.
 on:
   push:
-    branches: ["claude/happy-rubin-4nwkpo"]
-    paths: ["data/ricerche/**"]
+    branches: ["claude/happy-rubin-4nwkpo", "ccr-4e942d40-72kjb5"]
+    paths: ["data/ricerche/**", ".github/workflows/avvisa-revisioni-scientifiche.yml"]
   workflow_dispatch:
 jobs:
   avvisa:
