@@ -100,7 +100,7 @@
               "prova": "Editoriale senza dati; testo integrale non riletto. L'assenza di studi è «non trovato con queste ricerche», non prova di inesistenza."
             },
             {
-              "testo": "La scala delle forze. Verdetto: NESSUN COLLEGAMENTO QUANTITATIVO IN LETTERATURA. La forza di picco della manipolazione spinale è dell'ordine di decine o centinaia di newton (17-1213 N nelle revisioni: 37705030); un modello 3D di fascia indica che per ottenere l'1% di deformazione in fascia lata e plantare servono forze fuori dall'intervallo fisiologico (18723456); i microtubuli purificati si rompono dopo circa cinque milioni di cicli al 12,5% di compressione e dopo circa mille al 20% (39487268). Nessuno studio misura la deformazione che raggiunge una cellula o un microtubulo durante un gesto OMT. La soglia «circa 8% a 0,1-3 Hz», attribuita dal giro 1 ai fibroblasti, non compare in nessun abstract riletto (fonti con valori diversi: 10-30% aciclico in 16585384, 0-12% in 24047879) e non è usata.",
+              "testo": "La scala delle forze. Verdetto: NESSUN COLLEGAMENTO QUANTITATIVO IN LETTERATURA. La forza di picco della manipolazione spinale è dell'ordine di decine o centinaia di newton (17-1213 N nelle revisioni: 37705030); un modello 3D di fascia indica che per ottenere l'1% di deformazione in fascia lata e plantare servono forze fuori dall'intervallo fisiologico (18723456); per i microtubuli purificati la rottura è stimata, per estrapolazione, dopo circa cinque milioni di cicli al 12,5% di compressione e dopo circa mille al 20% (39487268). Nessuno studio misura la deformazione che raggiunge una cellula o un microtubulo durante un gesto OMT. La soglia «circa 8% a 0,1-3 Hz», attribuita dal giro 1 ai fibroblasti, non compare in nessun abstract riletto (fonti con valori diversi: 10-30% aciclico in 16585384, 0-12% in 24047879) e non è usata.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -111,7 +111,7 @@
               "prova": "Dati su manipolazione spinale con spinta (non OMT in senso stretto), modelli e microtubuli purificati stabilizzati con paclitaxel: ordini di grandezza, non una misura nel tessuto."
             },
             {
-              "testo": "Orch OR: stato dell'ipotesi. Verdetto: IPOTESI NON CONFERMATA E CONTESTATA. La revisione dei proponenti (24070914, Hameroff e Penrose 2014) risponde alle critiche; il calcolo di Tegmark indica tempi di decoerenza di circa 10^-13-10^-20 s contro scale neurali di 10^-3-10^-1 s (11088215); Hagan e colleghi ricalcolano 10^-5-10^-4 s (12188753); McKemmish e colleghi sostengono che la tubulina non ha le proprietà richieste (19792156). Sono calcoli, non misure. I dati sperimentali citati a favore (epotilone B che ritarda la perdita del riflesso di raddrizzamento di 69 secondi nei ratti, d di Cohen 1,9: 39147581; vite di fluorescenza e resa quantica del triptofano nella tubulina: 36968538, 38641327) provengono dal gruppo proponente e sono proxy, non misure di coerenza.",
+              "testo": "Orch OR: stato dell'ipotesi. Verdetto: IPOTESI NON CONFERMATA E CONTESTATA. La revisione dei proponenti (24070914, Hameroff e Penrose 2014) risponde alle critiche; il calcolo di Tegmark indica tempi di decoerenza di circa 10^-13-10^-20 s contro scale neurali di 10^-3-10^-1 s (11088215); Hagan e colleghi ricalcolano 10^-5-10^-4 s (12188753) e un modello teorico recente stima circa 10^-6 s (41281348); McKemmish e colleghi sostengono che la tubulina non ha le proprietà richieste (19792156). Sono calcoli, non misure. I dati sperimentali citati a favore (epotilone B che ritarda la perdita del riflesso di raddrizzamento di 69 secondi nei ratti, d di Cohen 1,9: 39147581; vite di fluorescenza e resa quantica del triptofano nella tubulina: 36968538, 38641327) provengono dal gruppo proponente e sono proxy, non misure di coerenza.",
               "livello": "ipotesi",
               "fonte": {
                 "tipo": "PMID",
@@ -155,7 +155,7 @@
               "prova": "RCT singolo, popolazione e tecnica specifiche; la metanalisi riguarda un'altra tecnica."
             },
             {
-              "testo": "Limite metodologico 2: l'affidabilità della palpazione. Verdetto: BASSA O VARIABILE. L'accordo tra osservatori nelle valutazioni osteopatiche è basso in diverse sedi (kappa 0,06-0,34 nel sacro: 30128497), mentre in un contesto calibrato con tre osteopati sul cranio i kappa vanno da 0,48 a 0,96 (33395535). Se la «lesione» da trattare non è identificata in modo ripetibile, un meccanismo cellulare specifico di quel gesto è difficile da testare.",
+              "testo": "Limite metodologico 2: l'affidabilità della palpazione. Verdetto: BASSA O VARIABILE. L'accordo tra osservatori è basso nelle valutazioni palpatorie del sacro fatte da tre studenti di osteopatia (kappa 0,06-0,34: 30128497), mentre in un contesto calibrato con tre osteopati sul cranio i kappa vanno da 0,48 a 0,96 (33395535). Se la «lesione» da trattare non è identificata in modo ripetibile, un meccanismo cellulare specifico di quel gesto è difficile da testare.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -166,7 +166,7 @@
               "prova": "Studi su sedi e osservatori diversi; il contesto calibrato è più favorevole di quello clinico, come dichiarano gli autori."
             },
             {
-              "testo": "Limite metodologico 3: mediatori alternativi. Verdetto: PLAUSIBILI E NON ESCLUSI. Per gli effetti dell'OMT sono documentati meccanismi neurofisiologici e di contesto: soglia di pressione locale e a distanza (38822395), aspettativa comunicata prima del gesto (NCT03855254), connettività dell'insula (NCT02464475), attività autonomica. Non esiste un'analisi di mediazione che colleghi un biomarcatore cellulare all'esito clinico dopo OMT (controllo del giro 3 confermato).",
+              "testo": "Limite metodologico 3: mediatori alternativi. Verdetto: PLAUSIBILI E NON ESCLUSI. Per gli effetti dell'OMT sono documentati meccanismi neurofisiologici e di contesto: soglia di pressione locale e a distanza dopo una singola manipolazione lombare, che è manipolazione spinale e non OMT in senso stretto (38822395), aspettativa comunicata prima del gesto (NCT03855254), connettività dell'insula (NCT02464475), attività autonomica. Non esiste un'analisi di mediazione che colleghi un biomarcatore cellulare all'esito clinico dopo OMT (controllo del giro 3 confermato).",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -182,7 +182,7 @@
           "titolo": "OMT e terapia manuale: che cosa è dimostrato sul piano cellulare",
           "voci": [
             {
-              "testo": "strain biofisico acilico su fibroblasti dermici (modello di OMT/injury); fibroblasti dermici umani normali in coltura: forma cellulare, proliferazione, NO, IL-1β, IL-6. Risultato (versione corretta dopo la rilettura): A 10% per 72 h: IL-6 raddoppia e NO triplica (P<.05). IL-1beta non rilevata (nessuna secrezione basale o indotta). IL-8 non misurata. Deformazioni <20%: rotondamento e troncamento degli pseudopodi; >20%: calo di vitalità e della risposta mitogenica. Lo stimolo e uno stiramento in vitro, non OMT; microtubuli non misurati. (2006).",
+              "testo": "strain biofisico aciclico su fibroblasti dermici (modello di OMT/injury); fibroblasti dermici umani normali in coltura: forma cellulare, proliferazione, NO, IL-1β, IL-6. Risultato (versione corretta dopo la rilettura): A 10% per 72 h: IL-6 raddoppia e NO triplica (P<.05). IL-1beta non rilevata (nessuna secrezione basale o indotta). IL-8 non misurata. Deformazioni <20%: rotondamento e troncamento degli pseudopodi; >20%: calo di vitalità e della risposta mitogenica. Lo stimolo è uno stiramento in vitro, non OMT; microtubuli non misurati. (2006).",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -204,7 +204,7 @@
               "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: campioni piccoli (n=2 per array); profili citochinici diversi per parametro; non misura meccanotrasduzione."
             },
             {
-              "testo": "MFR ottimizzato su tendini bioingegnerizzati in cui si crea una ferita; fibroblasti umani in tendini 3D: dimensione ferita, densità di collagene, deposito cellulare. Risultato (versione corretta dopo la rilettura): Stiramento di laboratorio aciclico al 103% per 5 min, modellato su myofascial release (non OMT), su tendini 3D umani bioingegnerizzati con ferita artificiale; riduzione della ferita e aumento di densità di collagene e di cellule; tutti i miglioramenti richiedono fibroblasti in proliferazione. (2019).",
+              "testo": "MFR ottimizzato su tendini bioingegnerizzati in cui si crea una ferita; fibroblasti umani in tendini 3D: dimensione ferita, densità di collagene, deposito cellulare. Risultato (versione corretta dopo la rilettura): Stiramento di laboratorio aciclico al 103% per 5 min, modellato su rilascio miofasciale (non OMT), su tendini 3D umani bioingegnerizzati con ferita artificiale; riduzione della ferita e aumento di densità di collagene e di cellule; tutti i miglioramenti richiedono fibroblasti in proliferazione. (2019).",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -245,7 +245,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/22678963/"
               },
-              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: IL-6 necessaria ma non sufficiente; l'effetto è sul miogenesi, non sulla meccanotrasduzione diretta."
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: IL-6 necessaria ma non sufficiente; l'effetto è sulla miogenesi, non sulla meccanotrasduzione diretta."
             },
             {
               "testo": "direzione dello stiramento: equibiassiale (EQUI) vs eteroi-biassiale (HETERO); fibroblasti umani: morfologia, proliferazione, 60 citochine, IL-6, MCP/CCL, CXCL. Risultato: EQUI: IL-6 -75% vs HETERO (ELISA); proliferazione -22%; fractalkina +121%; nessuna alterazione morfologica. Grandezze: deformazione 10% per 48 h, direzione variabile. (2007).",
@@ -333,7 +333,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/43033084/"
               },
-              "prova": "Direzione rispetto all'affermazione di partenza: contraddice. Limite: pilota, campione piccolo, tempo di campionamento breve (30 min); gli autori dicono che l'effetto può essere ritardato o più piccolo del rilevabile."
+              "prova": "Direzione rispetto all'affermazione di partenza: neutra (intervalli di confidenza che includono lo zero, non una prova di assenza di effetto). Limite: pilota, campione piccolo, tempo di campionamento breve (30 min); gli autori dicono che l'effetto può essere ritardato o più piccolo del rilevabile."
             },
             {
               "testo": "protocollo di pompa linfatica in residenti di case di cura; anziani con mobilità ridotta: conta di piastrine, linfociti e sottopopolazioni, eritrociti, emoglobina. Risultato: piastrine: OMT -15.400/µL vs light touch +4.700/µL (P=.004); altri esiti non significativi. Grandezze: 6 min di protocollo (forza non nell'abstract). (2013).",
@@ -358,8 +358,8 @@
               "prova": "Direzione rispetto all'affermazione di partenza: neutro. Limite: obiettivo principale fattibilità; potenza insufficiente per l'effetto clinico."
             },
             {
-              "testo": "OMT in trauma cranico lieve-moderato; pazienti con trauma cranico lieve-moderato: primari: Neurocom Balance Manager e HIT-6 a 12 settimane; secondari: biomarcatori anti-infiammatori dopo OMT o sham. Risultato: non nell'abstract: il registro non riporta risultati (hasResults=false); i biomarcatori sono outcome secondario. Grandezze: non nel registro. (2017).",
-              "livello": "sperimentale",
+              "testo": "OMT in trauma cranico lieve-moderato; pazienti con trauma cranico lieve-moderato: primari: Neurocom Balance Manager e HIT-6 a 12 settimane; secondari: biomarcatori anti-infiammatori dopo OMT o sham. Risultato: non nell'abstract: il registro non riporta risultati; i biomarcatori sono esito secondario. Grandezze: non nel registro. (2017).",
+              "livello": "documentato",
               "fonte": {
                 "tipo": "NCT",
                 "id": "NCT03163901",
@@ -429,7 +429,7 @@
               "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: GEF-H1 è associato ai microtubuli, ma l'abstract non misura la dinamica dei microtubuli."
             },
             {
-              "testo": "ultrasuoni a bassa frequenza e depolimerizzazione dei microtubuli, con Piezo1 e GEF-H1/RhoA; cellule tumorali rispetto a cellule normali; inibitori di mitosi e di fase del ciclo cellulare: mecanoptosi e disgregazione dei microtubuli. Risultato (versione corretta dopo la rilettura): Singh et al., 2021 (Bioeng Transl Med): in cellule tumorali in vitro, ultrasuoni a bassa frequenza disgregano i microtubuli (non nelle cellule normali) attraverso Piezo1, Ca2+ e calpaina; la contrattilità di miosina IIA è necessaria alla mecanoptosi; i farmaci depolimerizzanti dei microtubuli la potenziano. Nell'abstract non compaiono numeri (frequenza, intensità, forza in pN non riportate) né canali TRPC. (2021).",
+              "testo": "ultrasuoni a bassa frequenza e depolimerizzazione dei microtubuli, con Piezo1 e GEF-H1/RhoA; cellule tumorali rispetto a cellule normali; inibitori di mitosi e di fase del ciclo cellulare: meccanoptosi e disgregazione dei microtubuli. Risultato (versione corretta dopo la rilettura): Singh et al., 2021 (Bioeng Transl Med): in cellule tumorali in vitro, ultrasuoni a bassa frequenza disgregano i microtubuli (non nelle cellule normali) attraverso Piezo1, Ca2+ e calpaina; la contrattilità di miosina IIA è necessaria alla meccanoptosi; i farmaci depolimerizzanti dei microtubuli la potenziano. Nell'abstract non compaiono numeri (frequenza, intensità, forza in pN non riportate) né canali TRPC. (2021).",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -561,39 +561,6 @@
               "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: il modello IOMT è in vitro e non è dimostrato con un tocco clinico reale; non misura il citoscheletro."
             },
             {
-              "testo": "OMT standard vs OMT simulata in lombalgia non specifica subacuta o cronica; pazienti adulti con lombalgia non specifica; 394 randomizzati: limitazione delle attività (Quebec Back Pain Disability Index) a 3 mesi. Risultato: differenza media -3,4 (IC95% da -6,0 a -0,7; P=0,01) a favore dell'OMT; a 12 mesi -4,3 (IC95% da -7,6 a -1,0). Nessuna differenza significativa sul dolore. Gli autori giudicano la rilevanza clinica discutibile. Grandezze: non applicabile (intervento manuale clinico). (2021).",
-              "livello": "sperimentale",
-              "fonte": {
-                "tipo": "PMID",
-                "id": "33720272",
-                "verificata": true,
-                "url": "https://pubmed.ncbi.nlm.nih.gov/33720272/"
-              },
-              "prova": "Direzione rispetto all'affermazione di partenza: ridimensiona. Limite: effetto statisticamente significativo ma piccolo e di rilevanza clinica dubbia; nessuna misura biologica."
-            },
-            {
-              "testo": "OMT in emicrania cronica; 105 pazienti con emicrania cronica: HIT-6, giorni di emicrania, dolore, consumo di farmaci. Risultato: riduzione di HIT-6 di -8,74 vs terapia standard e -6,62 vs sham (p<0,001); RR consumo di farmaci 0,22 vs sham. Nessun dato sul meccanismo. Grandezze: non applicabile (intervento manuale clinico). (2015).",
-              "livello": "sperimentale",
-              "fonte": {
-                "tipo": "PMID",
-                "id": "25847552",
-                "verificata": true,
-                "url": "https://pubmed.ncbi.nlm.nih.gov/25847552/"
-              },
-              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: esito soggettivo con sham; il meccanismo non è misurato."
-            },
-            {
-              "testo": "OMT in cefalea cervicogenica; 413 pazienti, 30 osteopati: Neck Disability Index (NDI) e rotazione cervicale. Risultato: NDI migliorato di 5,9 punti nel gruppo OMT (11,8%) e di 2,5 punti nel placebo (5,1%); solo l'OMT raggiunge la MCID di 5,5 punti; d di Cohen 0,74 a breve termine e 0,87 al follow-up. Grandezze: non applicabile (intervento manuale clinico). (2026).",
-              "livello": "sperimentale",
-              "fonte": {
-                "tipo": "PMID",
-                "id": "42043436",
-                "verificata": true,
-                "url": "https://pubmed.ncbi.nlm.nih.gov/42043436/"
-              },
-              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: risultato recente, da leggere con cautela; nessun dato sul meccanismo."
-            },
-            {
               "testo": "cinque trattamenti osteopatici in dismenorrea primaria; 72 donne (35 per gruppo, 2 abbandoni): intensità e durata del dolore mestruale (NRS). Risultato (versione corretta dopo la rilettura): Plathner & Wolf, 2025 (J Bodyw Mov Ther): cinque trattamenti osteopatici su tre cicli mestruali riducono l'intensità del dolore mestruale rispetto alla lista d'attesa (differenza media NRS 1,7; IC 95% 0,9-2,6; p<0,005). Per i giorni di dolore l'abstract riporta differenza media 0,8 con IC 95% da -2 a 0,4 e p=0,04: IC e p sono incoerenti, quindi l'effetto sui giorni non va affermato. Gli autori chiedono studi con controllo sham. (2025).",
               "livello": "sperimentale",
               "fonte": {
@@ -603,17 +570,6 @@
                 "url": "https://pubmed.ncbi.nlm.nih.gov/40325740/"
               },
               "prova": "Direzione rispetto all'affermazione di partenza: neutro. Limite: senza cecità né sham; il controllo è una lista d'attesa."
-            },
-            {
-              "testo": "OMT con tecniche diaframmatiche vs stessa OMT con diaframma simulato in lombalgia cronica; 66 pazienti con lombalgia cronica non specifica (18-60 anni): dolore (SF-MPQ, VAS) e disabilità (RMQ, ODI). Risultato: differenze medie significative a favore del gruppo diaframma: SF-MPQ -6,2 (IC95% da -8,6 a -3,8); VAS -2,7; RMQ -3,8; ODI -10,6. Grandezze: non applicabile (intervento manuale clinico). (2018).",
-              "livello": "sperimentale",
-              "fonte": {
-                "tipo": "PMID",
-                "id": "29787734",
-                "verificata": true,
-                "url": "https://pubmed.ncbi.nlm.nih.gov/29787734/"
-              },
-              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: piccolo campione; nessun dato sul meccanismo."
             }
           ]
         },
@@ -632,7 +588,7 @@
               "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: Tessuto di topo, non umano; stiramento uniassiale di laboratorio, non gesto clinico; colchicina e citocalasina agiscono su due componenti (microtubuli e actina) senza distinzione di effetto nell'abstract."
             },
             {
-              "testo": "Stiramento uniassiale ciclico; fibre di stress (actina), microtubuli; Fibroblasti NIH 3T3 (linea murina): Rigidità effettiva, riorientamento cellulare, orientamento nucleare. Risultato: I microtubuli non contribuiscono a rigidità né a riorientamento cellulare, ma sono essenziali al riorientamento nucleare. Grandezze: Ampiezza e frequenza non nell'abstract. (2022).",
+              "testo": "Stiramento uniassiale ciclico; fibre di stress (actina), microtubuli; Fibroblasti NIH 3T3 (linea murina): Rigidità effettiva, riorientamento cellulare, orientamento nucleare. Risultato: I microtubuli non risultano contribuire a rigidità né a riorientamento cellulare (assenza di effetto osservata, non prova di non contributo), ma risultano essenziali al riorientamento nucleare. Grandezze: Ampiezza e frequenza non nell'abstract. (2022).",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -655,14 +611,14 @@
             },
             {
               "testo": "Stress meccanico ciclico biassiale su podociti; rete dei microtubuli e del filamento intermedio vimentina; Podociti murini in coltura: Morfologia dei podociti; rete dei microtubuli; actina. Risultato (versione corretta dopo la rilettura): Podociti murini in coltura, stress ciclico biassiale (0,5 Hz, 5% di deformazione lineare, fino a 3 giorni): riduzione del corpo cellulare, actina riorganizzata (fibre radiali e centro di actina), rete dei microtubuli senza cambiamenti rilevanti. L'abstract non manipola i microtubuli, quindi non dimostra che non siano richiesti per la risposta. (2001).",
-              "livello": "ipotesi",
+              "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
                 "id": "11181788",
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/11181788/"
               },
-              "prova": "Direzione rispetto all'affermazione di partenza: ridimensiona. Limite: Il segnale meccanico riorganizza l'actina, non i microtubuli; i podociti sono mecanosensibili ma è un tipo cellulare specifico."
+              "prova": "Direzione rispetto all'affermazione di partenza: ridimensiona. Limite: Il segnale meccanico riorganizza l'actina, non i microtubuli; i podociti sono meccanosensibili ma è un tipo cellulare specifico."
             },
             {
               "testo": "Carezza manuale dei muscoli vibrissali paralizzati dopo sezione del nervo facciale (confronto con stimolazione elettrica); Ratto; muscoli paralizzati: Recupero della motilità delle vibrisse (whisking) e poliinnervazione della placca neuromuscolare. Risultato: La carezza manuale produce recupero completo del whisking; la stimolazione elettrica non migliora la funzione e riduce le placche innervate a un quinto. Il recupero manuale dipende dall'integrità dell'innervazione sensitiva. Grandezze: Forza e deformazione non nell'abstract. (2011).",
@@ -695,7 +651,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/24725795/"
               },
-              "prova": "Direzione rispetto all'affermazione di partenza: neutro. Limite: Ipotesi senza dati; è l'unico hit OMT+microtubuli trovato, ma non è una prova."
+              "prova": "Direzione rispetto all'affermazione di partenza: neutro. Limite: Ipotesi senza dati; è l'unico risultato che lega OMT e microtubuli trovato, ma non è una prova."
             },
             {
               "testo": "Coerenza quantistica nei dimeri di tubulina e nei microtubuli; calcolo quantistico; Modello teorico di microtubuli: Tempo di decoerenza stimato. Risultato: Tempi di decoerenza dell'ordine di 10^-6 s, dichiarati nell'abstract come risultato del modello; le verifiche sperimentali sono proposte, non riportate. Grandezze: Tempo di decoerenza ~10^-6 s (dal modello); frequenze non nell'abstract. (2025).",
@@ -742,7 +698,7 @@
               "prova": "Direzione rispetto all'affermazione di partenza: neutro. Limite: Teoria pre-2000, non misurata nell'abstract."
             },
             {
-              "testo": "Coerenza spintronica nei microtubuli del segmento iniziale dell'assone; Neuroni (AIS), teorico: Coerenza spontanea e coscienza. Risultato: Afferma che la coerenza spontanea in una popolazione di microtubuli è condizione necessaria e sufficiente per un microconsapevolezza; nessuna misura nell'abstract. (2025).",
+              "testo": "Coerenza spintronica nei microtubuli del segmento iniziale dell'assone; Neuroni (AIS), teorico: Coerenza spontanea e coscienza. Risultato: Afferma che la coerenza spontanea in una popolazione di microtubuli è condizione necessaria e sufficiente per una microconsapevolezza; nessuna misura nell'abstract. (2025).",
               "livello": "ipotesi",
               "fonte": {
                 "tipo": "PMID",
@@ -775,7 +731,7 @@
               "prova": "Riletto solo il record PubMed (titolo e termini indicizzati), non il dato. Direzione rispetto all'affermazione di partenza: ridimensiona. Limite: Il contenuto non è verificato sull'abstract; direzione attribuita solo sul titolo."
             },
             {
-              "testo": "Fatica meccanica dei microtubuli stabilizzati con paclitaxel, sottoposti a flessione sinusoidale ripetuta; Microtubuli purificati (in vitro): Numero di cicli fino alla rottura. Risultato (versione corretta dopo la rilettura): Microtubuli purificati stabilizzati con paclitaxel, piegati in forma sinusoidale fino a 256 volte per microtubulo (il numero di microtubuli non è riportato nell'abstract). Compressione del 12,5% (pari a quella dei cardiomiociti in contrazione): rottura in media dopo 5 milioni di cicli. Compressione del 20%: circa 1000 cicli. Esponente di Basquin B = -0,054 (±0,009). (2024).",
+              "testo": "Fatica meccanica dei microtubuli stabilizzati con paclitaxel, sottoposti a flessione sinusoidale ripetuta; Microtubuli purificati (in vitro): Numero di cicli fino alla rottura. Risultato (versione corretta dopo la rilettura): Microtubuli purificati stabilizzati con paclitaxel, piegati in forma sinusoidale fino a 256 volte per microtubulo (il numero di microtubuli non è riportato nell'abstract). Compressione del 12,5% (pari a quella dei cardiomiociti in contrazione): rottura stimata in media dopo 5 milioni di cicli, ottenuta per estrapolazione con la legge di Basquin, non osservata direttamente. Compressione del 20%: circa 1000 cicli. Esponente di Basquin B = -0,054 (±0,009). (2024).",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -880,7 +836,7 @@
             },
             {
               "testo": "adeguatezza delle ipotesi quantistiche della coscienza, incluso Orch OR; teoria e dati su cervello e coscienza: le proposte quantistiche non spiegano le proprietà empiriche della coscienza; l'onere della prova spetta ai proponenti. Risultato: non nell'abstract (nessun dato numerico). Grandezze: non applicabile. (2012).",
-              "livello": "sperimentale",
+              "livello": "ipotesi",
               "fonte": {
                 "tipo": "PMID",
                 "id": "22925839",
@@ -924,7 +880,7 @@
             },
             {
               "testo": "evidenza sperimentale citata a favore di Orch OR (anestetici sui microtubuli, effetti quantistici nei MT); letteratura citata; nessun dato nuovo: sostiene che la prova sperimentale sia a favore di un substrato quantistico dei microtubuli. Risultato: non nell'abstract (nessun dato numerico). Grandezze: non applicabile. (2025).",
-              "livello": "sperimentale",
+              "livello": "ipotesi",
               "fonte": {
                 "tipo": "PMID",
                 "id": "40342554",
@@ -946,7 +902,7 @@
             },
             {
               "testo": "passaggio dall'evidenza di organizzazione quantistica nel cervello a uno stato mentale quantistico; teorie quantistiche della coscienza, inclusi i modelli dei microtubuli: evidenza di presenza quantistica non basta a stabilire lo status mentale quantistico (Ontological Promotion Gap). Risultato: non nell'abstract (nessun dato numerico). Grandezze: non applicabile. (2026).",
-              "livello": "sperimentale",
+              "livello": "ipotesi",
               "fonte": {
                 "tipo": "PMID",
                 "id": "43034008",
@@ -989,7 +945,7 @@
               "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: in vitro su strutture purificate; l'ipotesi di filtraggio cellulare non è dimostrata nella cellula."
             },
             {
-              "testo": "acetilazione della tubulina alfa in lys40 (dTAT) e meccanosensazione dei neuroni sensoriali; larve e adulti di Drosophila melanogaster: la perdita dell'acetilazione riduce la sensibilità meccanica e l'attivazione di NOMPC. Risultato (versione corretta dopo la rilettura): Drosophila melanogaster: dTAT, acetilasi dell'alfa-tubulina K40, e necessaria per la sensibilità meccanica dei neuroni sensoriali periferici (PNS larvale) e per l'attivazione di NOMPC. Deficit di risposta a tocco leggero e forte, gravita e vibrazione; nessun deficit per lo stimolo termico nocivo. Valori di forza e numero di animali non nell'abstract. Lo stadio (larvale o adulto) delle risposte comportamentali non è specificato. (2018).",
+              "testo": "acetilazione della tubulina alfa in lys40 (dTAT) e meccanosensazione dei neuroni sensoriali; larve e adulti di Drosophila melanogaster: la perdita dell'acetilazione riduce la sensibilità meccanica e l'attivazione di NOMPC. Risultato (versione corretta dopo la rilettura): Drosophila melanogaster: dTAT, acetilasi dell'alfa-tubulina K40, è necessaria per la sensibilità meccanica dei neuroni sensoriali periferici (PNS larvale) e per l'attivazione di NOMPC. Deficit di risposta a tocco leggero e forte, gravità e vibrazione; nessun deficit per lo stimolo termico nocivo. Valori di forza e numero di animali non nell'abstract. Lo stadio (larvale o adulto) delle risposte comportamentali non è specificato. (2018).",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1011,7 +967,7 @@
               "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: modello meccanico stimato; meccanismo classico."
             },
             {
-              "testo": "meccanotrasduzione dei neuroni magnocellulari con TRPV1 accoppiato ai microtubuli; neuroni magnocellulari dell'ipotalamo; topo e dati di laboratorio citati: il gating meccanico di TRPV1 dipende dall'accoppiamento diretto ai microtubuli. Risultato (versione corretta dopo la rilettura): Revisione (J Neuroendocrinol 2020) che riassume nuovi risultati: in neuroni magnocellulari vasopressinici la mecanotrasduzione per ipertonicità (contrazione cellulare osmotica) dipende da reti di actina e microtubuli, e il gating meccanico di TRPV1 richiede l'accoppiamento diretto ai microtubuli; nessuna OMT. (2020).",
+              "testo": "meccanotrasduzione dei neuroni magnocellulari con TRPV1 accoppiato ai microtubuli; neuroni magnocellulari dell'ipotalamo; topo e dati di laboratorio citati: il gating meccanico di TRPV1 dipende dall'accoppiamento diretto ai microtubuli. Risultato (versione corretta dopo la rilettura): Revisione (J Neuroendocrinol 2020) che riassume nuovi risultati: in neuroni magnocellulari vasopressinici la meccanotrasduzione per ipertonicità (contrazione cellulare osmotica) dipende da reti di actina e microtubuli, e il gating meccanico di TRPV1 richiede l'accoppiamento diretto ai microtubuli; nessuna OMT. (2020).",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1060,7 +1016,51 @@
           "titolo": "Prove cliniche, meccanismi alternativi e affidabilità",
           "voci": [
             {
-              "testo": "manipolazione e mobilizzazione cervicale versus placebo, sham o nessun trattamento; adulti con dolore cervicale acuto o cronico: dolore, funzione, successo percepito, eventi avversi. Risultato: versus placebo: dolore MD -15,14 (VAS 0-100; IC95% -19,88 / -10,40), bassa certezza; funzione MD -15,18 (NDI), bassa certezza; eventi avversi gravi non stimabili, rischio di bias alto o 'some concerns'. (2026).",
+              "testo": "OMT standard vs OMT simulata in lombalgia non specifica subacuta o cronica; pazienti adulti con lombalgia non specifica; 400 randomizzati, 394 analizzati: limitazione delle attività (Quebec Back Pain Disability Index) a 3 mesi. Risultato: differenza media -3,4 (IC95% da -6,0 a -0,7; P=0,01) a favore dell'OMT; a 12 mesi -4,3 (IC95% da -7,6 a -1,0). Nessuna differenza significativa sul dolore. Gli autori giudicano la rilevanza clinica discutibile. Grandezze: non applicabile (intervento manuale clinico). (2021).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "33720272",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/33720272/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: ridimensiona. Limite: effetto statisticamente significativo ma piccolo e di rilevanza clinica dubbia; nessuna misura biologica."
+            },
+            {
+              "testo": "OMT in emicrania cronica; 105 pazienti con emicrania cronica: HIT-6, giorni di emicrania, dolore, consumo di farmaci. Risultato: riduzione di HIT-6 di -8,74 vs terapia standard e -6,62 vs sham (p<0,001); RR consumo di farmaci 0,22 vs sham. Nessun dato sul meccanismo. Grandezze: non applicabile (intervento manuale clinico). (2015).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "25847552",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/25847552/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: esito soggettivo con sham; il meccanismo non è misurato."
+            },
+            {
+              "testo": "OMT in cefalea cervicogenica; 413 pazienti, 30 osteopati: Neck Disability Index (NDI) e rotazione cervicale. Risultato: NDI migliorato di 5,9 punti nel gruppo OMT (11,8%) e di 2,5 punti nel placebo (5,1%); solo l'OMT raggiunge la MCID di 5,5 punti; d di Cohen 0,74 a breve termine e 0,87 al follow-up. Grandezze: non applicabile (intervento manuale clinico). (2026).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "42043436",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/42043436/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: risultato recente, da leggere con cautela; nessun dato sul meccanismo."
+            },
+            {
+              "testo": "OMT con tecniche diaframmatiche vs stessa OMT con diaframma simulato in lombalgia cronica; 66 pazienti con lombalgia cronica non specifica (18-60 anni): dolore (SF-MPQ, VAS) e disabilità (RMQ, ODI). Risultato: differenze medie significative a favore del gruppo diaframma: SF-MPQ -6,2 (IC95% da -8,6 a -3,8); VAS -2,7; RMQ -3,8; ODI -10,6. Grandezze: non applicabile (intervento manuale clinico). (2018).",
+              "livello": "sperimentale",
+              "fonte": {
+                "tipo": "PMID",
+                "id": "29787734",
+                "verificata": true,
+                "url": "https://pubmed.ncbi.nlm.nih.gov/29787734/"
+              },
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: piccolo campione; nessun dato sul meccanismo."
+            },
+            {
+              "testo": "manipolazione e mobilizzazione cervicale versus placebo, sham o nessun trattamento; adulti con dolore cervicale acuto o cronico: dolore, funzione, successo percepito, eventi avversi. Risultato: versus placebo: dolore MD -15,14 (VAS 0-100; IC95% -19,88 / -10,40), bassa certezza; funzione MD -15,18 (NDI), bassa certezza; eventi avversi gravi non stimabili, rischio di distorsione alto o con dubbi. (2026).",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1090,10 +1090,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/39920074/"
               },
-              "prova": "Direzione rispetto all'affermazione di partenza: neutro. Limite: include terapie affini (myofascial release, thrust), non solo OMT; vago e autonomico non sono misurati direttamente."
+              "prova": "Direzione rispetto all'affermazione di partenza: neutro. Limite: include terapie affini (rilascio miofasciale, thrust), non solo OMT; vago e autonomico non sono misurati direttamente."
             },
             {
-              "testo": "OMT versus sham o nessun intervento in IBS; adulti con IBS: dolore addominale, stitichezza, altri sintomi. Risultato (versione corretta dopo la rilettura): 6 studi (5 RCT, 1 RCT in corso). Vs sham o nessun intervento: dolore addominale ES -1,14 (IC95% -1,66/-0,62; p<0,0001); stitichezza ES -0,66 (IC95% -1,12/-0,20; p=0,005). Non significativi: diarrea ES -1,20 (IC95% -2,84/0,43; p=0,15) e sintomi IBS (IBS-SS/Likert) ES -0,34 (IC95% -0,83/0,16; p=0,19). Qualita delle prove: bassa per dolore, stitichezza e sintomi generali; molto bassa per diarrea. OMT sicura nell'abstract. (2023).",
+              "testo": "OMT versus sham o nessun intervento in IBS; adulti con IBS: dolore addominale, stitichezza, altri sintomi. Risultato (versione corretta dopo la rilettura): 6 studi (5 RCT, 1 RCT in corso). Vs sham o nessun intervento: dolore addominale ES -1,14 (IC95% -1,66/-0,62; p<0,0001); stitichezza ES -0,66 (IC95% -1,12/-0,20; p=0,005). Non significativi: diarrea ES -1,20 (IC95% -2,84/0,43; p=0,15) e sintomi IBS (IBS-SS/Likert) ES -0,34 (IC95% -0,83/0,16; p=0,19). Qualità delle prove: bassa per dolore, stitichezza e sintomi generali; molto bassa per diarrea. OMT sicura nell'abstract. (2023).",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1159,7 +1159,7 @@
               "prova": "Direzione rispetto all'affermazione di partenza: neutro. Limite: con training e calibrazione preliminari, condizioni più favorevoli di quelle cliniche; in contrasto con il dato di Alvarez 2024 (PMID 39347206) sul cranio."
             },
             {
-              "testo": "singola seduta di manipolazione lombare versus manipolazione simulata; 80 adulti con LBP cronica aspecifica: soglia di pressione dolorosa locale e remota, stabilità posturale, dolore. Risultato (versione corretta dopo la rilettura): Soglia di pressione dolorosa superiore nel gruppo manipolazione in L5 destro (MD 0,55; IC95% 0,19-0,90), L5 sinistro (0,45; 0,13-0,76), L1 destro (0,41; 0,05-0,78), L1 sinistro (0,57; 0,15-0,99), e a distanza in DT sinistro (0,35; 0,04-0,65) e LE destro (0,34; 0,08-0,60). Nessun effetto sulla stabilita posturale. Sollievo di almeno 2 punti nel 90% vs 60% del gruppo sham. (2024).",
+              "testo": "singola seduta di manipolazione lombare versus manipolazione simulata; 80 adulti con LBP cronica aspecifica: soglia di pressione dolorosa locale e remota, stabilità posturale, dolore. Risultato (versione corretta dopo la rilettura): Soglia di pressione dolorosa superiore nel gruppo manipolazione in L5 destro (MD 0,55; IC95% 0,19-0,90), L5 sinistro (0,45; 0,13-0,76), L1 destro (0,41; 0,05-0,78), L1 sinistro (0,57; 0,15-0,99), e a distanza in DT sinistro (0,35; 0,04-0,65) e LE destro (0,34; 0,08-0,60). Nessun effetto sulla stabilità posturale. Sollievo di almeno 2 punti nel 90% vs 60% del gruppo sham. (2024).",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1167,10 +1167,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/38822395/"
               },
-              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: effetto neurofisiologico locale e a breve termine; non meccanismo cellulare; la credenza del partecipante non ha modificato l'esito."
+              "prova": "Direzione rispetto all'affermazione di partenza: supporta. Limite: effetto neurofisiologico locale e a breve termine; non meccanismo cellulare; l'analisi secondaria non ha mostrato che la credenza del partecipante modificasse l'esito, ma un risultato non significativo non prova che non c'entri."
             },
             {
-              "testo": "visceral manipulation osteopatica versus sham in stitichezza funzionale e LBP cronica; 76 volontari con stitichezza funzionale e lombalgia cronica: NRS, ODI, EMG, FABQ. Risultato: ODI: effetto di trattamento -6,59 (IC95% -12,01 / -1,17) a 6 settimane e -6,02 a 3 mesi nel gruppo OVM; il gruppo sham riduce il dolore a 3 mesi, quindi l'effetto aspecifico è presente. (2023).",
+              "testo": "manipolazione viscerale osteopatica versus sham in stitichezza funzionale e LBP cronica; 76 volontari con stitichezza funzionale e lombalgia cronica: NRS, ODI, EMG, FABQ. Risultato: ODI: effetto di trattamento -6,59 (IC95% -12,01 / -1,17) a 6 settimane e -6,02 a 3 mesi nel gruppo OVM; il gruppo sham riduce il dolore a 3 mesi, quindi l'effetto aspecifico è presente. (2023).",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1178,11 +1178,11 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/37301564/"
               },
-              "prova": "Direzione rispetto all'affermazione di partenza: ridimensiona. Limite: visceral manipulation, non OMT; riduzione del dolore presente anche nel gruppo sham."
+              "prova": "Direzione rispetto all'affermazione di partenza: ridimensiona. Limite: manipolazione viscerale, tecnica osteopatica diversa dall'OMT strutturale; riduzione del dolore presente anche nel gruppo sham."
             },
             {
               "testo": "OMT versus sham osteopatico sull'interocezione in LBP cronica, con risonanza funzionale; pazienti con LBP cronica: connettività funzionale (registro). Risultato: registro: stato COMPLETATO, inizio 2015-06, fine 2017-07; risultati non pubblicati nel registro (nessuna sezione risultati). Grandezze: non applicabile. (2015).",
-              "livello": "sperimentale",
+              "livello": "documentato",
               "fonte": {
                 "tipo": "NCT",
                 "id": "NCT02464475",
@@ -1192,8 +1192,8 @@
               "prova": "Direzione rispetto all'affermazione di partenza: neutro. Limite: solo record del registro; nessun risultato pubblicato letto; alternativa neurale, non cellulare."
             },
             {
-              "testo": "effetto delle aspettative comunicate sulla soglia di pressione dopo HVLA cervicotoracica; popolazione non letta nel registro: soglia di pressione dolorosa. Risultato (versione corretta dopo la rilettura): RCT crossover a tripla cecita (Swansea), 35 partecipanti ACTUAL, adulti volontari sani senza dolore preesistente (18 anni o più). Comunicazione positiva, neutra o negativa sull'efficacia di una manipolazione cervicotoracica HVLA. Outcome primario: soglia di pressione dolorosa con algometro. Periodo 2018-09 / 2018-12; stato COMPLETED; nessun risultato pubblicato nel registro. (2018).",
-              "livello": "sperimentale",
+              "testo": "effetto delle aspettative comunicate sulla soglia di pressione dopo HVLA cervicotoracica; popolazione non letta nel registro: soglia di pressione dolorosa. Risultato (versione corretta dopo la rilettura): RCT crossover a tripla cecità (Swansea), 35 partecipanti effettivi, adulti volontari sani senza dolore preesistente (18 anni o più). Comunicazione positiva, neutra o negativa sull'efficacia di una manipolazione cervicotoracica HVLA. Esito primario: soglia di pressione dolorosa con algometro. Periodo 2018-09 / 2018-12; stato concluso; nessun risultato pubblicato nel registro. (2018).",
+              "livello": "documentato",
               "fonte": {
                 "tipo": "NCT",
                 "id": "NCT03855254",
@@ -1204,7 +1204,7 @@
             },
             {
               "testo": "effetto dell'OMT sulla velocità e sul volume del liquido cerebrospinale; partecipanti del registro (condizione non letta): velocità e volume del CSF. Risultato: registro: non ancora reclutato, inizio previsto 2026-06, fine 2027-06; nessun risultato disponibile. Grandezze: non applicabile nel registro. (2026).",
-              "livello": "sperimentale",
+              "livello": "documentato",
               "fonte": {
                 "tipo": "NCT",
                 "id": "NCT07629765",
@@ -1215,7 +1215,7 @@
             },
             {
               "testo": "OMT versus tocco leggero come sham sulle aritmie; pazienti con aritmie (registro): eventi cardiaci. Risultato: registro: stato COMPLETATO, 2019-06 a 2022-04; risultati non pubblicati nel registro. Grandezze: non applicabile. (2019).",
-              "livello": "sperimentale",
+              "livello": "documentato",
               "fonte": {
                 "tipo": "NCT",
                 "id": "NCT04004741",
@@ -1242,7 +1242,7 @@
             },
             {
               "testo": "Affermazione negativa messa alla prova nel giro 3: «N3: Nessuna misura in vivo di forza o deformazione ai tessuti profondi durante un gesto OMT (elastografia, ecografia con speckle tracking, risonanza durante manipolazione, sensori di forza, finite element, fascia toracolombare + strain)» Esito: parziale. Quantitative ultrasound evaluation of the thoracolumbar fascia after manual and acupuncture therapies: an exploratory mechanistic randomized controlled trial with a sequential within-subject phase (2026): versione corretta dopo la rilettura: chiropratica (non OMT) e agopuntura, con massaggio solo dopo la lista d'attesa; 60 arruolati, studio terminato, esito primario la variazione percentuale della deformazione di taglio; i valori percentuali non sono verificabili dal registro.",
-              "livello": "sperimentale",
+              "livello": "documentato",
               "fonte": {
                 "tipo": "NCT",
                 "id": "NCT04843800",
@@ -1274,7 +1274,7 @@
               "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti."
             },
             {
-              "testo": "Affermazione negativa messa alla prova nel giro 3: «N3: Nessuna misura in vivo di forza o deformazione ai tessuti profondi durante un gesto OMT (elastografia, ecografia con speckle tracking, risonanza durante manipolazione, sensori di forza, finite element, fascia toracolombare + strain)» Esito: parziale. Three-dimensional vertebral motions produced by mechanical force spinal manipulation (2006); Increased multiaxial lumbar motion responses during multiple-impulse mechanical force manually assisted spinal manipulation (2006) (2006): Accelerometri su vertebre di pecora in vivo durante spinte strumentali. Misurano moto intersegmentale vertebrale (mm di spostamento), non deformazione dei tessuti molli. Animale e manipolazione spinale con spinta, non OMT.",
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «N3: Nessuna misura in vivo di forza o deformazione ai tessuti profondi durante un gesto OMT (elastografia, ecografia con speckle tracking, risonanza durante manipolazione, sensori di forza, finite element, fascia toracolombare + strain)» Esito: parziale. Three-dimensional vertebral motions produced by mechanical force spinal manipulation (2006): Accelerometri su vertebre di pecora in vivo durante spinte strumentali. Misurano moto intersegmentale vertebrale (mm di spostamento), non deformazione dei tessuti molli. Animale e manipolazione spinale con spinta, non OMT.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1282,11 +1282,11 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/16904488/"
               },
-              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti."
+              "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti. Un secondo lavoro dello stesso tipo, citato nel giro 3, non ha un identificativo rilevato: fonte non reperita."
             },
             {
-              "testo": "Affermazione negativa messa alla prova nel giro 3: «N9: Nessuna analisi di mediazione colleghi un biomarcatore cellulare all'esito clinico dopo OMT, e nessun trial OMT misura biomarcatori cellulari di meccanotrasduzione» Esito: ribaltata. The Effects of Osteopathic Manipulations on the Expression Patterns of Immune Cell Biomarkers (2017): Registro, letto via API v2. RCT: OMT vs controllo seduto in lombalgici. Outcome primario: variazione di 60 biomarcatori immunitari nelle PBMC, con microarray PSL, prima e dopo l'intervento. Biomarcatori cellulari misurati nel trial OMT. Non ha risultati pubblicati nel registro. Nessuna pubblicazione trovata.",
-              "livello": "sperimentale",
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «N9: Nessuna analisi di mediazione colleghi un biomarcatore cellulare all'esito clinico dopo OMT, e nessun trial OMT misura biomarcatori cellulari di meccanotrasduzione» Esito: ribaltata. The Effects of Osteopathic Manipulations on the Expression Patterns of Immune Cell Biomarkers (2017): Registro dei trial. RCT: OMT vs controllo seduto in lombalgici. Esito primario: variazione di 60 biomarcatori immunitari nelle PBMC, con microarray PSL, prima e dopo l'intervento. Biomarcatori cellulari misurati nel trial OMT. Non ha risultati pubblicati nel registro. Nessuna pubblicazione trovata.",
+              "livello": "documentato",
               "fonte": {
                 "tipo": "NCT",
                 "id": "NCT03250312",
@@ -1297,7 +1297,7 @@
             },
             {
               "testo": "Affermazione negativa messa alla prova nel giro 3: «N9: Nessuna analisi di mediazione colleghi un biomarcatore cellulare all'esito clinico dopo OMT, e nessun trial OMT misura biomarcatori cellulari di meccanotrasduzione» Esito: ribaltata. Inflammatory Response to OMT (2022): versione corretta dopo la rilettura: misure di concentrazione (pg/mL) di quattro citochine; studio completato, 18 partecipanti sani, non randomizzato, senza gruppo di controllo; il registro non dichiara il metodo di dosaggio.",
-              "livello": "sperimentale",
+              "livello": "documentato",
               "fonte": {
                 "tipo": "NCT",
                 "id": "NCT06820684",
@@ -1307,8 +1307,8 @@
               "prova": "Esito del controllo indipendente: RIBALTATA. Ricerche rifatte con termini diversi; record riletti."
             },
             {
-              "testo": "Affermazione negativa messa alla prova nel giro 3: «N9: Nessuna analisi di mediazione colleghi un biomarcatore cellulare all'esito clinico dopo OMT, e nessun trial OMT misura biomarcatori cellulari di meccanotrasduzione» Esito: ribaltata. Anti-inflammatory Actions of OMT: Role of the Cholinergic Anti-inflammatory Pathway and Translocation of Immune Cells (2020): Registro, letto via API v2. Crossover OMT/taVNS/sham. Outcome primario: citochine plasmatiche e attivazione delle cellule immunitarie nel sangue.",
-              "livello": "sperimentale",
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «N9: Nessuna analisi di mediazione colleghi un biomarcatore cellulare all'esito clinico dopo OMT, e nessun trial OMT misura biomarcatori cellulari di meccanotrasduzione» Esito: ribaltata. Anti-inflammatory Actions of OMT: Role of the Cholinergic Anti-inflammatory Pathway and Translocation of Immune Cells (2020): Registro dei trial. Crossover OMT/taVNS/sham. Esito primario: citochine plasmatiche e attivazione delle cellule immunitarie nel sangue.",
+              "livello": "documentato",
               "fonte": {
                 "tipo": "NCT",
                 "id": "NCT04177264",
@@ -1318,8 +1318,8 @@
               "prova": "Esito del controllo indipendente: RIBALTATA. Ricerche rifatte con termini diversi; record riletti."
             },
             {
-              "testo": "Affermazione negativa messa alla prova nel giro 3: «N9: Nessuna analisi di mediazione colleghi un biomarcatore cellulare all'esito clinico dopo OMT, e nessun trial OMT misura biomarcatori cellulari di meccanotrasduzione» Esito: ribaltata. A Molecular Approach to Examining the Immune Stimulatory Impact of Lymphatic Pump Technique in Healthy Patients; A Pilot Study (2025): Registro, letto via API v2. Studio completato (33 partecipanti): marcatori immunitari circolanti, conte di leucociti e citochine, prima e 30 min dopo OMT vs sham. Outcome primario: variazioni dei marcatori immunitari circolanti.",
-              "livello": "sperimentale",
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «N9: Nessuna analisi di mediazione colleghi un biomarcatore cellulare all'esito clinico dopo OMT, e nessun trial OMT misura biomarcatori cellulari di meccanotrasduzione» Esito: ribaltata. A Molecular Approach to Examining the Immune Stimulatory Impact of Lymphatic Pump Technique in Healthy Patients; A Pilot Study (2025): Registro dei trial. Studio completato (33 partecipanti): marcatori immunitari circolanti, conte di leucociti e citochine, prima e 30 min dopo OMT vs sham. Esito primario: variazioni dei marcatori immunitari circolanti.",
+              "livello": "documentato",
               "fonte": {
                 "tipo": "NCT",
                 "id": "NCT07622966",
@@ -1384,7 +1384,7 @@
               "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti."
             },
             {
-              "testo": "Affermazione negativa messa alla prova nel giro 3: «Nessuno studio ha misurato la dinamica dei microtubuli (crescita, catastrofi, comete EB1, tubulina acetilata o detirosinata) in cellule sotto stiramento, compressione o carico, e legato la tubulina modificata alla rigidità o alla meccanosensibilità.» Esito: parziale. Vasohibin inhibition improves myocardial relaxation in a rat model of heart failure with preserved ejection fraction (DOI 10.1126/scitranslmed.adm8842) (2024): Nei ratti ZSF1 obesi la detirosinazione dei tubulina è aumentata insieme alla disfunzione diastolica. L'inibitore di vasohibina riduce la rigidità dei cardiomiociti isolati e accelera il rilassamento; l'effetto si vede anche su cardiomiociti umani. Nessun valore numerico nell'abstract.",
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Nessuno studio ha misurato la dinamica dei microtubuli (crescita, catastrofi, comete EB1, tubulina acetilata o detirosinata) in cellule sotto stiramento, compressione o carico, e legato la tubulina modificata alla rigidità o alla meccanosensibilità.» Esito: parziale. Vasohibin inhibition improves myocardial relaxation in a rat model of heart failure with preserved ejection fraction (DOI 10.1126/scitranslmed.adm8842) (2024): Nei ratti ZSF1 obesi la detirosinazione della tubulina è aumentata insieme alla disfunzione diastolica. L'inibitore di vasohibina riduce la rigidità dei cardiomiociti isolati e accelera il rilassamento; l'effetto si vede anche su cardiomiociti umani. Nessun valore numerico nell'abstract.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1406,7 +1406,7 @@
               "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti."
             },
             {
-              "testo": "Affermazione negativa messa alla prova nel giro 3: «Nessuno studio ha misurato la dinamica dei microtubuli (crescita, catastrofi, comete EB1, tubulina acetilata o detirosinata) in cellule sotto stiramento, compressione o carico, e legato la tubulina modificata alla rigidità o alla meccanosensibilità.» Esito: parziale. Desmin intermediate filaments and tubulin detyrosination stabilize growing microtubules in the cardiomyocyte (DOI 10.1007/s00395-022-00962-3) (2022): Osservazione diretta delle estremità in crescita dei microtubuli in cardiomiociti adulti: la desmina stabilizza i microtubuli alla linea Z; la tirosinazione favorisce catastrofi frequenti e l'interazione con EB1 e CLIP170. Questo è uno studio di dinamica misurata, ma senza carico meccanico applicato nell'abstract. Lo cito come limite della negativa, non come controprova.",
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Nessuno studio ha misurato la dinamica dei microtubuli (crescita, catastrofi, comete EB1, tubulina acetilata o detirosinata) in cellule sotto stiramento, compressione o carico, e legato la tubulina modificata alla rigidità o alla meccanosensibilità.» Esito: parziale. Desmin intermediate filaments and tubulin detyrosination stabilize growing microtubules in the cardiomyocyte (DOI 10.1007/s00395-022-00962-3) (2022): Osservazione diretta delle estremità in crescita dei microtubuli in cardiomiociti adulti: la desmina stabilizza i microtubuli alla linea Z; la tirosinazione favorisce catastrofi frequenti e l'interazione con EB1 e CLIP170. Questo è uno studio di dinamica misurata, ma senza carico meccanico applicato nell'abstract. Vale come limite dell'affermazione negativa, non come controprova.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1571,7 +1571,7 @@
               "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti."
             },
             {
-              "testo": "Affermazione negativa messa alla prova nel giro 3: «Donadi 2021 (Nature Physics, test sotterraneo del collasso), Babcock 2024 (J Phys Chem B), Kalra 2023 (ACS Central Science), McKemmish 2009 (Phys Rev E) non recuperabili su PubMed con identificativo verificabile» Esito: parziale. Ultraviolet Superradiance from Mega-Networks of Tryptophan in Biological Architectures (2024): Babcock NS et al., J Phys Chem B 128(17):4035-4046. Analisi teorica di superradianza in reti di triptofano; predice stati superradianti in architetture a microtubuli (fino a >10^5 dipoli); l'aumento della resa quantica di fluorescenza è 'confirmed by our experiments' su strutture di tubulina. Identificazione confermata: corrisponde alla voce Babcock 2024 del brief.",
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Donadi 2021 (Nature Physics, test sotterraneo del collasso), Babcock 2024 (J Phys Chem B), Kalra 2023 (ACS Central Science), McKemmish 2009 (Phys Rev E) non recuperabili su PubMed con identificativo verificabile» Esito: parziale. Ultraviolet Superradiance from Mega-Networks of Tryptophan in Biological Architectures (2024): Babcock NS et al., J Phys Chem B 128(17):4035-4046. Analisi teorica di superradianza in reti di triptofano; predice stati superradianti in architetture a microtubuli (fino a >10^5 dipoli); l'aumento della resa quantica di fluorescenza è 'confirmed by our experiments' su strutture di tubulina. Identificazione confermata: è il lavoro di Babcock 2024.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1582,7 +1582,7 @@
               "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti."
             },
             {
-              "testo": "Affermazione negativa messa alla prova nel giro 3: «Donadi 2021 (Nature Physics, test sotterraneo del collasso), Babcock 2024 (J Phys Chem B), Kalra 2023 (ACS Central Science), McKemmish 2009 (Phys Rev E) non recuperabili su PubMed con identificativo verificabile» Esito: parziale. Electronic Energy Migration in Microtubules (2023): Kalra AP et al., ACS Cent Sci 9(3):352-361. Misure di fluorescenza del triptofano (lifetime) con quencher: l'energia elettronica diffonde fino a 6,6 nm nei microtubuli; la diffusione dipende dallo stato di polimerizzazione. Riporta che anestetici (etomidato e isoflurano) riducono la diffusione dell'eccitone. Identificazione confermata: corrisponde alla voce Kalra 2023 del brief. Coautori: Hameroff, Penrose, Tuszynski (non indipendente dal filone Orch OR).",
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Donadi 2021 (Nature Physics, test sotterraneo del collasso), Babcock 2024 (J Phys Chem B), Kalra 2023 (ACS Central Science), McKemmish 2009 (Phys Rev E) non recuperabili su PubMed con identificativo verificabile» Esito: parziale. Electronic Energy Migration in Microtubules (2023): Kalra AP et al., ACS Cent Sci 9(3):352-361. Misure di fluorescenza del triptofano (lifetime) con quencher: l'energia elettronica diffonde fino a 6,6 nm nei microtubuli; la diffusione dipende dallo stato di polimerizzazione. Riporta che anestetici (etomidato e isoflurano) riducono la diffusione dell'eccitone. Identificazione confermata: corrisponde alla voce Kalra 2023. Coautori: Hameroff, Penrose, Tuszynski (non indipendente dal filone Orch OR).",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1593,7 +1593,7 @@
               "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti."
             },
             {
-              "testo": "Affermazione negativa messa alla prova nel giro 3: «Donadi 2021 (Nature Physics, test sotterraneo del collasso), Babcock 2024 (J Phys Chem B), Kalra 2023 (ACS Central Science), McKemmish 2009 (Phys Rev E) non recuperabili su PubMed con identificativo verificabile» Esito: parziale. Penrose-Hameroff orchestrated objective-reduction proposal for human consciousness is not biologically feasible. (2009): McKemmish LK et al., Phys Rev E 80(2):021912. Argomenta che i tubulini non hanno le proprieta' richieste da Orch OR (commutazione coerente rapida tra stati conformazionali) e che nessuna riformulazione basata su paradigmi fisici noti rende possibile il calcolo quantistico nei microtubuli. Identificazione confermata: corrisponde alla voce McKemmish 2009 del brief.",
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Donadi 2021 (Nature Physics, test sotterraneo del collasso), Babcock 2024 (J Phys Chem B), Kalra 2023 (ACS Central Science), McKemmish 2009 (Phys Rev E) non recuperabili su PubMed con identificativo verificabile» Esito: parziale. Penrose-Hameroff orchestrated objective-reduction proposal for human consciousness is not biologically feasible. (2009): McKemmish LK et al., Phys Rev E 80(2):021912. Argomenta che i tubulini non hanno le proprietà richieste da Orch OR (commutazione coerente rapida tra stati conformazionali) e che nessuna riformulazione basata su paradigmi fisici noti rende possibile il calcolo quantistico nei microtubuli. Identificazione confermata: corrisponde alla voce McKemmish 2009.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1615,8 +1615,8 @@
               "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti."
             },
             {
-              "testo": "Affermazione negativa messa alla prova nel giro 3: «Donadi 2021 (Nature Physics, test sotterraneo del collasso), Babcock 2024 (J Phys Chem B), Kalra 2023 (ACS Central Science), McKemmish 2009 (Phys Rev E) non recuperabili su PubMed con identificativo verificabile» Esito: parziale. Collapse Dynamics Are Diffusive (2023): Donadi S, Ferialdi L, Bassi A, PRL 130:230202. Lavoro teorico: ogni dinamica di collasso spaziale che rispetta la no-signaling è diffusiva. Non è il lavoro Donadi 2021 del brief (quello non risulta in PubMed).",
-              "livello": "sperimentale",
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Donadi 2021 (Nature Physics, test sotterraneo del collasso), Babcock 2024 (J Phys Chem B), Kalra 2023 (ACS Central Science), McKemmish 2009 (Phys Rev E) non recuperabili su PubMed con identificativo verificabile» Esito: parziale. Collapse Dynamics Are Diffusive (2023): Donadi S, Ferialdi L, Bassi A, PRL 130:230202. Lavoro teorico: ogni dinamica di collasso spaziale che rispetta la no-signaling è diffusiva. Non è il lavoro Donadi 2021 (quello non risulta in PubMed).",
+              "livello": "ipotesi",
               "fonte": {
                 "tipo": "PMID",
                 "id": "37354406",
@@ -1725,7 +1725,7 @@
               "prova": "Esito del controllo indipendente: PARZIALE. Ricerche rifatte con termini diversi; record riletti."
             },
             {
-              "testo": "Affermazione negativa messa alla prova nel giro 3: «Nessun lavoro collega stimoli meccanici, ultrasuoni o vibrazioni sui microtubuli a effetti quantistici, coscienza o Orch OR (inclusi: transcranial ultrasound + microtubule + consciousness; ultrasound + microtubule + Hameroff; mechanical vibration + microtubule + quantum; terahertz + microtubule + experiment; microtubule + resonance + electromagnetic + experiment; manual therapy + quantum; osteopathy + consciousness)» Esito: ribaltata. Home-administered unfocused transcranial ultrasound in subjective cognitive decline and dementia: an open-label, uncontrolled feasibility pilot study. (2026): Wahbeh H et al. (Hameroff S, coautore), Front Aging Neurosci 18:1937897. Pilota aperto, non controllato (27 arruolati, 26 trattati): ultrasuoni transcranici a bassa intensità a domicilio; meccanismo ipotizzato: 'microtubule resonance and reassembly'. Miglioramento auto-riferito del tono dell'umore (CESD-5, p_FDR 0,016); test cognitivo oggettivo invariato. Ipotesi sui microtubuli, non dato.",
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Nessun lavoro collega stimoli meccanici, ultrasuoni o vibrazioni sui microtubuli a effetti quantistici, coscienza o Orch OR (inclusi: transcranial ultrasound + microtubule + consciousness; ultrasound + microtubule + Hameroff; mechanical vibration + microtubule + quantum; terahertz + microtubule + experiment; microtubule + resonance + electromagnetic + experiment; manual therapy + quantum; osteopathy + consciousness)» Esito: parzialmente ribaltata (collegamenti meccanici o elettromagnetici ai microtubuli, non quantistici). Home-administered unfocused transcranial ultrasound in subjective cognitive decline and dementia: an open-label, uncontrolled feasibility pilot study. (2026): Wahbeh H et al. (Hameroff S, coautore), Front Aging Neurosci 18:1937897. Pilota aperto, non controllato (27 arruolati, 26 trattati): ultrasuoni transcranici a bassa intensità a domicilio; meccanismo ipotizzato: 'microtubule resonance and reassembly'. Miglioramento auto-riferito del tono dell'umore (CESD-5, p_FDR 0,016); test cognitivo oggettivo invariato. Ipotesi sui microtubuli, non dato.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1733,10 +1733,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/42865677/"
               },
-              "prova": "Esito del controllo indipendente: RIBALTATA. Ricerche rifatte con termini diversi; record riletti."
+              "prova": "Esito del controllo indipendente: PARZIALMENTE RIBALTATA. Ricerche rifatte con termini diversi; record riletti."
             },
             {
-              "testo": "Affermazione negativa messa alla prova nel giro 3: «Nessun lavoro collega stimoli meccanici, ultrasuoni o vibrazioni sui microtubuli a effetti quantistici, coscienza o Orch OR (inclusi: transcranial ultrasound + microtubule + consciousness; ultrasound + microtubule + Hameroff; mechanical vibration + microtubule + quantum; terahertz + microtubule + experiment; microtubule + resonance + electromagnetic + experiment; manual therapy + quantum; osteopathy + consciousness)» Esito: ribaltata. Transcranial ultrasound (TUS) effects on mental states: a pilot study. (2013): Hameroff S et al., Brain Stimul 6(3):409-15. Crossover doppio cieco su 'chronic pain' (8 MHz, sub-termico, 12L-RS): umore migliorato a 10 min (P=0,03) e 40 min (P=0,04) rispetto al placebo. Gli autori suggeriscono che il TUS agisca tramite microtubuli intraneuronali che risuonano nel range MHz. Dato pilota su stati mentali con ipotesi Orch OR-adiacente.",
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Nessun lavoro collega stimoli meccanici, ultrasuoni o vibrazioni sui microtubuli a effetti quantistici, coscienza o Orch OR (inclusi: transcranial ultrasound + microtubule + consciousness; ultrasound + microtubule + Hameroff; mechanical vibration + microtubule + quantum; terahertz + microtubule + experiment; microtubule + resonance + electromagnetic + experiment; manual therapy + quantum; osteopathy + consciousness)» Esito: parzialmente ribaltata (collegamenti meccanici o elettromagnetici ai microtubuli, non quantistici). Transcranial ultrasound (TUS) effects on mental states: a pilot study. (2013): Hameroff S et al., Brain Stimul 6(3):409-15. Crossover doppio cieco su dolore cronico (8 MHz, sub-termico, 12L-RS): umore migliorato a 10 min (P=0,03) e 40 min (P=0,04) rispetto al placebo. Gli autori suggeriscono che il TUS agisca tramite microtubuli intraneuronali che risuonano nel range MHz. Dato pilota su stati mentali con ipotesi Orch OR-adiacente.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1744,10 +1744,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/22664271/"
               },
-              "prova": "Esito del controllo indipendente: RIBALTATA. Ricerche rifatte con termini diversi; record riletti."
+              "prova": "Esito del controllo indipendente: PARZIALMENTE RIBALTATA. Ricerche rifatte con termini diversi; record riletti."
             },
             {
-              "testo": "Affermazione negativa messa alla prova nel giro 3: «Nessun lavoro collega stimoli meccanici, ultrasuoni o vibrazioni sui microtubuli a effetti quantistici, coscienza o Orch OR (inclusi: transcranial ultrasound + microtubule + consciousness; ultrasound + microtubule + Hameroff; mechanical vibration + microtubule + quantum; terahertz + microtubule + experiment; microtubule + resonance + electromagnetic + experiment; manual therapy + quantum; osteopathy + consciousness)» Esito: ribaltata. Exposure to low intensity ultrasound removes paclitaxel cytotoxicity in breast and ovarian cancer cells. (2021): Amaya C et al. (Univ. Miami), BMC Cancer 21:981. Dato sperimentale: una breve esposizione a ultrasuoni a bassa intensità rompe transitoriamente i fasci di microtubuli stabilizzati dal paclitaxel in cellule in coltura; la tubulina marcata viene localizzata nei lisosomi. Collegamento ultrasuoni-microtubuli SPERIMENTALE, ma senza effetti quantistici, coscienza o Orch OR.",
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Nessun lavoro collega stimoli meccanici, ultrasuoni o vibrazioni sui microtubuli a effetti quantistici, coscienza o Orch OR (inclusi: transcranial ultrasound + microtubule + consciousness; ultrasound + microtubule + Hameroff; mechanical vibration + microtubule + quantum; terahertz + microtubule + experiment; microtubule + resonance + electromagnetic + experiment; manual therapy + quantum; osteopathy + consciousness)» Esito: parzialmente ribaltata (collegamenti meccanici o elettromagnetici ai microtubuli, non quantistici). Exposure to low intensity ultrasound removes paclitaxel cytotoxicity in breast and ovarian cancer cells. (2021): Amaya C et al. (Univ. Miami), BMC Cancer 21:981. Dato sperimentale: una breve esposizione a ultrasuoni a bassa intensità rompe transitoriamente i fasci di microtubuli stabilizzati dal paclitaxel in cellule in coltura; la tubulina marcata viene localizzata nei lisosomi. Collegamento ultrasuoni-microtubuli SPERIMENTALE, ma senza effetti quantistici, coscienza o Orch OR.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1755,10 +1755,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/34470602/"
               },
-              "prova": "Esito del controllo indipendente: RIBALTATA. Ricerche rifatte con termini diversi; record riletti."
+              "prova": "Esito del controllo indipendente: PARZIALMENTE RIBALTATA. Ricerche rifatte con termini diversi; record riletti."
             },
             {
-              "testo": "Affermazione negativa messa alla prova nel giro 3: «Nessun lavoro collega stimoli meccanici, ultrasuoni o vibrazioni sui microtubuli a effetti quantistici, coscienza o Orch OR (inclusi: transcranial ultrasound + microtubule + consciousness; ultrasound + microtubule + Hameroff; mechanical vibration + microtubule + quantum; terahertz + microtubule + experiment; microtubule + resonance + electromagnetic + experiment; manual therapy + quantum; osteopathy + consciousness)» Esito: ribaltata. Disruption of microtubules with low intensity ultrasound rescues hair follicle damage by paclitaxel in mouse models. (2026): Amaya C et al., Nat Commun 17(1). Topi: ultrasuoni a bassa intensità e bassa frequenza, con tempistica definita, rompono transitoriamente microtubuli e fusi mitotici e prevengono il danno ai follicoli piliferi da paclitaxel. Dato sperimentale in vivo ultrasuoni-microtubuli; nessun collegamento a quantistica o coscienza.",
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Nessun lavoro collega stimoli meccanici, ultrasuoni o vibrazioni sui microtubuli a effetti quantistici, coscienza o Orch OR (inclusi: transcranial ultrasound + microtubule + consciousness; ultrasound + microtubule + Hameroff; mechanical vibration + microtubule + quantum; terahertz + microtubule + experiment; microtubule + resonance + electromagnetic + experiment; manual therapy + quantum; osteopathy + consciousness)» Esito: parzialmente ribaltata (collegamenti meccanici o elettromagnetici ai microtubuli, non quantistici). Disruption of microtubules with low intensity ultrasound rescues hair follicle damage by paclitaxel in mouse models. (2026): Amaya C et al., Nat Commun 17(1). Topi: ultrasuoni a bassa intensità e bassa frequenza, con tempistica definita, rompono transitoriamente microtubuli e fusi mitotici e prevengono il danno ai follicoli piliferi da paclitaxel. Dato sperimentale in vivo ultrasuoni-microtubuli; nessun collegamento a quantistica o coscienza.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1766,10 +1766,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/42414314/"
               },
-              "prova": "Esito del controllo indipendente: RIBALTATA. Ricerche rifatte con termini diversi; record riletti."
+              "prova": "Esito del controllo indipendente: PARZIALMENTE RIBALTATA. Ricerche rifatte con termini diversi; record riletti."
             },
             {
-              "testo": "Affermazione negativa messa alla prova nel giro 3: «Nessun lavoro collega stimoli meccanici, ultrasuoni o vibrazioni sui microtubuli a effetti quantistici, coscienza o Orch OR (inclusi: transcranial ultrasound + microtubule + consciousness; ultrasound + microtubule + Hameroff; mechanical vibration + microtubule + quantum; terahertz + microtubule + experiment; microtubule + resonance + electromagnetic + experiment; manual therapy + quantum; osteopathy + consciousness)» Esito: ribaltata. Disassembly of microtubules by intense terahertz pulses. (2021): Hough CM et al. (Tuszynski, Kalra coautori), Biomed Opt Express 12(9):5812-5828. Impulsi THz intensi (picosecondi) disassemblano i microtubuli in pochi minuti; il tasso dipende da intensità e contenuto spettrale. Dato sperimentale su THz (elettromagnetico, non meccanico), senza esito quantistico o di coscienza dichiarato.",
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Nessun lavoro collega stimoli meccanici, ultrasuoni o vibrazioni sui microtubuli a effetti quantistici, coscienza o Orch OR (inclusi: transcranial ultrasound + microtubule + consciousness; ultrasound + microtubule + Hameroff; mechanical vibration + microtubule + quantum; terahertz + microtubule + experiment; microtubule + resonance + electromagnetic + experiment; manual therapy + quantum; osteopathy + consciousness)» Esito: parzialmente ribaltata (collegamenti meccanici o elettromagnetici ai microtubuli, non quantistici). Disassembly of microtubules by intense terahertz pulses. (2021): Hough CM et al. (Tuszynski, Kalra coautori), Biomed Opt Express 12(9):5812-5828. Impulsi THz intensi (picosecondi) disassemblano i microtubuli in pochi minuti; il tasso dipende da intensità e contenuto spettrale. Dato sperimentale su THz (elettromagnetico, non meccanico), senza esito quantistico o di coscienza dichiarato.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1777,10 +1777,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/34692217/"
               },
-              "prova": "Esito del controllo indipendente: RIBALTATA. Ricerche rifatte con termini diversi; record riletti."
+              "prova": "Esito del controllo indipendente: PARZIALMENTE RIBALTATA. Ricerche rifatte con termini diversi; record riletti."
             },
             {
-              "testo": "Affermazione negativa messa alla prova nel giro 3: «Nessun lavoro collega stimoli meccanici, ultrasuoni o vibrazioni sui microtubuli a effetti quantistici, coscienza o Orch OR (inclusi: transcranial ultrasound + microtubule + consciousness; ultrasound + microtubule + Hameroff; mechanical vibration + microtubule + quantum; terahertz + microtubule + experiment; microtubule + resonance + electromagnetic + experiment; manual therapy + quantum; osteopathy + consciousness)» Esito: ribaltata. Probing the existence of non-thermal Terahertz radiation induced changes of the protein solution structure. (2021): Schroer MA et al., Sci Rep 11:22311. SAXS con THz su BSA e microtubuli: nessuna alterazione strutturale rilevabile (fino a 6,8 mW/cm2). Controprova sperimentale ai soli effetti THz non termici sulla struttura globale dei microtubuli.",
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Nessun lavoro collega stimoli meccanici, ultrasuoni o vibrazioni sui microtubuli a effetti quantistici, coscienza o Orch OR (inclusi: transcranial ultrasound + microtubule + consciousness; ultrasound + microtubule + Hameroff; mechanical vibration + microtubule + quantum; terahertz + microtubule + experiment; microtubule + resonance + electromagnetic + experiment; manual therapy + quantum; osteopathy + consciousness)» Esito: parzialmente ribaltata (collegamenti meccanici o elettromagnetici ai microtubuli, non quantistici). Probing the existence of non-thermal Terahertz radiation induced changes of the protein solution structure. (2021): Schroer MA et al., Sci Rep 11:22311. SAXS con THz su BSA e microtubuli: nessuna alterazione strutturale rilevabile (fino a 6,8 mW/cm2). Controprova sperimentale ai soli effetti THz non termici sulla struttura globale dei microtubuli.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1788,10 +1788,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/34785744/"
               },
-              "prova": "Esito del controllo indipendente: RIBALTATA. Ricerche rifatte con termini diversi; record riletti."
+              "prova": "Esito del controllo indipendente: PARZIALMENTE RIBALTATA. Ricerche rifatte con termini diversi; record riletti."
             },
             {
-              "testo": "Affermazione negativa messa alla prova nel giro 3: «Nessun lavoro collega stimoli meccanici, ultrasuoni o vibrazioni sui microtubuli a effetti quantistici, coscienza o Orch OR (inclusi: transcranial ultrasound + microtubule + consciousness; ultrasound + microtubule + Hameroff; mechanical vibration + microtubule + quantum; terahertz + microtubule + experiment; microtubule + resonance + electromagnetic + experiment; manual therapy + quantum; osteopathy + consciousness)» Esito: ribaltata. How COVID-19 Hijacks the Cytoskeleton: Therapeutic Implications. (2022): Aminpour M, Hameroff S, Tuszynski JA, Life 12(6):814. Revisione/ipotesi: ultrasuoni a bassa intensità (megahertz) sul nervo vago o sulla milza per normalizzare i microtubuli dell'ospite. Nessun dato sperimentale.",
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Nessun lavoro collega stimoli meccanici, ultrasuoni o vibrazioni sui microtubuli a effetti quantistici, coscienza o Orch OR (inclusi: transcranial ultrasound + microtubule + consciousness; ultrasound + microtubule + Hameroff; mechanical vibration + microtubule + quantum; terahertz + microtubule + experiment; microtubule + resonance + electromagnetic + experiment; manual therapy + quantum; osteopathy + consciousness)» Esito: parzialmente ribaltata (collegamenti meccanici o elettromagnetici ai microtubuli, non quantistici). How COVID-19 Hijacks the Cytoskeleton: Therapeutic Implications. (2022): Aminpour M, Hameroff S, Tuszynski JA, Life 12(6):814. Revisione/ipotesi: ultrasuoni a bassa intensità (megahertz) sul nervo vago o sulla milza per normalizzare i microtubuli dell'ospite. Nessun dato sperimentale.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1799,10 +1799,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/35743845/"
               },
-              "prova": "Esito del controllo indipendente: RIBALTATA. Ricerche rifatte con termini diversi; record riletti."
+              "prova": "Esito del controllo indipendente: PARZIALMENTE RIBALTATA. Ricerche rifatte con termini diversi; record riletti."
             },
             {
-              "testo": "Affermazione negativa messa alla prova nel giro 3: «Nessun lavoro collega stimoli meccanici, ultrasuoni o vibrazioni sui microtubuli a effetti quantistici, coscienza o Orch OR (inclusi: transcranial ultrasound + microtubule + consciousness; ultrasound + microtubule + Hameroff; mechanical vibration + microtubule + quantum; terahertz + microtubule + experiment; microtubule + resonance + electromagnetic + experiment; manual therapy + quantum; osteopathy + consciousness)» Esito: ribaltata. Electromagnetic fields and optomechanics in cancer diagnostics and treatment. (2018): Salari V, Barzanjeh S, Cifra M, Simon C, Scholkmann F, Alirezaei Z, Tuszynski JA, Front Biosci 23:1391-1406. Revisione che propone di studiare l'accoppiamento tra campi elettromagnetici e vibrazioni meccaniche dei microtubuli, e suggerisce ultrasuoni ad alta intensità come terapia. Proposta, non dato.",
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Nessun lavoro collega stimoli meccanici, ultrasuoni o vibrazioni sui microtubuli a effetti quantistici, coscienza o Orch OR (inclusi: transcranial ultrasound + microtubule + consciousness; ultrasound + microtubule + Hameroff; mechanical vibration + microtubule + quantum; terahertz + microtubule + experiment; microtubule + resonance + electromagnetic + experiment; manual therapy + quantum; osteopathy + consciousness)» Esito: parzialmente ribaltata (collegamenti meccanici o elettromagnetici ai microtubuli, non quantistici). Electromagnetic fields and optomechanics in cancer diagnostics and treatment. (2018): Salari V, Barzanjeh S, Cifra M, Simon C, Scholkmann F, Alirezaei Z, Tuszynski JA, Front Biosci 23:1391-1406. Revisione che propone di studiare l'accoppiamento tra campi elettromagnetici e vibrazioni meccaniche dei microtubuli, e suggerisce ultrasuoni ad alta intensità come terapia. Proposta, non dato.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1810,10 +1810,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/29293441/"
               },
-              "prova": "Esito del controllo indipendente: RIBALTATA. Ricerche rifatte con termini diversi; record riletti."
+              "prova": "Esito del controllo indipendente: PARZIALMENTE RIBALTATA. Ricerche rifatte con termini diversi; record riletti."
             },
             {
-              "testo": "Affermazione negativa messa alla prova nel giro 3: «Nessun lavoro collega stimoli meccanici, ultrasuoni o vibrazioni sui microtubuli a effetti quantistici, coscienza o Orch OR (inclusi: transcranial ultrasound + microtubule + consciousness; ultrasound + microtubule + Hameroff; mechanical vibration + microtubule + quantum; terahertz + microtubule + experiment; microtubule + resonance + electromagnetic + experiment; manual therapy + quantum; osteopathy + consciousness)» Esito: ribaltata. Optomechanical proposal for monitoring microtubule mechanical vibrations. (2017): Barzanjeh S et al., Phys Rev E 96:012404. Proposta teorica di monitorare vibrazioni meccaniche di un microtubulo con cavità optomeccaniche. Proposta, non misura.",
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Nessun lavoro collega stimoli meccanici, ultrasuoni o vibrazioni sui microtubuli a effetti quantistici, coscienza o Orch OR (inclusi: transcranial ultrasound + microtubule + consciousness; ultrasound + microtubule + Hameroff; mechanical vibration + microtubule + quantum; terahertz + microtubule + experiment; microtubule + resonance + electromagnetic + experiment; manual therapy + quantum; osteopathy + consciousness)» Esito: parzialmente ribaltata (collegamenti meccanici o elettromagnetici ai microtubuli, non quantistici). Optomechanical proposal for monitoring microtubule mechanical vibrations. (2017): Barzanjeh S et al., Phys Rev E 96:012404. Proposta teorica di monitorare vibrazioni meccaniche di un microtubulo con cavità optomeccaniche. Proposta, non misura.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1821,10 +1821,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/29347215/"
               },
-              "prova": "Esito del controllo indipendente: RIBALTATA. Ricerche rifatte con termini diversi; record riletti."
+              "prova": "Esito del controllo indipendente: PARZIALMENTE RIBALTATA. Ricerche rifatte con termini diversi; record riletti."
             },
             {
-              "testo": "Affermazione negativa messa alla prova nel giro 3: «Nessun lavoro collega stimoli meccanici, ultrasuoni o vibrazioni sui microtubuli a effetti quantistici, coscienza o Orch OR (inclusi: transcranial ultrasound + microtubule + consciousness; ultrasound + microtubule + Hameroff; mechanical vibration + microtubule + quantum; terahertz + microtubule + experiment; microtubule + resonance + electromagnetic + experiment; manual therapy + quantum; osteopathy + consciousness)» Esito: ribaltata. Excitation of vibrations in microtubules in living cells. (2004): Pokorny J, Bioelectrochemistry 63(1-2):321-6. Modello teorico di vibrazioni di microtubuli a ~10 MHz, alimentate dall'idrolisi del GTP. Teoria, non misura.",
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Nessun lavoro collega stimoli meccanici, ultrasuoni o vibrazioni sui microtubuli a effetti quantistici, coscienza o Orch OR (inclusi: transcranial ultrasound + microtubule + consciousness; ultrasound + microtubule + Hameroff; mechanical vibration + microtubule + quantum; terahertz + microtubule + experiment; microtubule + resonance + electromagnetic + experiment; manual therapy + quantum; osteopathy + consciousness)» Esito: parzialmente ribaltata (collegamenti meccanici o elettromagnetici ai microtubuli, non quantistici). Excitation of vibrations in microtubules in living cells. (2004): Pokorny J, Bioelectrochemistry 63(1-2):321-6. Modello teorico di vibrazioni di microtubuli a ~10 MHz, alimentate dall'idrolisi del GTP. Teoria, non misura.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1832,10 +1832,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/15110296/"
               },
-              "prova": "Esito del controllo indipendente: RIBALTATA. Ricerche rifatte con termini diversi; record riletti."
+              "prova": "Esito del controllo indipendente: PARZIALMENTE RIBALTATA. Ricerche rifatte con termini diversi; record riletti."
             },
             {
-              "testo": "Affermazione negativa messa alla prova nel giro 3: «Nessun lavoro collega stimoli meccanici, ultrasuoni o vibrazioni sui microtubuli a effetti quantistici, coscienza o Orch OR (inclusi: transcranial ultrasound + microtubule + consciousness; ultrasound + microtubule + Hameroff; mechanical vibration + microtubule + quantum; terahertz + microtubule + experiment; microtubule + resonance + electromagnetic + experiment; manual therapy + quantum; osteopathy + consciousness)» Esito: ribaltata. Fascial Manual Medicine: A Continuous Evolution. (2024): Bordoni B, Escher AR, Cureus 16(10). Revisione narrativa su medicina manuale fasciale (osteopati, chiropratici, fisioterapisti); parla di comunicazione cellulare con mezzi 'elettromagnetici (nanoscopia)' e include la keyword 'quantum biology'. Non sperimentale; abstract senza dato sui microtubuli. Collegamento concettuale tra manipolazione manuale e quantistica.",
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Nessun lavoro collega stimoli meccanici, ultrasuoni o vibrazioni sui microtubuli a effetti quantistici, coscienza o Orch OR (inclusi: transcranial ultrasound + microtubule + consciousness; ultrasound + microtubule + Hameroff; mechanical vibration + microtubule + quantum; terahertz + microtubule + experiment; microtubule + resonance + electromagnetic + experiment; manual therapy + quantum; osteopathy + consciousness)» Esito: parzialmente ribaltata (collegamenti meccanici o elettromagnetici ai microtubuli, non quantistici). Fascial Manual Medicine: A Continuous Evolution. (2024): Bordoni B, Escher AR, Cureus 16(10). Revisione narrativa su medicina manuale fasciale (osteopati, chiropratici, fisioterapisti); parla di comunicazione cellulare con mezzi 'elettromagnetici (nanoscopia)' e include la keyword 'quantum biology'. Non sperimentale; abstract senza dato sui microtubuli. Collegamento concettuale tra manipolazione manuale e quantistica.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1843,10 +1843,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/39403420/"
               },
-              "prova": "Esito del controllo indipendente: RIBALTATA. Ricerche rifatte con termini diversi; record riletti."
+              "prova": "Esito del controllo indipendente: PARZIALMENTE RIBALTATA. Ricerche rifatte con termini diversi; record riletti."
             },
             {
-              "testo": "Affermazione negativa messa alla prova nel giro 3: «Nessun lavoro collega stimoli meccanici, ultrasuoni o vibrazioni sui microtubuli a effetti quantistici, coscienza o Orch OR (inclusi: transcranial ultrasound + microtubule + consciousness; ultrasound + microtubule + Hameroff; mechanical vibration + microtubule + quantum; terahertz + microtubule + experiment; microtubule + resonance + electromagnetic + experiment; manual therapy + quantum; osteopathy + consciousness)» Esito: ribaltata. Fascial Manual Medicine: The Concept of Fascial Continuum. (2025): Bordoni B, Escher AR, Cureus 17(4). Revisione narrativa: il continuo fasciale mostra una 'coerenza nanoscopica (comportamenti elettromagnetici)'; keyword 'osteopathic' e 'quantum biology'. Collegamento concettuale, non dato.",
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Nessun lavoro collega stimoli meccanici, ultrasuoni o vibrazioni sui microtubuli a effetti quantistici, coscienza o Orch OR (inclusi: transcranial ultrasound + microtubule + consciousness; ultrasound + microtubule + Hameroff; mechanical vibration + microtubule + quantum; terahertz + microtubule + experiment; microtubule + resonance + electromagnetic + experiment; manual therapy + quantum; osteopathy + consciousness)» Esito: parzialmente ribaltata (collegamenti meccanici o elettromagnetici ai microtubuli, non quantistici). Fascial Manual Medicine: The Concept of Fascial Continuum. (2025): Bordoni B, Escher AR, Cureus 17(4). Revisione narrativa: il continuo fasciale mostra una 'coerenza nanoscopica (comportamenti elettromagnetici)'; keyword 'osteopathic' e 'quantum biology'. Collegamento concettuale, non dato.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1854,10 +1854,10 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/40226146/"
               },
-              "prova": "Esito del controllo indipendente: RIBALTATA. Ricerche rifatte con termini diversi; record riletti."
+              "prova": "Esito del controllo indipendente: PARZIALMENTE RIBALTATA. Ricerche rifatte con termini diversi; record riletti."
             },
             {
-              "testo": "Affermazione negativa messa alla prova nel giro 3: «Nessun lavoro collega stimoli meccanici, ultrasuoni o vibrazioni sui microtubuli a effetti quantistici, coscienza o Orch OR (inclusi: transcranial ultrasound + microtubule + consciousness; ultrasound + microtubule + Hameroff; mechanical vibration + microtubule + quantum; terahertz + microtubule + experiment; microtubule + resonance + electromagnetic + experiment; manual therapy + quantum; osteopathy + consciousness)» Esito: ribaltata. Massage-like stroking produces analgesia in mice. (2024): Waarala ZMS et al., Neurobiol Pain 15:100149. Modello murino di analgesia da carezza simil-massaggio; indipendente da esperimentatore, sesso, oppioidi. Massaggio, non OMT, e nessun microtubulo.",
+              "testo": "Affermazione negativa messa alla prova nel giro 3: «Nessun lavoro collega stimoli meccanici, ultrasuoni o vibrazioni sui microtubuli a effetti quantistici, coscienza o Orch OR (inclusi: transcranial ultrasound + microtubule + consciousness; ultrasound + microtubule + Hameroff; mechanical vibration + microtubule + quantum; terahertz + microtubule + experiment; microtubule + resonance + electromagnetic + experiment; manual therapy + quantum; osteopathy + consciousness)» Esito: parzialmente ribaltata (collegamenti meccanici o elettromagnetici ai microtubuli, non quantistici). Massage-like stroking produces analgesia in mice. (2024): Waarala ZMS et al., Neurobiol Pain 15:100149. Modello murino di analgesia da carezza simil-massaggio; indipendente da esperimentatore, sesso, oppioidi. Massaggio, non OMT, e nessun microtubulo.",
               "livello": "sperimentale",
               "fonte": {
                 "tipo": "PMID",
@@ -1865,7 +1865,7 @@
                 "verificata": true,
                 "url": "https://pubmed.ncbi.nlm.nih.gov/38226332/"
               },
-              "prova": "Esito del controllo indipendente: RIBALTATA. Ricerche rifatte con termini diversi; record riletti."
+              "prova": "Esito del controllo indipendente: PARZIALMENTE RIBALTATA. Ricerche rifatte con termini diversi; record riletti."
             }
           ]
         }
@@ -1883,7 +1883,7 @@
           }
         },
         {
-          "cosa": "Stiramento aciclico al 103% per 5 minuti, modellato sul rilascio miofasciale, su tendini 3D bioingegnerizzati",
+          "cosa": "Stiramento aciclico con grandezza dichiarata 103% per 5 minuti (l'abstract non spiega a che cosa si riferisca il valore; probabilmente 3% oltre la lunghezza a riposo, non verificato), modellato sul rilascio miofasciale, su tendini 3D bioingegnerizzati",
           "esito": "inconcludente",
           "ragione": "Riduzione della ferita artificiale e aumento di collagene e cellule, tutti dipendenti da fibroblasti in proliferazione. Stimolo di laboratorio, non OMT; nessuna misura dei microtubuli.",
           "fonte": {
@@ -1939,8 +1939,8 @@
         },
         {
           "cosa": "Misura della dinamica dei microtubuli sotto stiramento separata dall'actina",
-          "esito": "fallito",
-          "ragione": "Nessuno studio trovato la misura direttamente (crescita, catastrofi, comete EB1). Un lavoro con stiramento al 20% mostra che nocodazolo e colchicina impediscono l'allineamento cellulare, ma il meccanismo è ricostruito con un modello computazionale (22022610).",
+          "esito": "inconcludente",
+          "ragione": "Nessuno studio trovato la misura direttamente (crescita, catastrofi, comete EB1); non è un esperimento fallito ma una misura non trovata. Un lavoro con stiramento al 20% mostra che nocodazolo e colchicina impediscono l'allineamento cellulare, ma il meccanismo è ricostruito con un modello computazionale.",
           "fonte": {
             "tipo": "PMID",
             "id": "22022610",
@@ -2006,7 +2006,7 @@
       ],
       "buchi": [
         {
-          "domanda": "Q1. In cellule o tessuti umani prelevati prima e dopo un trattamento manuale (OMT, miofasciale, massaggio) in vivo, è stata misurata direttamente una risposta di meccanotrasduzione (localizzazione nucleare di YAP/TAZ, calcio, attivazione di integrine, rimodellamento del citoscheletro, espressione di geni meccano-responsivi), con un controllo sham? [Riformulata: Riformulata: 'risposta di meccanotrasduzione' va definita con marcatori intracellulari espliciti (rapporto nucleare/citoplasmatico di YAP/TAZ, p-FAK Y397 come readout di integrine, espressione di CTGF/CYR61). Motivo: le misure di rigidità con elastografia (SWE) o di pressione-dolore sono in letteratura spesso presentate come 'meccanotrasduzione' ma sono proprietà tissutali meccaniche, non risposta cellulare; senza questa definizione la domanda non può essere né confermata né smentita.]",
+          "domanda": "Q1. In cellule o tessuti umani prelevati prima e dopo un trattamento manuale (OMT, miofasciale, massaggio) in vivo, è stata misurata direttamente una risposta di meccanotrasduzione (localizzazione nucleare di YAP/TAZ, calcio, attivazione di integrine, rimodellamento del citoscheletro, espressione di geni meccano-responsivi), con un controllo sham? [Riformulata: 'risposta di meccanotrasduzione' va definita con marcatori intracellulari espliciti (rapporto nucleare/citoplasmatico di YAP/TAZ, p-FAK Y397 come readout di integrine, espressione di CTGF/CYR61). Motivo: le misure di rigidità con elastografia (SWE) o di pressione-dolore sono in letteratura spesso presentate come 'meccanotrasduzione' ma sono proprietà tissutali meccaniche, non risposta cellulare; senza questa definizione la domanda non può essere né confermata né smentita.]",
           "verdetto": "PARZIALMENTE FATTO",
           "verifica": "GIÀ FATTO per la parte tissutale e sham, NON FATTO per la parte cellulare. Riletti (titolo+abstract): PMID 39228780 (Brandl 2024, RCT, uomo, MFR vs sham con laser, n=21: SWE della muscolatura erettore spinale cala a 24 h rispetto a sham; microcircolo e PPT cambiano; nessun marcatore intracellulare di meccanotrasduzione). NCT04830566 (sham comparator, n=49, elastografia del miofascia lombare, endpoint tissutale). NCT03250312 (OMT vs nessun intervento, n=40 pianificati, terminato, senza risultati pubblicati nel registro: biomarcatori immunitari in PBMC, nessun controllo sham, nessun marcatore di meccanotrasduzione). PMID 33787176 (ratti, sham chirurgico e modello CLBP, carico manuale 5 N, 2 Hz: CGRP e NGF nel muscolo psoas ridotti, ma è un animale e non sono marcatori meccanotrasduttivi). PMID 40583618 (OMT collo, n=158, prima/dopo senza sham: SWV muscolare ridotta dopo OMT). Non trovati con 10+ query (vedi sotto) studi umani che misurino YAP/TAZ, integrine, calcio, citoscheletro o geni meccano-responsivi prima/dopo OMT o terapia manuale. Dalle fonti in vitro (PMID 24047879, 16585384, 31771832) la risposta meccanotrasduttiva esiste su fibroblasti in coltura sotto stiramento di laboratorio, non su tessuto umano dopo gesto manuale. Mancano: biopsia umana pre/post con sham; marcatori intracellulari; calcolo di potenza. Non esiste ancora una misura che colleghi la rigidità SWE alla cascata cellulare. AGGIORNAMENTO del giro 3: per il massaggio esiste una misura nell'uomo con biopsie del vasto laterale (22301554, RCT su 11 volontari: attivazione di FAK ed ERK1/2, PGC-1alfa in aumento, NFkB, TNF-alfa e IL-6 in calo); per l'OMT in senso stretto e per il rilascio miofasciale nessuna misura intracellulare nell'uomo. Il disegno resta valido per OMT con controllo sham.",
           "disegno": "Studio randomizzato, controllato con sham, in singolo cieco per il valutatore, su adulti con dolore miofasciale o lombare cronico non specifico. Calcolo della numerosità: t-test a due code, alfa 0,05, potenza 0,80, effetto ipotizzato d=0,8 (assunzione da dichiarare, non ricavata dalle fonti lette): 25 per braccio, arrotondato a 30 per braccio con perdite del 15%. Campionamento: biopsia percutanea del multifido o del tessuto connettivo fasciale prima e 30 min e 2 h dopo il trattamento, con biopsia controlaterale come riferimento. Misure primarie: rapporto nucleare/citoplasmatico di YAP/TAZ per immunofluorescenza quantificata in cieco; secondarie: qPCR di CTGF e CYR61 (geni bersaglio di YAP), p-FAK Y397 con western blot. Controllo sham: stesso tempo e stesso contatto manuale senza la spinta di trattamento, con protocollo registrato. Calcio intracellulare non misurabile su biopsia ex vivo con affidabilità: escluso dal disegno primario. Vincoli etici: la biopsia muscolare su volontari sani e su pazienti va approvata; a fini di sicurezza la biopsia può essere sostituita da microdialisi per i marcatori secondari.",
@@ -2099,11 +2099,80 @@
           ]
         },
         {
-          "domanda": "Q3. Quale deformazione o forza raggiunge davvero i tessuti profondi e le singole cellule durante un gesto OMT (misurata con elastografia, sensori di forza, risonanza, modelli a elementi finiti), e come si confronta con la soglia di risposta dei fibroblasti in coltura ? [Riformulata: Riformulata in due parti: (a) forza e deformazione misurate in vivo a profondità definite (es. 3 e 5 cm) durante un gesto standardizzato; (b) confronto con soglie in vitro solo quando la soglia è verificata. Motivo: la soglia 'circa 8% a 0,1-3 Hz' del giro 1 non è sostenuta dagli abstract riletti, né per la percentuale né per la frequenza (vedi 'verifica'). Non si può confrontare una misura con una soglia non verificata. Inoltre le misure a livello cellulare durante un gesto in vivo non sono possibili: si può misurare solo la deformazione tissutale e stimare quella cellulare con un modello, dichiarandolo.]",
+          "domanda": "Q2. In cellule sottoposte a stiramento, compressione o carico di entità fisiologica, la dinamica dei microtubuli (crescita, catastrofi, comete EB1, acetilazione/detirosinazione, riorientamento) è stata misurata e separata dal contributo dell'actina (con farmaci selettivi: nocodazolo/colchicina contro citocalasina/latrunculina)? [Riformulata: Riformulata nel termine 'carico di entità fisiologica', che non è definito: va sostituito con un intervallo esplicito di deformazione (es. 1-8%) e di frequenza, scelti prima dei dati sulla base di una soglia in vitro verificata (quella dell'8% a 0,1-3 Hz del giro 1 non è verificata), perché la maggior parte dei lavori trovati usa deformazioni del 7,5-20% (22022610, 12107055, 39820277). La parte 'separata dall'actina' è ben posta e resta invariata.]",
           "verdetto": "PARZIALMENTE FATTO",
-          "verifica": "GIÀ FATTO in forma parziale: (i) modello 3D di fascia (PMID 18723456, Chaudhry 2008, riletto): per ottenere 1% di compressione e 1% di taglio in fascia lata e fascia plantare servono forze 'fuori dal range fisiologico'; nella fascia nasale superficiale bastano forze molto minori, quindi il rilascio palpabile si attribuirebbe a tessuti più molli; è un modello, non una misura. (ii) Revisioni di forza-tempo della manipolazione spinale (PMID 37705030, scoping review, riletta; PMID 20937432, revisione sistematica dei sistemi di misura dello spinta HVLA, riletta): pochi studi quantificano forza e tempo, con forte eterogeneità; misurano la forza sulla superficie di contatto o sul tavolo, non la deformazione dei tessuti. (iii) Modelli a elementi finiti di manipolazione spinale (PMID 31277534, 42229980, 28660372, 37605917, riletti): mostrano spostamenti e tensioni su vertebre e dischi, non deformazioni della muscolatura profonda né cellulari. (iv) Elastografia: PMID 40583618 (n=158, SWV muscolare cala dopo OMT, senza sham) e NCT04830566 (sham, elastografia lombare) misurano rigidità, non deformazione. PMID 41000111 (revisione con esperimenti in ecografia e dissezione cadaverica sulla deformazione della cute) letto solo in parte: il risultato sperimentale non è stato estratto. CONFRONTO CON LA SOGLIA: non verificato. Il giro 1 riporta '8% a 0,1-3 Hz'. Negli abstract riletti: PMID 24047879 testa deformazioni di 0-12% di allungamento per 0,5 e 1-5 min, non riporta frequenza né soglia dell'8%, e osserva cambi di citochine senza effetto sulla proliferazione; PMID 16585384 usa deformazione acclica 10-30% per 12-72 h, con effetti visibili al 10% (IL-6 ×2, NO ×3 a 72 h) e rounding cellulare già sotto il 20%. Quindi la soglia dell'8% a 0,1-3 Hz non è verificata e non è usata. Mancano: misura in vivo della deformazione a profondità con ecografia o SWE dinamica durante un gesto OMT; misura simultanea di forza con sensore; soglia in vitro verificata con frequenza dichiarata. AGGIORNAMENTO del giro 3: la soglia dell'8% a 0,1-3 Hz non compare in nessun abstract riletto (6 lavori; grandezze presenti: 0-12%, 10-30%, 10%, 103%); resta non verificata e non va usata. Deformazioni in vivo misurate in altri contesti (non gesti osteopatici): fascia plantare 9-12% nel cammino (12793487), tendini 5,9-12,1% in contrazione (16082014); l'idea che il gesto manuale sia «non confrontabile» è un'inferenza, non un risultato.",
-          "disegno": "Studio di misura in volontari sani, n=20 (per stimare ICC di ripetibilità con IC95% di ampiezza ±0,15, fattibile con 20 soggetti) più 20 pazienti con dolore lombare per la validità clinica. Gesto standardizzato (una tecnica di thrust o di rilascio miofasciale, 3 ripetizioni) eseguito da un operatore con formazione certificata. Misure: forza di contatto e spinta con cella di carico o piattaforma di forza (picco e tasso di applicazione, come in PMID 37705030); deformazione tissutale a 3 e 5 cm di profondità con speckle tracking su ecografia ad alta frequenza durante il gesto; SWE dinamica per la velocità d'onda al picco. Modello a elementi finiti calibrato sulle misure di forza, usato per stimare la deformazione cellulare come deformazione tissutale (assunzione dichiarata: la cellula segue la matrice). Controllo: gesto sham senza spinta con stesso contatto, e sequenza randomizzata. Sincronizzazione temporale di forza ed ecografia con trigger comune. Nessuna soglia verrà fissata prima di avere una fonte verificata per la soglia in vitro.",
-          "falsificazione": "Prima di raccogliere i dati occorre verificare la fonte dell'8% (giro 2 su PMID del giro 1 e ricerca di studi con frequenza dichiarata 0,1-3 Hz). Solo dopo: sostenuta se la deformazione tissutale a 3 cm durante OMT supera la soglia verificata con IC95% che la esclude, con direzione attesa (più deformazione in OMT che in sham). Smentita se l'IC95% della deformazione OMT è interamente sotto la soglia verificata (per esempio sotto la metà della soglia). Inconcludente: tutti gli altri esiti. Il confronto si fa sulla deformazione tissutale stimata, non sulla cellula. Un risultato non significativo non è interpretato come assenza di deformazione. Il calcolo di potenza per l'ICC è di 20 soggetti e 2 ripetizioni (alfa 0,05). Regola del tre per eventi zero: applicabile se si contano gesti con soglia superata su N prove (limite superiore 3/N al 95%).",
+          "verifica": "Nessuno studio riletto misura in modo diretto la dinamica dei microtubuli (crescita, catastrofi, comete EB1) sotto carico e la separa dall'actina con farmaci selettivi. Esistono pezzi separati: (a) 22022610 (riletto): stiramento ciclico uniassiale 20% a 30 cicli/min per 2 h su cellule muscolari lisce delle vie aeree; nocodazolo, colchicina e paclitaxel impediscono l'allineamento cellulare; la ricostruzione del meccanismo è un modello computazionale, non una misura diretta della dinamica. (b) 39820277 (riletto): stiramento ciclico 8%, 24 h, su cellule del trabecolato; l'acetilazione di α-tubulina K40 aumenta per riduzione di HDAC6; l'acetilazione protegge dalla depolimerizzazione da nocodazolo. È una misura di acetilazione/stabilità, non di comete EB1 né di catastrofi, e non c'è separazione dall'actina. (c) 17942076 (riletto): flusso di taglio su cellule simil-osteoblastiche; a dosi parziali il nocodazolo abolisce l'aumento di mRNA di collagene I e MMP-1/3, mentre la citocalasina D no; il readout è genico, non dinamica dei microtubuli, e lo stimolo è taglio fluido, non stiramento. (d) 12107055 (riletto): stiramento ciclico 7,5% medio su cellule muscolari lisce permeabilizzate; la citocalasina D, non il nocodazolo, blocca il rilascio di Ca2+; readout di calcio, non di microtubuli. (e) 18247356 (riletto): nel test AFM a 10 nN su fibroblasti, né la citocalasina D né il nocodazolo cambiano lo spostamento dei mitocondri: i microtubuli non risultano necessari per questa trasmissione di forza in quel saggio. (f) 28445605 (riletto): deformabilità cellulare su HL-60 con farmaci sui microtubuli e sull'actina, senza carico esterno controllato. Manca quindi: una misura di dinamica MT in vivo (EB1-GFP, TIRF) durante un carico fisiologico, con controllo farmacologico che separi actina e microtubuli. AGGIORNAMENTO del giro 3: la negativa «nessuno studio lega tubulina modificata a rigidità» è ribaltata (42329768, 37457658, 29892068, 27976998); resta non trovata la misura di dinamica (crescita, catastrofi, EB1) sotto carico: 36326891 misura la dinamica in cardiomiociti senza un carico dichiarato nell'abstract.",
+          "disegno": "Sistema: fibroblasti umani (o cellule della fascia) su membrana elastica con stiramento uniassiale ciclico a deformazioni di 1%, 4% e 8% (stimolo calibrato con marcatori fiduciali), frequenza 0,5 Hz, 2 h (valori di partenza da confermare con una soglia verificata). Misura: EB1-GFP in TIRF live; in ogni cellula si contano velocità di crescita, frequenza di catastrofi e durata di crescita dei microtubuli; in parallelo, acetil-α-tubulina e tirosinazione per immunofluorescenza a fine esperimento. Separazione: quattro bracci, controllo (non stirato, stesso trattamento), nocodazolo a dose che riduce le comete senza distruggere le fibre di stress, citocalasina D o latrunculina A a dose che elimina le fibre di actina, e combinazione. Controllo di sham: membrana identica non stirata. Numerosità: calcolo dichiarato per un effetto del 20% sulla frequenza di catastrofi, deviazione standard attesa 30%, alfa 0,05 bilaterale, potenza 0,80: n = 2 x (1,96 + 0,84)^2 x (0,30/0,20)^2 = 35,3, quindi 36 cellule per braccio, su almeno 3 esperimenti indipendenti. La deviazione standard di 30% è una assunzione da verificare sui dati del pilota.",
+          "falsificazione": "Soglie e direzione fissate prima dei dati: direzione predetta = meno catastrofi e crescita più lunga a deformazioni crescenti (ipotesi di stabilizzazione coerente con 39820277), con variazione minima rilevante del 20% rispetto a non stirato. Sostenuta: variazione >=20% nella direzione predetta a 4% e 8%, che persiste con citocalasina/latrunculina (actina disattivata) e scompare con nocodazolo. Smentita: variazione <5% a 4% e 8% con intervalli di confidenza che escludono 20% (dato con intervallo di confidenza di ampiezza sufficiente), oppure variazione attribuibile solo alla perdita di actina. Inconcludente: intervallo di confidenza che include sia 0 sia 20%. Un risultato non significativo non è assenza di effetto.",
+          "fonti": [
+            {
+              "tipo": "PMID",
+              "id": "22022610",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/22022610/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "39820277",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/39820277/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "17942076",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/17942076/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "12107055",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/12107055/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "18247356",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/18247356/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "28445605",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/28445605/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "24334146",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/24334146/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "42329768",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/42329768/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "29892068",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/29892068/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "36326891",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/36326891/"
+            }
+          ]
+        },
+        {
+          "domanda": "Q3. Quale deformazione o forza raggiunge davvero i tessuti profondi e le singole cellule durante un gesto OMT (misurata con elastografia, sensori di forza, risonanza, modelli a elementi finiti), e come si confronta con la soglia di risposta dei fibroblasti in coltura? [Riformulata: Riformulata in due parti: (a) forza e deformazione misurate in vivo a profondità definite (es. 3 e 5 cm) durante un gesto standardizzato; (b) confronto con soglie in vitro solo quando la soglia è verificata. Motivo: la soglia 'circa 8% a 0,1-3 Hz' del giro 1 non è sostenuta dagli abstract riletti, né per la percentuale né per la frequenza (vedi 'verifica'). Non si può confrontare una misura con una soglia non verificata. Inoltre le misure a livello cellulare durante un gesto in vivo non sono possibili: si può misurare solo la deformazione tissutale e stimare quella cellulare con un modello, dichiarandolo.]",
+          "verdetto": "PARZIALMENTE FATTO",
+          "verifica": "GIÀ FATTO in forma parziale: (i) modello 3D di fascia (PMID 18723456, Chaudhry 2008, riletto): per ottenere 1% di compressione e 1% di taglio in fascia lata e fascia plantare servono forze 'fuori dal range fisiologico'; nella fascia nasale superficiale bastano forze molto minori, quindi il rilascio palpabile si attribuirebbe a tessuti più molli; è un modello, non una misura. (ii) Revisioni di forza-tempo della manipolazione spinale (PMID 37705030, scoping review, riletta; PMID 20937432, revisione sistematica dei sistemi di misura dello spinta HVLA, riletta): pochi studi quantificano forza e tempo, con forte eterogeneità; misurano la forza sulla superficie di contatto o sul tavolo, non la deformazione dei tessuti. (iii) Modelli a elementi finiti di manipolazione spinale (PMID 31277534, 42229980, 28660372, 37605917, riletti): mostrano spostamenti e tensioni su vertebre e dischi, non deformazioni della muscolatura profonda né cellulari. (iv) Elastografia: PMID 40583618 (n=158, SWV muscolare cala dopo OMT, senza sham) e NCT04830566 (sham, elastografia lombare) misurano rigidità, non deformazione. PMID 41000111 (revisione con esperimenti in ecografia e dissezione cadaverica sulla deformazione della cute) letto solo in parte: il risultato sperimentale non è stato estratto. CONFRONTO CON LA SOGLIA: non verificato. Il giro 1 riporta '8% a 0,1-3 Hz'. Negli abstract riletti: PMID 24047879 testa deformazioni di 0-12% di allungamento per 0,5 e 1-5 min, non riporta frequenza né soglia dell'8%, e osserva cambi di citochine senza effetto sulla proliferazione; PMID 16585384 usa deformazione aciclica 10-30% per 12-72 h, con effetti visibili al 10% (IL-6 ×2, NO ×3 a 72 h) e rounding cellulare già sotto il 20%. Quindi la soglia dell'8% a 0,1-3 Hz non è verificata e non è usata. Mancano: misura in vivo della deformazione a profondità con ecografia o SWE dinamica durante un gesto OMT; misura simultanea di forza con sensore; soglia in vitro verificata con frequenza dichiarata. AGGIORNAMENTO del giro 3: la soglia dell'8% a 0,1-3 Hz non compare in nessun abstract riletto (6 lavori; grandezze presenti: 0-12%, 10-30%, 10%, 103%); resta non verificata e non va usata. Deformazioni in vivo misurate in altri contesti (non gesti osteopatici): fascia plantare 9-12% nel cammino (12793487), tendini 5,9-12,1% in contrazione (16082014); l'idea che il gesto manuale sia «non confrontabile» è un'inferenza, non un risultato.",
+          "disegno": "Studio di misura in volontari sani, n=20 (per stimare ICC di ripetibilità con IC95% di ampiezza ±0,15, fattibile con 20 soggetti) più 20 pazienti con dolore lombare per la validità clinica. Gesto standardizzato (una tecnica di thrust o di rilascio miofasciale, 3 ripetizioni) eseguito da un operatore con formazione certificata. Misure: forza di contatto e spinta con cella di carico o piattaforma di forza (picco e tasso di applicazione, come in PMID 37705030); deformazione tissutale a 3 e 5 cm di profondità con speckle tracking su ecografia ad alta frequenza durante il gesto; SWE dinamica per la velocità d'onda al picco. Modello a elementi finiti calibrato sulle misure di forza, usato per stimare la deformazione cellulare come deformazione tissutale (assunzione dichiarata: la cellula segue la matrice). Controllo: gesto sham senza spinta con stesso contatto, e sequenza randomizzata. Sincronizzazione temporale di forza ed ecografia con trigger comune. Le soglie di deformazione sono fissate prima dei dati (vedi criterio di falsificazione).",
+          "falsificazione": "Soglia operativa fissata prima dei dati: 10% di deformazione tissutale, il valore più basso con risposta cellulare riletta in vitro (10% aciclico per 72 ore, 16585384); è una scelta di disegno, non un limite biologico. Sostenuta: durante OMT la deformazione stimata a 3 cm di profondità ha IC95% interamente sopra il 10% e maggiore che con il gesto simulato. Smentita: IC95% interamente sotto il 5%, con ampiezza dell'intervallo inferiore a 5 punti percentuali. Inconcludente: tutti gli altri esiti. Il confronto riguarda la deformazione del tessuto, non della cellula. Un risultato non significativo non si legge come assenza di deformazione. Per eventi contati (gesti che superano la soglia su N prove) con zero eventi vale il limite superiore esatto di Clopper-Pearson, circa 3/N al 95%.",
           "fonti": [
             {
               "tipo": "PMID",
@@ -2210,126 +2279,6 @@
           ]
         },
         {
-          "domanda": "Q2. In cellule sottoposte a stiramento, compressione o carico di entità fisiologica, la dinamica dei microtubuli (crescita, catastrofi, comete EB1, acetilazione/detirosinazione, riorientamento) è stata misurata e separata dal contributo dell'actina (con farmaci selettivi: nocodazolo/colchicina contro citocalasina/latrunculina)? [Riformulata: Riformulata nel termine 'carico di entità fisiologica', che non è definito: va sostituito con un intervallo esplicito di deformazione (es. 1-8%) e di frequenza, scelti prima dei dati sulla base di una soglia in vitro verificata (quella dell'8% a 0,1-3 Hz del giro 1 non è verificata), perché la maggior parte dei lavori trovati usa deformazioni del 7,5-20% (22022610, 12107055, 39820277). La parte 'separata dall'actina' è ben posta e resta invariata.]",
-          "verdetto": "PARZIALMENTE FATTO",
-          "verifica": "Nessuno studio riletto misura in modo diretto la dinamica dei microtubuli (crescita, catastrofi, comete EB1) sotto carico e la separa dall'actina con farmaci selettivi. Esistono pezzi separati: (a) 22022610 (riletto): stiramento ciclico uniassiale 20% a 30 cicli/min per 2 h su cellule muscolari lisce delle vie aeree; nocodazolo, colchicina e paclitaxel impediscono l'allineamento cellulare; la ricostruzione del meccanismo è un modello computazionale, non una misura diretta della dinamica. (b) 39820277 (riletto): stiramento ciclico 8%, 24 h, su cellule del trabecolato; l'acetilazione di α-tubulina K40 aumenta per riduzione di HDAC6; l'acetilazione protegge dalla depolimerizzazione da nocodazolo. È una misura di acetilazione/stabilità, non di comete EB1 né di catastrofi, e non c'è separazione dall'actina. (c) 17942076 (riletto): flusso di taglio su cellule simil-osteoblastiche; a dosi parziali il nocodazolo abolisce l'aumento di mRNA di collagene I e MMP-1/3, mentre la citocalasina D no; il readout è genico, non dinamica dei microtubuli, e lo stimolo è taglio fluido, non stiramento. (d) 12107055 (riletto): stiramento ciclico 7,5% medio su cellule muscolari lisce permeabilizzate; la citocalasina D, non il nocodazolo, blocca il rilascio di Ca2+; readout di calcio, non di microtubuli. (e) 18247356 (riletto): nel test AFM a 10 nN su fibroblasti, né la citocalasina D né il nocodazolo cambiano lo spostamento dei mitocondri: i microtubuli non risultano necessari per questa trasmissione di forza in quel saggio. (f) 28445605 (riletto): deformabilità cellulare su HL-60 con farmaci sui microtubuli e sull'actina, senza carico esterno controllato. Manca quindi: una misura di dinamica MT in vivo (EB1-GFP, TIRF) durante un carico fisiologico, con controllo farmacologico che separi actina e microtubuli. AGGIORNAMENTO del giro 3: la negativa «nessuno studio lega tubulina modificata a rigidità» è ribaltata (42329768, 37457658, 29892068, 27976998); resta non trovata la misura di dinamica (crescita, catastrofi, EB1) sotto carico: 36326891 misura la dinamica in cardiomiociti senza un carico dichiarato nell'abstract.",
-          "disegno": "Sistema: fibroblasti umani (o cellule della fascia) su membrana elastica con stiramento uniassiale ciclico a deformazioni di 1%, 4% e 8% (stimolo calibrato con marcatori fiduciali), frequenza 0,5 Hz, 2 h (valori di partenza da confermare con una soglia verificata). Misura: EB1-GFP in TIRF live; in ogni cellula si contano velocità di crescita, frequenza di catastrofi e durata di crescita dei microtubuli; in parallelo, acetil-α-tubulina e tirosinazione per immunofluorescenza a fine esperimento. Separazione: quattro bracci, controllo (non stirato, stesso trattamento), nocodazolo a dose che riduce le comete senza distruggere le fibre di stress, citocalasina D o latrunculina A a dose che elimina le fibre di actina, e combinazione. Controllo di sham: membrana identica non stirata. Numerosità: calcolo dichiarato per un effetto del 20% sulla frequenza di catastrofi, deviazione standard attesa 30%, alfa 0,05 bilaterale, potenza 0,80: n = 2 x (1,96 + 0,84)^2 x (0,30/0,20)^2 = 35,3, quindi 36 cellule per braccio, su almeno 3 esperimenti indipendenti. La deviazione standard di 30% è una assunzione da verificare sui dati del pilota.",
-          "falsificazione": "Soglie e direzione fissate prima dei dati: direzione predetta = meno catastrofi e crescita più lunga a deformazioni crescenti (ipotesi di stabilizzazione coerente con 39820277), con variazione minima rilevante del 20% rispetto a non stirato. Sostenuta: variazione >=20% nella direzione predetta a 4% e 8%, che persiste con citocalasina/latrunculina (actina disattivata) e scompare con nocodazolo. Smentita: variazione <5% a 4% e 8% con intervalli di confidenza che escludono 20% (dato con intervallo di confidenza di ampiezza sufficiente), oppure variazione attribuibile solo alla perdita di actina. Inconcludente: intervallo di confidenza che include sia 0 sia 20%. Un risultato non significativo non è assenza di effetto.",
-          "fonti": [
-            {
-              "tipo": "PMID",
-              "id": "22022610",
-              "verificata": true,
-              "url": "https://pubmed.ncbi.nlm.nih.gov/22022610/"
-            },
-            {
-              "tipo": "PMID",
-              "id": "39820277",
-              "verificata": true,
-              "url": "https://pubmed.ncbi.nlm.nih.gov/39820277/"
-            },
-            {
-              "tipo": "PMID",
-              "id": "17942076",
-              "verificata": true,
-              "url": "https://pubmed.ncbi.nlm.nih.gov/17942076/"
-            },
-            {
-              "tipo": "PMID",
-              "id": "12107055",
-              "verificata": true,
-              "url": "https://pubmed.ncbi.nlm.nih.gov/12107055/"
-            },
-            {
-              "tipo": "PMID",
-              "id": "18247356",
-              "verificata": true,
-              "url": "https://pubmed.ncbi.nlm.nih.gov/18247356/"
-            },
-            {
-              "tipo": "PMID",
-              "id": "28445605",
-              "verificata": true,
-              "url": "https://pubmed.ncbi.nlm.nih.gov/28445605/"
-            },
-            {
-              "tipo": "PMID",
-              "id": "24334146",
-              "verificata": true,
-              "url": "https://pubmed.ncbi.nlm.nih.gov/24334146/"
-            },
-            {
-              "tipo": "PMID",
-              "id": "42329768",
-              "verificata": true,
-              "url": "https://pubmed.ncbi.nlm.nih.gov/42329768/"
-            },
-            {
-              "tipo": "PMID",
-              "id": "29892068",
-              "verificata": true,
-              "url": "https://pubmed.ncbi.nlm.nih.gov/29892068/"
-            },
-            {
-              "tipo": "PMID",
-              "id": "36326891",
-              "verificata": true,
-              "url": "https://pubmed.ncbi.nlm.nih.gov/36326891/"
-            }
-          ]
-        },
-        {
-          "domanda": "Q6. Gli effetti clinici dell'OMT rispetto al sham sono abbastanza grandi e riproducibili da richiedere una spiegazione cellulare? Esistono analisi di mediazione che colleghino un biomarcatore cellulare all'esito clinico dopo OMT? [Riformulata: Riformulata. La prima parte presuppone che l'effetto sia già grande e riproducibile; non è così: l'unico RCT OMT-vs-sham riletto (33720272) riporta una differenza di -3,4 punti su 100 a 3 mesi con autori che definiscono la rilevanza clinica 'questionable', e nessun effetto sul dolore. La domanda va posta come: 'la differenza OMT-sham supera una soglia di rilevanza clinica fissata prima, con intervallo di confidenza?'. Il requisito di una 'spiegazione cellulare' non è una domanda sperimentale: va tolto. La seconda parte è ben posta.]",
-          "verdetto": "PARZIALMENTE FATTO",
-          "verifica": "Effetto vs sham: 33720272 (riletto: titolo e abstract): RCT sham-controllato, 200 OMT + 200 sham, 197 analizzati per braccio; Quebec Back Pain Disability Index a 3 mesi: differenza -3,4 (IC95% -6,0 a -0,7), P=0,01; a 12 mesi -4,3 (IC95% -7,6 a -1,0); dolore non diverso (-1,0, IC95% -5,5 a 3,5). Gli autori: effetto piccolo, rilevanza clinica discutibile. 30867144 (riletto): meta-analisi SMT per lombalgia cronica; l'evidenza sul sham è di qualità bassa o molto bassa, quindi incerta. Riproducibilità: 34719122 (riletto) confronta OMT con lista d'attesa (non sham), con differenze di circa 1 punto NRS; 33333491 (riletto) non ha un braccio sham. Biomarcatori nello stesso trial: NCT03163901 (registro riletto): OMT vs sham in trauma cranico lieve, n=29 effettivi, outcome secondario 'biomarcatore antinfiammatorio a 12 settimane'; nessun risultato pubblicato; nessuna analisi di mediazione dichiarata. NCT01582958 (registro riletto): OMT vs placebo vs controllo in BPCO, n=45 effettivi, outcome secondari metaboloma e proteoma plasmatico; nessuna mediazione dichiarata. NCT00516984 (registro riletto): HRV come outcome primario, non randomizzato, n=30. NCT01852500 (registro riletto): sham OMT in neonati pretermine, n=250, per valutare l'effetto placebo sulla durata della degenza; senza risultati pubblicati. Mediazione: NON TROVATA con queste ricerche. Le ricerche 'osteopathic AND mediation analysis' (23 risultati) e 'manual therapy AND mediation AND biomarker' (71) non danno nessun articolo OMT con mediazione riletto; i risultati letti sono fuori tema (per esempio igiene dentale, dolore nell'anziano). Altri tre record trovati con «manual therapy AND mediation» non sono stati verificati in tempo utile e non sono citati.",
-          "disegno": "Per la parte 1: RCT OMT vs sham (sham a contatto leggero, cieco per pazienti e valutatori) con esito primario Quebec a 3 mesi. Numerosità calcolata dal dato pubblicato: l'IC95% di 33720272 ha ampiezza 5,3 punti, quindi SE(differenza) = 5,3 / 3,92 = 1,35; con DS 15 (dato pubblicato, circa 15) per braccio n = 2 x (15/1,35)^2 = 247 per braccio, circa 250 per braccio con perdite del 15%. Soglia di rilevanza clinica (MCID) da una fonte da fissare prima; non reperita in questa ricerca. Per la parte 2 (mediazione): OMT vs sham con biomarcatore cellulare misurato prima e dopo, su campione accessibile (sangue o urina) e non su biopsie; modello di mediazione con bootstrap sull'effetto indiretto; numerosità NON calcolata qui, va fatta con simulazione Monte Carlo prima dell'arruolamento.",
-          "falsificazione": "Soglie fissate prima: MCID da fonte esterna (non reperita: da fissare). Parte 1: sostenuta se l'IC95% della differenza OMT-sham esclude 0 e il suo limite inferiore supera l'MCID; smentita se l'intero IC95% sta sotto l'MCID con precisione adeguata (ampiezza dell'IC95% inferiore a metà dell'MCID); inconcludente negli altri casi. Parte 2: l'effetto indiretto è sostenuto se il suo IC bootstrap esclude 0 con direzione prefissata e la quota mediata supera una soglia prefissata; smentita se l'IC bootstrap è preciso e sta attorno a 0 o di segno opposto; inconcludente altrimenti. 'Non significativo' non vuol dire assenza di effetto. Se un esito non compare mai, va scritto come 'non misurato'.",
-          "fonti": [
-            {
-              "tipo": "PMID",
-              "id": "33720272",
-              "verificata": true,
-              "url": "https://pubmed.ncbi.nlm.nih.gov/33720272/"
-            },
-            {
-              "tipo": "PMID",
-              "id": "30867144",
-              "verificata": true,
-              "url": "https://pubmed.ncbi.nlm.nih.gov/30867144/"
-            },
-            {
-              "tipo": "PMID",
-              "id": "34719122",
-              "verificata": true,
-              "url": "https://pubmed.ncbi.nlm.nih.gov/34719122/"
-            },
-            {
-              "tipo": "PMID",
-              "id": "33333491",
-              "verificata": true,
-              "url": "https://pubmed.ncbi.nlm.nih.gov/33333491/"
-            },
-            {
-              "tipo": "NCT",
-              "id": "NCT03163901",
-              "verificata": true,
-              "url": "https://clinicaltrials.gov/study/NCT03163901"
-            },
-            {
-              "tipo": "NCT",
-              "id": "NCT00516984",
-              "verificata": true,
-              "url": "https://clinicaltrials.gov/study/NCT00516984"
-            },
-            {
-              "tipo": "NCT",
-              "id": "NCT01852500",
-              "verificata": true,
-              "url": "https://clinicaltrials.gov/study/NCT01852500"
-            }
-          ]
-        },
-        {
           "domanda": "Q4. Esiste un esperimento con predizione specifica di Orch OR (non spiegabile con la farmacologia classica) in cui una manipolazione dei microtubuli (stabilizzanti come epotilone B, anestetici, stimolazione meccanica o ultrasuoni) modifichi una misura di coscienza o di anestesia, con repliche indipendenti e senza coautori del gruppo proponente? [Riformulata: Mal posta in due punti. (1) «non spiegabile con la farmacologia classica» non si testa con un singolo farmaco: uno stabilizzante dei microtubuli agisce anche su trasporto assonale, sinapsi e canali, quindi un effetto sulla LORR è atteso anche senza Orch OR. Riformulata: un esperimento in cui Orch OR predice un esito direzionale o quantitativo che l'ipotesi classica (bersaglio non microtubulare, es. GABA-A o canali) non predice, dichiarato dai proponenti prima del dato. (2) «senza coautori del gruppo proponente» va sostituito con indipendenza di gruppo: il lavoro di Li/Martyn (PMID 40021968) non ha autori Orch OR, ma non testa la predizione di Orch OR.]",
           "verdetto": "PARZIALMENTE FATTO",
           "verifica": "Esiste: PMID 39147581 (Khan…Wiest, eNeuro 2024; ratti maschi; epotilone B 0,75 mg/kg sc; isoflurano 4%; latenza alla LORR +69 s; d di Cohen 1,9; autori tutti del Wellesley College; parole chiave «orchestrated objective reduction»). PMID 41519196 (Huang…Wiest, Neuropharmacology 2026; topi; epotilone B 8 mg/kg; +29 s di latenza nel giorno successivo, d 0,8, effetto attenuato nei giorni seguenti; stesso gruppo). PMID 41663006 (Yu…Wiest, Exp Cell Res 2026; Tetrahymena; epotilone B 10 nM protegge dal rallentamento di nuoto da isoflurano; cellula singola, non misura la coscienza). PMID 40021968 (Li…Martyn, BMC Anesthesiol 2025; topi CD1; trattamento cronico >2 settimane con epotilone D e vinblastina: spostamento a sinistra della curva LORR, cioè più sensibilità all'isoflurano; paclitaxel marginale in direzione opposta; morfina opposta; nessun autore Orch OR nei metadati). Nel gruppo Wiest il segno è opposto (più resistenza) a quello di epotilone D nel lavoro MGH. Teoria e commento, non test: PMID 33232193 (Hameroff 2020, commento), PMID 25714379 (Craddock…Hameroff 2015, modelli molecolari), PMID 40342554 (Wiest 2025, revisione di un proponente), PMID 28852014 (Craddock 2017, simulazione in silico: il titolo parla di correlazione con la potenza, ma i coefficienti non sono nell'abstract). Manca davvero: (a) una replica indipendente con epotilone B e stesso protocollo (non trovata); (b) concordanza di segno tra laboratori (discordante con epotilone D); (c) una predizione quantitativa di Orch OR pubblicata prima del dato (non trovata nei lavori riletti); (d) un controllo che distingua Orch OR dalla farmacologia classica (nessuno dei lavori riletti lo ha); (e) un esperimento con stimolazione meccanica o ultrasuoni e misura di anestesia: non trovato con queste ricerche. Gli studi cellulari con ultrasuoni (es. PMID 34589605, già in giro 1) non misurano coscienza né anestesia. AGGIORNAMENTO del giro 3: la negativa «nessun test indipendente» è in parte ribaltata. Fra le repliche senza autori del gruppo proponente: Emerson e colleghi 2013 (23484901, girini: epotilone D attenua l'anestesia da antracene) e Linganna e colleghi 2015 (26036970, studio clinico retrospettivo: pazienti con taxani neoadiuvanti hanno risposta pressoria maggiore e più morfina, senza differenza significativa del fabbisogno di anestetico inalatorio). Nessun test indipendente della predizione quantitativa di Orch OR trovato. Gli esperimenti con ultrasuoni o stimolazione meccanica e misure di anestesia: non trovati.",
@@ -2403,7 +2352,7 @@
           "verdetto": "PARZIALMENTE FATTO",
           "verifica": "Misure sperimentali riletti: PMID 38641327 (Babcock…Kurian, J Phys Chem B 2024; Howard University con Celardo): resa quantica di fluorescenza di tubulina e microtubuli, più alta che per triptofano libero; la superradianza è dedotta dal confronto, non misurata come coerenza; temperatura non nell'abstract («all'equilibrio termico»); gruppo proponente; nessuna replica indipendente trovata con queste ricerche. PMID 36968538 (Kalra…Scholes, ACS Cent Sci 2023; Princeton con Penrose, Hameroff e Tuszyński tra i coautori): vita di fluorescenza del triptofano; diffusione di energia fino a 6,6 nm; etomidato e isoflurano riducono la diffusione; Förster non basta. È un proxy di trasporto, non coerenza, e il gruppo è proponente. Lavori teorici o di sintesi (non misure): PMID 41751706 (Gassab…Craddock 2026, simulazione Lindblad), PMID 39721596 (Kakati…Kalra 2025, calcolo di energia di tripletto), PMID 42643630 (Cheung 2026, toy model), PMID 42537979 (Roeloffs e Tuszyński 2026, sintesi), PMID 42920515 (Echternach 2026, sintesi: l'autore scrive che la misura diretta dei tempi di decoerenza nei microtubuli non è ancora stata fatta). Stimolo meccanico: la ricerca «microtubule mechanical stimulation quantum coherence» dà 1 risultato, PMID 26005415 (Levi 2015, teorico, robotica molecolare): nessuna misura con stimolo meccanico. Parte Diósi-Penrose: PMID 36053678 (Majorana Collaboration, PRL 2022; test non interferometrico di CSL con emissione X in germanio): l'abstract dice che, interpretato nel modello Diósi-Penrose, il limite inferiore è migliorato di circa un ordine di grandezza; il valore numerico non è nell'abstract (fonte non reperita). Il test riguarda scale di massa e geometria del germanio, non sovrapposizioni tubulinica: non dimostrato che escluda il τ di Orch OR. PMID 39054922 (Tomaz…Barbatti 2024, PCCP): calcolo atomistico del tempo di collasso DP per molecole, con proposta di esperimento, senza dati. PMID 15555759 (Davies 2004) e 10379540 (Mavromatos 1999): rassegna e proposte di esperimenti, nessun esito nell'abstract. Parametro di Orch OR: il valore del τ richiesto non è presente in nessun abstract riletto: fonte non reperita. Manca davvero: (1) una misura diretta di coerenza o decoerenza in tubulina o microtubuli a temperatura dichiarata; (2) una replica indipendente della superradianza; (3) una misura con stimolo meccanico; (4) un limite DP esplicitamente calcolato alla scala di tubulina, con il τ di Orch OR dichiarato. AGGIORNAMENTO del giro 3: Babcock 2024 è PMID 38641327, Kalra 2023 è PMID 36968538, McKemmish 2009 è PMID 19792156 (critico verso Orch OR); Donadi 2021 non risulta indicizzato in PubMed dopo quattro ricerche e non è stato verificato altrove.",
           "disegno": "Parte coerenza: spettroscopia ultraveloce (fluorescenza risolta nel tempo o spettroscopia elettronica 2D) su tubulina e microtubuli stabilizzati e non stabilizzati, a temperatura dichiarata (es. 25 e 37 °C), con controlli di triptofano libero e di dimeri di tubulina. Stimolo meccanico: stiramento o compressione di microtubuli fissati in camera microfluidica o con pinzette ottiche, con misura in parallelo di decoerenza (anisotropia o tempo di coerenza) e di resa quantica normalizzata. Numerosità: almeno 3 preparazioni indipendenti e ≥10 misure per condizione; per d=1,0 (bilaterale, alfa 0,05, potenza 0,80) n ≈ 17 per gruppo. Replica: stesso protocollo in due laboratori con preparati di tubulina indipendenti. Parte DP: test non interferometrico con una massa dichiarata (es. nanocantilever o cristallo a emissione X), con il numero di eventi attesi per il limite DP calcolato prima della misura.",
-          "falsificazione": "Soglie fissate prima del dato. Coerenza: il τ richiesto da Orch OR per la scala dichiarata non è stato reperito nelle fonti riletti (fonte non reperita); il criterio è il confronto tra la coerenza misurata e il τ dichiarato dai proponenti. Smentita: coerenza misurata inferiore di oltre 10 volte al τ richiesto, con IC 95% che esclude il valore richiesto. Sostenuta: coerenza superiore al τ richiesto con IC 95% che esclude il limite opposto, con stimolo meccanico che cambia il segnale nella direzione prevista, replicata in due laboratori indipendenti. Inconcludente: tutto il resto. DP: il limite deve escludere il τ richiesto con IC 95% dichiarato. Se viene rilevata emissione a rate compatibile con DP, l'esito è sostenuto ma da replicare. Zero eventi su N: limite superiore esatto di Clopper-Pearson, un lato 95%, = 1−0,05^(1/N), con regola del tre 3/N. Calcolato: N=60 dà 0,049 (regola del tre 0,05); N=100 dà 0,030 (0,03). Non significativo non equivale ad assenza di effetto.",
+          "falsificazione": "Il tempo τ di Orch OR non è in nessun abstract riletto; per rendere il test operativo si fissa prima dei dati una soglia di disegno di 10^-3 s, limite inferiore delle scale dinamiche neurali citate da Tegmark (10^-3-10^-1 s, 11088215); è una scelta di disegno, non un valore dei proponenti. Sostenuta: coerenza misurata con IC95% interamente sopra 10^-3 s, con segnale che cambia nella direzione prevista dopo lo stimolo meccanico e replica in due laboratori indipendenti. Smentita: IC95% interamente sotto 10^-4 s (oltre dieci volte meno della soglia). Inconcludente: tutto il resto. Per il test Diósi-Penrose: sostenuta se si rileva emissione compatibile con il modello e replicata; smentita se il limite superiore esclude il valore previsto per la scala dichiarata. Zero eventi su N: limite superiore esatto di Clopper-Pearson, un lato al 95%, = 1-0,05^(1/N), con regola del tre 3/N. Calcolato: N=60 dà 0,049 (regola del tre 0,050), N=100 dà 0,030.",
           "fonti": [
             {
               "tipo": "PMID",
@@ -2484,9 +2433,60 @@
               "url": "https://pubmed.ncbi.nlm.nih.gov/19792156/"
             }
           ]
+        },
+        {
+          "domanda": "Q6. Gli effetti clinici dell'OMT rispetto al sham sono abbastanza grandi e riproducibili da richiedere una spiegazione cellulare? Esistono analisi di mediazione che colleghino un biomarcatore cellulare all'esito clinico dopo OMT? [Riformulata: Riformulata. La prima parte presuppone che l'effetto sia già grande e riproducibile; non è così: l'unico RCT OMT-vs-sham riletto (33720272) riporta una differenza di -3,4 punti su 100 a 3 mesi con autori che definiscono la rilevanza clinica 'questionable', e nessun effetto sul dolore. La domanda va posta come: 'la differenza OMT-sham supera una soglia di rilevanza clinica fissata prima, con intervallo di confidenza?'. Il requisito di una 'spiegazione cellulare' non è una domanda sperimentale: va tolto. La seconda parte è ben posta.]",
+          "verdetto": "PARZIALMENTE FATTO",
+          "verifica": "Effetto vs sham: 33720272 (riletto: titolo e abstract): RCT sham-controllato, 200 OMT + 200 sham, 197 analizzati per braccio; Quebec Back Pain Disability Index a 3 mesi: differenza -3,4 (IC95% -6,0 a -0,7), P=0,01; a 12 mesi -4,3 (IC95% -7,6 a -1,0); dolore non diverso (-1,0, IC95% -5,5 a 3,5). Gli autori: effetto piccolo, rilevanza clinica discutibile. 30867144 (riletto): meta-analisi SMT per lombalgia cronica; l'evidenza sul sham è di qualità bassa o molto bassa, quindi incerta. Riproducibilità: 34719122 (riletto) confronta OMT con lista d'attesa (non sham), con differenze di circa 1 punto NRS; 33333491 (riletto) non ha un braccio sham. Biomarcatori nello stesso trial: NCT03163901 (registro riletto): OMT vs sham in trauma cranico lieve, n=29 effettivi, esito secondario 'biomarcatore antinfiammatorio a 12 settimane'; nessun risultato pubblicato; nessuna analisi di mediazione dichiarata. NCT01582958 (registro riletto): OMT vs placebo vs controllo in BPCO, n=45 effettivi, outcome secondari metaboloma e proteoma plasmatico; nessuna mediazione dichiarata. NCT00516984 (registro riletto): HRV come esito primario, non randomizzato, n=30. NCT01852500 (registro riletto): sham OMT in neonati pretermine, n=250, per valutare l'effetto placebo sulla durata della degenza; senza risultati pubblicati. Mediazione: NON TROVATA con queste ricerche. Le ricerche 'osteopathic AND mediation analysis' (23 risultati) e 'manual therapy AND mediation AND biomarker' (71) non danno nessun articolo OMT con mediazione riletto; i risultati letti sono fuori tema (per esempio igiene dentale, dolore nell'anziano). Altri tre record trovati con una ricerca sulla mediazione non sono stati riletti e non sono citati.",
+          "disegno": "Per la parte 1: RCT OMT vs sham (sham a contatto leggero, cieco per pazienti e valutatori) con esito primario Quebec a 3 mesi. Numerosità calcolata dal dato pubblicato: l'IC95% di 33720272 ha ampiezza 5,3 punti, quindi SE(differenza) = 5,3 / 3,92 = 1,35; con DS 15 (dato pubblicato, circa 15) per braccio n = 2 x (15/1,35)^2 = 247 per braccio, circa 250 per braccio con perdite del 15%. Soglia di rilevanza clinica fissata a 5 punti sul questionario di Quebec come scelta di disegno (fonte per una soglia validata non reperita). Per la parte 2 (mediazione): OMT vs sham con biomarcatore cellulare misurato prima e dopo, su campione accessibile (sangue o urina) e non su biopsie; modello di mediazione con bootstrap sull'effetto indiretto; la numerosità definitiva si calcola con simulazione Monte Carlo prima dell'arruolamento; la stima di partenza è quella indicata.",
+          "falsificazione": "Soglie fissate prima dei dati. Differenza minima di interesse: 5 punti sul questionario di Quebec (0-100), scelta di disegno perché una soglia clinica validata non è stata reperita; il trial 33720272 ha osservato -3,4 punti. Parte 1: sostenuta se l'IC95% della differenza OMT-sham esclude 0 e il limite inferiore del beneficio supera i 5 punti; smentita se l'intero IC95% sta entro 5 punti dal valore nullo e ha ampiezza inferiore a 5 punti; inconcludente negli altri casi. Parte 2 (mediazione): sostenuta se l'IC bootstrap dell'effetto indiretto esclude 0 con direzione prefissata e la quota mediata supera il 20%; smentita se l'IC bootstrap è preciso (ampiezza inferiore al 10% della quota) e sta attorno a 0 o ha segno opposto; inconcludente altrimenti. Un risultato non significativo non vuol dire assenza di effetto. Se un esito non compare mai, va scritto come non misurato.",
+          "fonti": [
+            {
+              "tipo": "PMID",
+              "id": "33720272",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/33720272/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "30867144",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/30867144/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "34719122",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/34719122/"
+            },
+            {
+              "tipo": "PMID",
+              "id": "33333491",
+              "verificata": true,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/33333491/"
+            },
+            {
+              "tipo": "NCT",
+              "id": "NCT03163901",
+              "verificata": true,
+              "url": "https://clinicaltrials.gov/study/NCT03163901"
+            },
+            {
+              "tipo": "NCT",
+              "id": "NCT00516984",
+              "verificata": true,
+              "url": "https://clinicaltrials.gov/study/NCT00516984"
+            },
+            {
+              "tipo": "NCT",
+              "id": "NCT01852500",
+              "verificata": true,
+              "url": "https://clinicaltrials.gov/study/NCT01852500"
+            }
+          ]
         }
       ],
-      "note": "Metodo. Cinque agenti hanno raccolto le fonti (effetti cellulari dell'OMT; microtubuli e forze; stato di Orch OR; collegamenti diretti e ordini di grandezza; meccanismi alternativi e prove cliniche); un secondo giro ha riletto ogni identificativo confrontando titolo e abstract (97 identificativi, con 22 correzioni e 4 esclusioni); sei domande residue sono state verificate una per una; un terzo giro ha provato a smentire le affermazioni negative e ne ha ribaltate alcune (massaggio con biopsie umane, tubulina modificata e rigidità, repliche indipendenti sull'anestesia, ultrasuoni e microtubuli); i record nuovi del giro 3 e del passo 6 sono stati riletti in un giro supplementare. Limiti. Sono stati riletti titoli e abstract, non i testi integrali: i numeri attribuiti ai testi completi nel giro 1 (per esempio la soglia dell'8% a 0,1-3 Hz) non sono stati ritrovati negli abstract e non sono usati. Una fonte è marcata «verificata» solo se riletta con titolo e abstract; i record con solo il titolo non lo sono. Il test di Donadi e colleghi (2021) non è indicizzato in PubMed e non è stato verificato. Diverse ricerche su PubMed sono state rallentate dal limite di frequenza e rifatte; bioRxiv non permette la ricerca per parola chiave. OMT, massaggio, terapia manuale e manipolazione spinale con spinta sono trattati come tecniche distinte; i dati su una non si trasferiscono a un'altra senza dirlo. Questa scheda è una rassegna della letteratura, non una consulenza medica."
+      "note": "Metodo. Cinque agenti hanno raccolto le fonti (effetti cellulari dell'OMT; microtubuli e forze; stato di Orch OR; collegamenti diretti e ordini di grandezza; meccanismi alternativi e prove cliniche); un secondo giro ha riletto ogni identificativo confrontando titolo e abstract (97 identificativi, con 22 correzioni e 4 esclusioni; altri 99 emersi dal giro 3 e dal passo 6 sono stati riletti in un giro supplementare, per un totale di oltre 190 record riletti); sei domande residue sono state verificate una per una; un terzo giro ha provato a smentire le affermazioni negative e ne ha ribaltate alcune (massaggio con biopsie umane, tubulina modificata e rigidità, repliche indipendenti sull'anestesia, ultrasuoni e microtubuli); i record nuovi del giro 3 e del passo 6 sono stati riletti in un giro supplementare. Limiti. Sono stati riletti titoli e abstract, non i testi integrali: i numeri attribuiti ai testi completi nel giro 1 (per esempio la soglia dell'8% a 0,1-3 Hz) non sono stati ritrovati negli abstract e non sono usati. Una fonte è marcata «verificata» solo se riletta con titolo e abstract; i record con solo il titolo non lo sono. Il test di Donadi e colleghi (2021) non è indicizzato in PubMed e non è stato verificato. Diverse ricerche su PubMed sono state rallentate dal limite di frequenza e rifatte; bioRxiv non permette la ricerca per parola chiave. OMT, massaggio, terapia manuale e manipolazione spinale con spinta sono trattati come tecniche distinte; i dati su una non si trasferiscono a un'altra senza dirlo. Questa scheda è una rassegna della letteratura, non una consulenza medica."
     },
     {
       "id": "benzimidazoli-tossicita-epatica",
