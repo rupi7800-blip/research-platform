@@ -1,0 +1,24 @@
+name: Avvisa Revisioni scientifiche
+# Quando cambiano gli argomenti o le fonti di questa piattaforma, avvisa il repository privato Revisioni-scientifiche,
+# che aggiorna il suo catalogo e il sito (gli studi nuovi compaiono «da analizzare»).
+# Serve il segreto REVISIONI_TOKEN (permesso «Contents: Read and write» sul solo repository Revisioni-scientifiche).
+# Questo flusso non modifica nulla in questa piattaforma.
+on:
+  push:
+    branches: ["claude/happy-rubin-4nwkpo"]
+    paths: ["data/ricerche/**"]
+  workflow_dispatch:
+jobs:
+  avvisa:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Invio dell'avviso
+        env:
+          REVISIONI_TOKEN: ${{ secrets.REVISIONI_TOKEN }}
+        run: |
+          if [ -z "$REVISIONI_TOKEN" ]; then echo "::warning::Manca il segreto REVISIONI_TOKEN: Revisioni scientifiche non è stato avvisato."; exit 0; fi
+          codice=$(curl -sS -o risposta.txt -w "%{http_code}" -X POST "https://api.github.com/repos/rupi7800-blip/Revisioni-scientifiche/dispatches" \
+            -H "Accept: application/vnd.github+json" -H "Authorization: Bearer $REVISIONI_TOKEN" \
+            -d "{\"event_type\":\"piattaforma-aggiornata\",\"client_payload\":{\"piattaforma\":\"research-platform\",\"commit\":\"${GITHUB_SHA}\"}}")
+          if [ "$codice" != "204" ]; then echo "::error::Avviso rifiutato da GitHub (codice $codice): $(head -c 200 risposta.txt)"; exit 1; fi
+          echo "Avviso inviato (204)."
