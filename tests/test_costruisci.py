@@ -27,6 +27,15 @@ def esegui(ricerche):
 
 
 class Test(unittest.TestCase):
+    def test_crea_il_pdf(self):
+        d, p = esegui([BASE])
+        self.assertEqual(p.returncode, 0, p.stderr)
+        f = d / "pdf" / "prova-uno.pdf"
+        if "reportlab non è installato" in p.stderr:
+            self.skipTest("reportlab assente")
+        self.assertTrue(f.exists())
+        self.assertEqual(f.read_bytes()[:5], b"%PDF-")
+
     def test_aggiunge_categorie_e_archivio(self):
         d, p = esegui([BASE])
         self.assertEqual(p.returncode, 0, p.stderr)

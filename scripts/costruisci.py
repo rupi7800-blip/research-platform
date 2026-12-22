@@ -8,6 +8,7 @@ Uso: python3 scripts/costruisci.py [--radice PERCORSO]
 - aggiunge a data/indice.json le categorie e sottocategorie mancanti
   (nomi uguali a meno di maiuscole, accenti e spazi sono considerati lo stesso)
 - scrive data/archivio.json, l'unico file letto dalla pagina
+- crea pdf/<id>.pdf per ogni ricerca (scripts/crea_pdf.py, serve reportlab)
 """
 import argparse
 import difflib
@@ -212,6 +213,14 @@ def main():
         json.dumps(arch, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     for a in aggiunte:
         print("aggiunta all'indice —", a)
+    try:
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        from crea_pdf import crea_tutti
+        n_pdf = crea_tutti(radice, ricerche)
+        if n_pdf:
+            print(f"PDF creati: {n_pdf}")
+    except Exception as e:  # il PDF non deve bloccare la costruzione dell'archivio
+        print(f"ATTENZIONE: PDF non creati ({e})", file=sys.stderr)
     print(f"ok: {len(ricerche)} ricerche, {len(indice['categorie'])} categorie")
     return 0
 

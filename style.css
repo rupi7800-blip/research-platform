@@ -24,7 +24,7 @@ h2{margin-top:0}h3{border-bottom:1px solid var(--lin);padding-bottom:4px;margin-
 .badge{display:inline-block;max-width:100%;font-size:.75rem;padding:1px 7px;border-radius:10px;border:1px solid currentColor;margin-left:6px;white-space:normal;overflow-wrap:anywhere;vertical-align:baseline}
 .badge.ok{color:var(--ok)}.badge.no{color:var(--no)}.badge.ass{color:var(--ass)}.badge.liv{color:var(--mut)}
 .prova{color:var(--mut);font-size:.92rem;margin:4px 0 0}
-a.badge{text-decoration:none}a.badge:hover,a.badge:focus-visible{background:var(--lin)}
+a.badge{text-decoration:none}a.badge.pdf{margin-left:0;font-size:.85rem;padding:3px 12px;color:var(--acc);font-weight:600}a.badge:hover,a.badge:focus-visible{background:var(--lin)}
 mark{background:#ffe27a;color:#1d2327;border-radius:2px;padding:0 1px}
 .filtri{background:var(--pan);border:1px solid var(--lin);border-radius:8px;padding:8px 12px;margin:16px 0}
 .filtri .conta{margin:0 0 6px;font-weight:600}

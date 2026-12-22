@@ -252,6 +252,10 @@ function scheda(r) {
   m.append(el('h2', null, r.argomento));
   m.append(el('p', 'meta', r.categoria + ' › ' + r.sottocategoria + ' · ' + r.data));
   m.append(el('p', null, r.sommario));
+  const pdf = el('a', 'badge pdf', 'Scarica PDF');
+  pdf.href = 'pdf/' + encodeURIComponent(r.id) + '.pdf'; pdf.setAttribute('download', r.id + '.pdf');
+  pdf.title = 'Scarica questa ricerca in formato PDF';
+  const ap = el('p', 'azioni'); ap.append(pdf); m.append(ap);
   if (r.affermazione_iniziale) {
     const a = r.affermazione_iniziale, d = el('div', 'voce');
     d.append(el('strong', null, 'Affermazione di partenza: '), el('span', null, a.testo + ' '));
